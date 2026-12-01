@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-02",
+  "updated": "2026-12-01T23:55:47Z",
+  "games": {
+    "important": [
+      {
+        "title": "据报道微软接近出售 Arkane，《漫威刀锋战士》或能保住",
+        "summary": "GamesRadar+ 转述 The Verge 报道：微软接近把 Arkane 卖掉，《漫威刀锋战士》仍可能在 2028 年首日登陆 Game Pass；育碧据称也曾竞购但落选。交易因法国的员工咨询程序，要到本月晚些时候才会公布，微软未置评。",
+        "url": "https://www.gamesradar.com/games/arkane-and-marvels-blade-may-dodge-the-xbox-graveyard-after-all-microsoft-reportedly-close-to-a-deal-to-sell-the-imm-sim-studio/",
+        "source": "GamesRadar+",
+        "date": "12-01"
+      },
+      {
+        "title": "Steam 上标注用了 AI 的游戏两年涨近 5 倍",
+        "summary": "据 SteamDB 数据，标注 AI 的游戏从 2024 年的 2215 款涨到今年的 12311 款，占今年新游戏 29554 款的四成多。另据 Alinea Analytics，上个月上架的 11127 款游戏、试玩和 DLC 里，只有约 17% 同时在线超过 10 人。",
+        "url": "https://www.gamesradar.com/games/valve-doesnt-want-to-talk-about-it-but-steams-slop-problem-is-obvious-ai-disclosures-are-up-nearly-500-percent-in-2-years-and-most-games-never-crack-10-concurrent-players/",
+        "source": "GamesRadar+",
+        "date": "12-01"
+      },
+      {
+        "title": "PC Gaming Show: Most Wanted 12 月 4 日凌晨播出",
+        "summary": "新加坡时间 12 月 4 日凌晨 4 点（格林尼治时间 3 日晚 8 点）开播，提前 30 分钟有预热节目。节目公布 120 位开发者、媒体和主播投票选出的 20 款最受期待 PC 游戏，带来 60 多款游戏的消息，包括《Hunger》《神偷：黑暗计划 重制版》等独家内容。YouTube、Twitch 和 Steam 都能看。",
+        "url": "https://www.pcgamer.com/gaming-industry/events-conferences/how-to-watch-the-pc-gaming-show-most-wanted-2026/",
+        "source": "PC Gamer",
+        "date": "12-01",
+        "image": "https://cdn.mos.cms.futurecdn.net/PdjqDpDpv3yYGPNiyPZPj5-1920-80.png",
+        "image_alt": "PC Gaming Show: Most Wanted 2026"
+      },
+      {
+        "title": "据报道《MindsEye》开发商起诉 YouTuber，索赔约 2 亿美元",
+        "summary": "YouTuber Cyber Boi 说自己收到了 Build a Rocket Boy 的起诉文件，对方以他泄露机密、蓄意破坏游戏为由索赔 1.5 亿英镑。PC Gamer 指出工作室至今没拿出此前承诺的证据；Cyber Boi 称打官司可能要花几十万英镑。",
+        "url": "https://www.pcgamer.com/games/action/mindseye-studio-reportedly-sues-youtuber-for-nearly-usd200-million-over-sabotage-allegations/",
+        "source": "PC Gamer",
+        "date": "12-01",
+        "image": "https://cdn.mos.cms.futurecdn.net/wVNDmKCJ4JNVAVdzfHU5Gd-2560-80.jpg",
+        "image_alt": "MindsEye 画面"
+      },
+      {
+        "title": "粉丝重制《Skyblivion》定档 2027 年第一季度",
+        "summary": "制作团队在 Bluesky 宣布，用《上古卷轴5》引擎重做的免费《湮没》将在 2027 年第一季度发布，之后还会开一场 Skyblivion Summit 讲发布细节。这个项目此前目标是 2025 年，后来改到 2026 年。",
+        "url": "https://www.pcgamer.com/games/the-elder-scrolls/skyblivion-gets-a-delay-by-another-name-as-it-announces-its-officially-locked-in-a-release-date-for-2027/",
+        "source": "PC Gamer",
+        "date": "12-01",
+        "image": "https://cdn.mos.cms.futurecdn.net/W9ozoTDTAMCfESuFHc84bc-2549-80.jpg",
+        "image_alt": "Skyblivion 画面"
+      }
+    ],
+    "notable": [
+      {
+        "title": "暴雪成立老游戏专门团队，魔兽前负责人掌舵",
+        "summary": "Holly Longdale 转任新职，负责「魔兽、星际争霸、暗黑破坏神的经典作品」以及《风暴英雄》；Ion Hazzikostas 接任《魔兽世界》执行制作人。新团队具体做什么还没说。",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/former-wow-lead-who-pulled-the-mmo-out-of-its-dark-age-now-in-charge-of-a-dedicated-team-for-blizzards-legacy-games/",
+        "source": "PC Gamer",
+        "date": "12-01",
+        "image": "https://cdn.mos.cms.futurecdn.net/cwMYGGDKp5nkAKYrL9TjdU-2560-80.jpg",
+        "image_alt": "魔兽世界"
+      },
+      {
+        "title": "《Marathon》12 月 8 日更新，加入纯 PvE 模式",
+        "summary": "Bungie 发布 40 分钟开发日志：Symbiosis 更新 12 月 8 日上线，新增有敌人波次的 PvE 模式 Expedition；明年 3 月还有名为 Marathon Evolved 的大改版。设计师承认一把新手炮是《命运2》异域武器换了皮。",
+        "url": "https://www.gamesradar.com/games/fps/bungie-reveals-the-future-of-marathon-and-it-sure-looks-like-destiny-2-that-might-be-a-little-familiar-and-thats-on-purpose/",
+        "source": "GamesRadar+",
+        "date": "12-01"
+      },
+      {
+        "title": "《绝地潜兵2》试水迷你战令",
+        "summary": "首个 Essential Warbond 只有两页，售价 700 超级信用点（普通战令 1000），含三种 FRV 载具。Arrowhead 说这「计划只做一次」，玩家喜欢的话会再出。",
+        "url": "https://www.gamesradar.com/games/third-person-shooter/helldivers-2-trials-mini-battle-pass-format-with-new-essential-warbond-arrowhead-says-this-is-planned-to-be-a-one-off-but-its-happy-to-make-more-if-you-like-it/",
+        "source": "GamesRadar+",
+        "date": "12-01"
+      },
+      {
+        "title": "爆料：RTX 60 系 Rubin 显卡已有排期",
+        "summary": "爆料人 kopite7kimi 在 X 上说基于 Rubin 架构的 GeForce 显卡「已经有了时间表」，PC Gamer 推测可能没有入门级型号。这只是爆料，NVIDIA 没有官宣。",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/next-gen-geforce-cards-flicker-into-view-leaker-suggests-plans-are-afoot-for-rtx-rubin/",
+        "source": "PC Gamer",
+        "date": "12-01",
+        "image": "https://cdn.mos.cms.futurecdn.net/rhWu44sDqYPTAiiJjUGKsE-2560-80.jpg",
+        "image_alt": "GeForce 显卡"
+      },
+      {
+        "title": "Steam 新品节取消后，itch.io 宣布办自己的新游戏节",
+        "summary": "itch.io 发帖说正在筹备一个「新游戏、试玩等」的节日，并征求意见；回复里大多要求禁止 AI 游戏或单独分类，官方暂未回应。",
+        "url": "https://www.gamesradar.com/games/indie-platform-itch-io-doesnt-wait-for-news-of-steam-next-fest-cancellation-to-cool-before-announcing-its-own-festival-for-new-games-demos-and-more/",
+        "source": "GamesRadar+",
+        "date": "12-01"
+      }
+    ],
+    "brief": [
+      {
+        "title": "《幻兽帕鲁》1.0 后 Steam 近期好评 99%",
+        "summary": "近期 1.4 万多条评测 99% 好评，总体 95%，Pocketpair 发行负责人在推特上庆祝。",
+        "url": "https://www.gamesradar.com/games/survival/palworld-achieves-steam-nirvana-the-coveted-99-percent-positive-mark-thanks-to-14-000-recent-reviews-following-1-0-launch/",
+        "source": "GamesRadar+",
+        "date": "12-01"
+      },
+      {
+        "title": "《星露谷物语》1.7 将是最大一次更新",
+        "summary": "ConcernedApe 发了一张皮埃尔杂货店一片狼藉的截图，并说 1.7 看起来会是规模最大的更新；粉丝猜可能加入完整的 Joja 路线，官方没确认。",
+        "url": "https://www.gamesradar.com/games/simulation/stardew-valley-may-finally-get-true-joja-route-fans-theorize-as-concernedapes-latest-post-seemingly-teases-death-of-pierres-shop/",
+        "source": "GamesRadar+",
+        "date": "12-01"
+      },
+      {
+        "title": "前 Valve 编剧：别靠提高门槛治 Steam 的 AI 垃圾游戏",
+        "summary": "《半条命2》《传送门2》编剧 Chet Faliszek 在视频里说，不能「向所有人收 3000 美元」，Steam 能自由发行正是它和主机平台的区别。",
+        "url": "https://www.gamesradar.com/games/steams-ai-slop-problem-shouldnt-be-fixed-by-making-it-harder-to-get-on-valves-platform-half-life-2-and-portal-2-dev-argues-you-cant-just-charge-everybody-usd3-000/",
+        "source": "GamesRadar+",
+        "date": "12-01"
+      },
+      {
+        "title": "《庄园领主》开发者：没用 AI 配音，在 Fiverr 请了真人",
+        "summary": "Greg Styczeń 在 X 上说，独立开发阶段他通过 Fiverr 雇了配音演员，这些录音一直留在游戏里，效果很好。",
+        "url": "https://www.pcgamer.com/games/city-builder/manor-lords-developer-reveals-that-he-doesnt-use-ai-voice-actors-because-theres-a-better-option-and-it-turned-out-really-well/",
+        "source": "PC Gamer",
+        "date": "12-01",
+        "image": "https://cdn.mos.cms.futurecdn.net/39RV38Swd4km7KFgto3EUE-1277-80.jpg",
+        "image_alt": "庄园领主"
+      },
+      {
+        "title": "《Caves of Qud》DLC Diaspora 加入可玩的变异动植物",
+        "summary": "开发者接受 PC Gamer 采访时说，这个 DLC 让他们放手做更怪的东西，可玩的变异动物和植物是项目最早就有的点子。",
+        "url": "https://www.pcgamer.com/games/roguelike/we-are-getting-more-deranged-caves-of-quds-upcoming-dlc-is-letting-its-devs-get-even-weirder/",
+        "source": "PC Gamer",
+        "date": "12-01",
+        "image": "https://cdn.mos.cms.futurecdn.net/b5so2tzrV2KXj8GnQKr7Mm-1920-80.jpg",
+        "image_alt": "Caves of Qud"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "英国 AISI：GPT-6 Astra 攻破其最难网络靶场",
+        "summary": "英国 AI 安全研究所发文称，在关闭网络安全防护的测试中，GPT-6.2 Astra 12 次全部攻破 Zero Energy 靶场，GPT-6 Astra 成功 11 次，GPT-5.6 Sol 一次没成。AISI 说两个模型做出了原创的安全研究，结果符合 OpenAI 自己定的「Critical」网络风险门槛。",
+        "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+        "source": "UK AISI",
+        "date": "12-01",
+        "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b0ec69ef88c57802f789edc_Copy%20of%20Metacard%20(30).png",
+        "image_alt": "AISI 博客配图"
+      },
+      {
+        "title": "亚马逊发布首个开放权重模型 Ergo，1.1 万亿参数",
+        "summary": "亚马逊推出 Ergo，面向长任务和智能体场景。公司称在 Bedrock 上配 Trainium3 每秒输出超过 400 个 token，加速模式接近 2200 个；主打美国制造、企业提示词不外泄，可在 SGLang 和 vLLM 上运行。",
+        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "source": "TechCrunch",
+        "date": "12-01",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
+        "image_alt": "Ergo 配图"
+      },
+      {
+        "title": "据报道 OpenAI 200 亿美元融资难产",
+        "summary": "The Decoder 引述《金融时报》称，OpenAI 以 1.25 万亿美元估值（低于此前的 1.4 万亿）寻求最多 200 亿美元融资，并延长了投资人截止日期；上季度含股权激励亏损约 135 亿美元。OpenAI 对 FT 表示第三季度年化收入增长超过 70%。",
+        "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+        "source": "The Decoder",
+        "date": "12-01",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_anthropic.png",
+        "image_alt": "OpenAI 与 Anthropic 标志"
+      },
+      {
+        "title": "NVIDIA 公布 Nemotron 4 开放模型家族",
+        "summary": "据 The Decoder 报道，NVIDIA 在 GTC 华盛顿发布 Nemotron 4，Super 版 2027 年初先出，之后是 Ultra 和 Lightning，并与多家 AI 实验室和安全公司合作开发。约 85 亿参数的 Nemotron 3.5 Decision 最早 12 月中旬推出。",
+        "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+        "source": "The Decoder",
+        "date": "12-01",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+        "image_alt": "NVIDIA 标志"
+      },
+      {
+        "title": "英国 AISI 致信首相：AI 自研 AI 跑在防护前面",
+        "summary": "据 The Decoder 报道，AISI 在致首相的信中警告，用 AI 开发 AI 可能加速进展，而现有防护措施能否管住更强的系统没有可靠证据。首相据报希望借 G20 主席国身份推动关于人类控制的国际协议。",
+        "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+        "source": "The Decoder",
+        "date": "12-01",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe-1200x670.png",
+        "image_alt": "英国国旗线框图"
+      }
+    ],
+    "notable": [
+      {
+        "title": "Mistral 开源首个多模态嵌入模型",
+        "summary": "据 The Decoder 报道，新模型把文字、图片和视频映射到同一向量空间，总参数 12.4 亿，Apache 2.0 许可，一张 H100 就能跑。在 37 项测试中对比 14 个开放模型，检索成绩只输给 Qwen3-VL-Embedding。",
+        "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+        "source": "The Decoder",
+        "date": "12-01",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+        "image_alt": "Mistral 标志墙"
+      },
+      {
+        "title": "Cerebras 与 NVIDIA 合作做智能体推理",
+        "summary": "多年合作：NVIDIA GB300 NVL72 负责处理提示，Cerebras CS-3 负责生成 token，由 NVIDIA Dynamo 调度。今年在 Cerebras Cloud 上线，2027 年路线图加入 Vera Rubin 和 CS-4/CS-5。",
+        "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+        "source": "NVIDIA",
+        "date": "12-01",
+        "image": "https://iprsoftwaremedia.com/219/files/202612/e28af0e41ba5bb77eaddc721f3f69a95/6b0e4bcf3d63329a6fd60bb2_nvidia-and-cerebras/nvidia-and-cerebras_627c4ab4-6712-4f30-9d0f-b1783499d9da-prv.png?v=627c4ab4-6712-4f30-9d0f-b1783499d9da",
+        "image_alt": "NVIDIA 与 Cerebras"
+      },
+      {
+        "title": "中国电信开源 2850 亿参数模型，用昇腾芯片训练",
+        "summary": "Xing4.1-Preview 是 MoE 模型，每个 token 激活约 170 亿参数，支持 100 万 token 上下文，Apache 2.0 开源。开发方称用 8192 块华为昇腾 910C 训练；跑分为自报，暂无独立测试。",
+        "url": "https://theparameter.ai/a/china-telecom-xing-4-1-ascend-910c/",
+        "source": "The Parameter",
+        "date": "11-30",
+        "image": "https://theparameter.ai/media/china-telecom-xing-4-1-ascend-910c.png?v=20261130a",
+        "image_alt": "中国电信 Xing4.1 配图"
+      },
+      {
+        "title": "Hut 8 与一家前沿 AI 实验室签 72 亿美元、18 年数据中心租约",
+        "summary": "比特币矿企 Hut 8 宣布与一家未具名的前沿模型开发商签约，加上两次续约总额可达约 213 亿美元；约 200 兆瓦电力，目标 2027 年第二季度交付。消息公布后股价早盘涨超 12%。",
+        "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+        "source": "The Block",
+        "date": "12-01",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2298340626-scaled-e1796135018646.jpg",
+        "image_alt": "数据中心"
+      }
+    ],
+    "brief": [
+      {
+        "title": "据报道 Megaspeed 经手 133 亿美元 NVIDIA 受限芯片合同",
+        "summary": "PC Gamer 转述路透社报道，Megaspeed 涉及约 133 亿美元受出口管制的 NVIDIA 芯片合同，其中数十亿与阿里巴巴新加坡子公司有关。美国商务部和司法部联合声明称司法部已牵头刑事调查；Megaspeed 说审查未发现违规。",
+        "url": "https://www.pcgamer.com/hardware/megaspeed-reportedly-had-over-usd13-billion-in-nvidia-contracts-for-export-restricted-ai-hardware-with-some-linked-to-a-subsidiary-of-chinese-firm-alibaba/",
+        "source": "PC Gamer",
+        "date": "12-01",
+        "image": "https://cdn.mos.cms.futurecdn.net/8N9tGF8SW8x4iuVV9hNLRR-2560-80.jpg",
+        "image_alt": "NVIDIA 芯片"
+      },
+      {
+        "title": "智能体浏览器公司 KERNEL 完成 6000 万美元 B 轮",
+        "summary": "Lightspeed 领投，估值 6 亿美元。KERNEL 提供让 AI 智能体保持登录的云端浏览器，公司称已创建 2 亿个浏览器、客户超 4000 家。",
+        "url": "https://thenextweb.com/news/kernel-60m-series-b-lightspeed-ai-agent-browsers",
+        "source": "The Next Web",
+        "date": "12-01",
+        "image": "https://media.thenextweb.com/2026/12/kernel-team-san-francisco-office.jpg",
+        "image_alt": "KERNEL 团队"
+      },
+      {
+        "title": "Tacit 结束隐身，做「无声说话」耳机",
+        "summary": "累计融资 9350 万美元，投资方含 Khosla、亚马逊 Alexa Fund、Arm 和高通。耳机用射频传感器读唇部和下颌动作，售价 499 美元，预计 2027 年秋发货，需待 FCC 批准。",
+        "url": "https://www.securities.io/tacit-emerges-from-stealth-with-us-93-5-million-in-total-funding/",
+        "source": "Securities.io",
+        "date": "12-01",
+        "image": "https://www.securities.io/wp-content/uploads/2026/12/tacit-emerges-from-stealth-with-93-5-million-in-total-funding.jpg",
+        "image_alt": "Tacit 耳机"
+      },
+      {
+        "title": "Waymo 自动驾驶算力选用 AMD 处理器",
+        "summary": "AMD 和 Waymo 宣布多年合作，Waymo 用 AMD 嵌入式 x86 处理器做感知、规划和实时控制。AMD 股价当天涨约 8%。",
+        "url": "https://www.fool.com/investing/2026/12/01/amd-s-waymo-deal-is-a-bigger-than-it-looks/",
+        "source": "The Motley Fool",
+        "date": "12-01",
+        "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb8f575aebcbe1dbd3a556e9159ec1148c53891cd-1440x810.jpg&w=1200&op=resize",
+        "image_alt": "AMD 芯片"
+      },
+      {
+        "title": "Google Search Console 开始显示 AI 搜索带来的点击",
+        "summary": "据 The Decoder 报道，站长现在能看到 AI Overviews 和 AI Mode 的点击量和点击率，不只是展示次数；按查询分组逐步上线，出于隐私不列出单条查询。",
+        "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+        "source": "The Decoder",
+        "date": "12-01",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/10/google_synthid.png",
+        "image_alt": "Google 标志"
+      }
+    ]
+  }
+}
