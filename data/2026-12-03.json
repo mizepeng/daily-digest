@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-03",
+  "updated": "2026-12-02T23:53:53Z",
+  "games": {
+    "important": [
+      {
+        "title": "Take-Two 下架 7000 多个 GTA 6 非官方 PC 移植项目，文件里提到「商业发行」",
+        "summary": "Take-Two 在 GitHub 公开的 DMCA 通知里说，下架是为了阻止「在 Take-Two 商业发行之前」出现可运行的 GTA 6 PC 版，涉及 7855 个仓库，11 份通知里 10 份针对 PC 移植。GamesRadar+ 认为这是官方首次间接承认会出 PC 版，但 Rockstar 还没正式宣布。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+        "source": "GamesRadar+",
+        "date": "12-02"
+      },
+      {
+        "title": "Rockstar 联合创始人 Dan Houser 的新开放世界游戏进入全面开发",
+        "summary": "Absurd Ventures 宣布，Absurdaverse 系列的开放世界新作已进入「全面开发」，Dan Houser 任创意总监兼首席编剧，由 Smilegate 发行。游戏暂无名字。",
+        "url": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
+        "source": "PC Gamer",
+        "date": "12-02",
+        "image": "https://cdn.mos.cms.futurecdn.net/TGnMkngHyqVbn7UkeTz2tf-1570-80.jpg",
+        "image_alt": "Dan Houser"
+      },
+      {
+        "title": "《腐烂国度3》2027 年 3 月 2 日抢先体验",
+        "summary": "PC Gamer 转述 IGN：游戏 2027 年 3 月 2 日在 Steam 和 Xbox PC 预览计划开启抢先体验，由 Secret Mode 发行。Undead Labs 在微软裁撤工作室后已独立，成为员工持股公司。",
+        "url": "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
+        "source": "PC Gamer",
+        "date": "12-02",
+        "image": "https://cdn.mos.cms.futurecdn.net/28xGPbRvCYzWc8PecC6P5j-1920-80.png",
+        "image_alt": "腐烂国度3"
+      },
+      {
+        "title": "Twitch CEO Dan Clancy 将卸任",
+        "summary": "Clancy 在官方博客宣布，找到继任者后就离任，之后仍会在 Twitch 直播。他 2019 年加入 Twitch，2023 年起任 CEO。",
+        "url": "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/",
+        "source": "PC Gamer",
+        "date": "12-02",
+        "image": "https://cdn.mos.cms.futurecdn.net/7X22t5JdfdjLDvvptckum4-2560-80.jpg",
+        "image_alt": "Twitch"
+      },
+      {
+        "title": "独立开发者：Steam 审核拖了一个月，首发曝光掉了 98%",
+        "summary": "《Food Devils》开发商 Studio Daimon 发公开信说，原定 11 月 3 日的抢先体验因 Steam 审核近一个月而推迟，他们认为是 AI 垃圾游戏堵塞了审核队列；首页曝光从至少 140 万降到 1.7 万，收入比预期低约七成。总监说已负债 8 万多美元，正在卖房给员工发工资。",
+        "url": "https://www.gamesradar.com/games/devs-of-fire-emblem-like-rpg-say-valves-screwups-cost-them-98-percent-of-their-steam-launch-momentum-im-now-selling-my-house/",
+        "source": "GamesRadar+",
+        "date": "12-02"
+      }
+    ],
+    "notable": [
+      {
+        "title": "调查：六成 PC 玩家认为 Steam 是垄断，但多数仍喜欢它",
+        "summary": "Rokky 委托 Sapio Research 调查了 1500 名美英 Steam 玩家：61% 认为 Steam 垄断，77% 对平台整体有好感，56% 不满 30% 抽成，69% 过去一年在 Steam 以外买过 Steam 游戏或激活码。",
+        "url": "https://www.gamesradar.com/games/most-pc-gamers-think-steam-is-a-monopoly-survey-finds-but-they-love-valves-store-anyway/",
+        "source": "GamesRadar+",
+        "date": "12-02"
+      },
+      {
+        "title": "itch.io 新游戏节定在 2 月，AI 游戏不禁但须披露",
+        "summary": "itch.io 宣布 2 月举办「New Games, Demos and More」节，已开放报名，面向首次发布或大更新的游戏。规则禁止「批量生成的 AI 垃圾页面」，所有页面都要标注 AI 使用情况。",
+        "url": "https://www.gamesradar.com/games/itch-io-announces-its-own-steam-next-fest-but-games-made-with-ai-arent-entirely-banned-despite-user-feedback/",
+        "source": "GamesRadar+",
+        "date": "12-02"
+      },
+      {
+        "title": "《Marathon》撤离模式加入安全口袋，只限 Rook",
+        "summary": "Bungie 说明，Rook 不能背背包，初始 4x2 背包可升一次到 4x4，自然死亡时保留背包物品；下周的 Symbiosis 更新还加入常驻 PvE 模式，阵营装备取代赞助套装。",
+        "url": "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/",
+        "source": "PC Gamer",
+        "date": "12-02",
+        "image": "https://cdn.mos.cms.futurecdn.net/pP7o5Hxg8SXqCBNXL74x2c-1920-80.jpg",
+        "image_alt": "Marathon"
+      },
+      {
+        "title": "《沙丘：觉醒》上线外观商城引争议",
+        "summary": "Funcom 在 Steam 说，开商城是为了继续做免费内容；商城随免费资料片 Blood and Ice 上线。玩家反应两极，有人嫌贵、不满限时购买，也有人觉得反正是可选的。",
+        "url": "https://www.gamesradar.com/games/survival/dune-awakening-stirs-controversy-with-optional-shop-as-funcom-says-it-needs-it-to-keep-working-on-free-features-and-gameplay-updates-for-the-survival-mmo/",
+        "source": "GamesRadar+",
+        "date": "12-02"
+      },
+      {
+        "title": "据报道 Rockstar 员工担心组工会会影响 GTA 6 奖金",
+        "summary": "GamesRadar+ 转述彭博社报道：11 月的投票中超过 75% 员工反对承认工会；高层据称表示组工会后无法再谈个人薪酬，让期待 GTA 6 奖金的员工担心。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses/",
+        "source": "GamesRadar+",
+        "date": "12-02"
+      },
+      {
+        "title": "Intel 预告 Core Ultra Series 4，CES 2027 揭晓",
+        "summary": "Intel 在 X 上发倒计时预告「Core Ultra Series 4 即将到来」，1 月 5 日 CES 有全球发布活动。传闻 Nova Lake 会带大容量末级缓存。",
+        "url": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/",
+        "source": "PC Gamer",
+        "date": "12-02",
+        "image": "https://cdn.mos.cms.futurecdn.net/PMoa2WGKet4vA7bkuGN6EA-1920-80.jpg",
+        "image_alt": "Intel Core Ultra"
+      }
+    ],
+    "brief": [
+      {
+        "title": "Steam Frame 更新到 SteamOS 0.5",
+        "summary": "Valve 的更新改善了画质、房间透视、音频和连接，眼动追踪自校准和延迟更好，并修复开机卡住的问题。",
+        "url": "https://www.pcgamer.com/hardware/vr-hardware/new-steam-frame-os-update-packs-in-48-improvements-as-valves-vr-headset-just-keep-getting-better-and-better/",
+        "source": "PC Gamer",
+        "date": "12-02",
+        "image": "https://cdn.mos.cms.futurecdn.net/oKvebbkBzQt69UNYmB2DTn-1920-80.jpg",
+        "image_alt": "Steam Frame"
+      },
+      {
+        "title": "《使命召唤：现代战争4》DMZ 加入 PvE 选项",
+        "summary": "在 Hajin 地图部署时可选对抗或中立 PvE 大厅；PvP 大厅经验多 20%，并有更多现金和稀有战利品。",
+        "url": "https://www.pcgamer.com/games/call-of-duty/call-of-duty-modern-warfare-4-has-added-a-pve-option-to-dmz-but-itll-have-fewer-incentives-than-its-pvp-counterpart/",
+        "source": "PC Gamer",
+        "date": "12-02",
+        "image": "https://cdn.mos.cms.futurecdn.net/4y7D5vsqdcXqybVk8Gsrji-2000-80.jpg",
+        "image_alt": "现代战争4 DMZ"
+      },
+      {
+        "title": "《最终幻想14》临时开放北美和欧洲数据中心互访",
+        "summary": "史克威尔艾尼克斯称这是临时措施，反馈好的话会考虑永久保留。",
+        "url": "https://www.pcgamer.com/games/final-fantasy/final-fantasy-14-has-brought-americans-and-europeans-together-and-its-off-to-a-surprisingly-great-start/",
+        "source": "PC Gamer",
+        "date": "12-02",
+        "image": "https://cdn.mos.cms.futurecdn.net/3qwcRy87A2yFXxdhA74TK6-2000-80.jpg",
+        "image_alt": "最终幻想14"
+      },
+      {
+        "title": "《暗黑破坏神4》第 16 赛季开局封掉热门练级道具",
+        "summary": "暴雪在论坛说，几件来自 Sack of Ill Trinkets 的戒指和护身符暂时无法获取，后续再公布处理方式。",
+        "url": "https://www.gamesradar.com/games/diablo/blizzard-kicks-off-diablo-4-season-16-by-disabling-a-popular-leveling-exploit/",
+        "source": "GamesRadar+",
+        "date": "12-02"
+      },
+      {
+        "title": "《Dressmaker》12 月 5 日大更新",
+        "summary": "开发者说更新加入雪纺、薄纱等透明面料，邮购委托和新游戏+；泛光效果默认关闭，照顾光敏玩家。",
+        "url": "https://www.pcgamer.com/games/sim/dressmaker-is-getting-a-huge-update-this-week-its-so-good-that-it-makes-me-want-to-finish-the-game/",
+        "source": "PC Gamer",
+        "date": "12-02",
+        "image": "https://cdn.mos.cms.futurecdn.net/mprrQPBVffiHwrRQFfBXie-1920-80.png",
+        "image_alt": "Dressmaker"
+      },
+      {
+        "title": "GameMaker 给开源贡献定 AI 规则",
+        "summary": "GameMaker 负责人发文：不要用 AI 生成大段代码，不要用 AI 做面向用户的素材，也不要让 AI 智能体代你提交代码；非英语母语者可以用机器翻译。",
+        "url": "https://www.gamesradar.com/games/game-engine-behind-iconic-indie-games-like-undertale-enforces-new-ai-guidelines-to-stop-low-effort-contributions/",
+        "source": "GamesRadar+",
+        "date": "12-02"
+      },
+      {
+        "title": "EA《漫威钢铁侠》将重新亮相",
+        "summary": "游戏官方账号说「这次是真的」，完整预告定在太平洋时间 12 月 3 日早 8 点（新加坡时间 4 日零点）。这款游戏 2022 年公布，由 Motive 开发。",
+        "url": "https://www.gamesradar.com/games/action/marvels-iron-man-set-for-a-re-reveal-4-years-after-ea-originally-announced-the-game-for-real-this-time/",
+        "source": "GamesRadar+",
+        "date": "12-02"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "AWS 首次让 Claude 跑进客户自己的机房",
+        "summary": "AWS 在 re:Invent 上宣布，企业可以通过 AWS AI Factories 和 Bedrock 在自家数据中心使用 Anthropic 的 Claude；新的 Claude Managed Agents 让智能体在客户自己的 AWS 环境里运行。AWS 称 Nitro v7 保证提示、输出和上传文件 AWS 和 Anthropic 都看不到。",
+        "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "source": "TechCrunch",
+        "date": "12-02",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+        "image_alt": "AWS re:Invent"
+      },
+      {
+        "title": "美国 NSA 等三部门：AI 公司的新发现影响部分加密系统",
+        "summary": "NSA、CISA 和白宫国家网络总监办公室发联合声明，说 AI 公司披露了「影响部分现用加密系统安全」的新发现，但「不构成即时、广泛的威胁」。NSA 同时要求最敏感的系统立即加快迁移到抗量子密码。",
+        "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+        "source": "The Record",
+        "date": "12-02",
+        "image": "https://cms.therecord.media/uploads/anton_maksimov_5642_su_Ho_Tybva3_HQI_unsplash_1_deeae52818.jpg",
+        "image_alt": "加密示意图"
+      },
+      {
+        "title": "Google 发布实时语音模型 Gemini 4 Live 和同传版",
+        "summary": "据 The Decoder 报道，Google 称 Gemini 4 Live 首次响应只要 0.39 秒，比 Gemini 3.8 Live 快三倍多；Live Translate 支持 70 多种语言，进入 Google 翻译，两者 12 月 10 日起登陆 AI 眼镜。",
+        "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+        "source": "The Decoder",
+        "date": "12-02",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/09/gemini_voice_audio.png",
+        "image_alt": "Gemini 语音"
+      },
+      {
+        "title": "OpenAI 后台智能体 Dots 开放给欧洲用户",
+        "summary": "据 The Decoder 报道，Dots 向欧洲经济区、英国和瑞士的付费个人和企业用户开放，抢在 Meta 和 Anthropic 的同类产品之前。Dots 在云端持续运行，只读查看用户连接的邮箱和日历；ChatGPT Wallet 仍只限美国。",
+        "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+        "source": "The Decoder",
+        "date": "12-02",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/Dots-landscape-scaled.png",
+        "image_alt": "OpenAI Dots"
+      },
+      {
+        "title": "微软披露一起借助 AI 工具入侵运营商的攻击",
+        "summary": "据 The Hacker News 转述微软报告，攻击者用 CyberStrikeAI 控制台入侵一家未具名网络运营商，13 分钟内在三台服务器上放置后门；微软说没有证据显示攻击完全自主，另在政府、零售、电信、支付和铁路行业发现七起类似入侵。",
+        "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+        "source": "The Hacker News",
+        "date": "12-02",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg",
+        "image_alt": "微软安全报告配图"
+      }
+    ],
+    "notable": [
+      {
+        "title": "黎曼猜想证明的百万奖金，克雷研究所还没决定给不给",
+        "summary": "The Decoder 转述 BBC：Anthropic 数学家 Levent Alpöge 说他借助 Claude 完成了证明，但克雷数学研究所所长表示规则制定于 AI 出现之前，要求正式发表、等待两年并获学界广泛认可。目前证明只通过了 Lean 形式化验证。",
+        "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+        "source": "The Decoder",
+        "date": "12-02",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/clay_institute_riemann.png",
+        "image_alt": "克雷数学研究所"
+      },
+      {
+        "title": "DeepMind 开源细胞反应模型 CellGemma",
+        "summary": "据 The Decoder 报道，模型基于 Gemma 4 E4B，用 5.64 亿多个细胞状态训练，一张 GPU 就能跑，Apache 2.0 开源。DeepMind 称在模拟中找到能让甲状腺癌细胞更容易被 CAR-T 细胞攻击的药物，并已在实验室验证。",
+        "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+        "source": "The Decoder",
+        "date": "12-02",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepmind_cellgemma.png",
+        "image_alt": "CellGemma"
+      },
+      {
+        "title": "Google 在佐治亚州投 170 亿美元建数据中心",
+        "summary": "Google 宣布在哥伦比亚县建 170 亿美元园区，提供 450 个长期岗位和数千个建设岗位，另拿出 1500 万美元用于当地能源项目。",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+        "source": "Google",
+        "date": "12-02",
+        "image": "https://blog.google/static/blogv2/images/google-1440x754.jpg?version=pr20261117-1738",
+        "image_alt": "Google 标志"
+      },
+      {
+        "title": "新墨西哥州起诉马斯克和 X，指 Grok 生成大量色情图片",
+        "summary": "据《阿尔伯克基日报》报道，州司法部在诉状中指控 Grok 九天内生成约 300 万张性化图片，其中 2.3 万张涉及儿童，要求每次故意违法罚款 5000 美元。被告暂未回应。",
+        "url": "https://www.abqjournal.com/news/nm-doj-sues-elon-musk-alleging-ai-model-generated-child-sex-abuse-material/3172280",
+        "source": "Albuquerque Journal",
+        "date": "12-01",
+        "image": "https://image.abqjournal.com/430837.jpg?imageId=430837&x=0&y=0&cropw=100&croph=84.87&panox=0&panoy=0&panow=100&panoh=84.87&width=1200&height=683",
+        "image_alt": "新墨西哥州司法部"
+      },
+      {
+        "title": "美众议员称黄仁勋闭门问询中承认有芯片流入中国",
+        "summary": "众议院外委会民主党首席议员 Meeks 发声明，称黄仁勋在问询中同意部分 NVIDIA 芯片被转运到中国。这是议员单方面的说法，NVIDIA 的回应不在声明里。",
+        "url": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/",
+        "source": "美国众议院外委会民主党",
+        "date": "12-01"
+      }
+    ],
+    "brief": [
+      {
+        "title": "Ora 结束隐身，融资 7500 万美元让网站适配 AI 智能体",
+        "summary": "红杉和 Index 领投种子轮、Bessemer 领投 A 轮，投后估值 4.35 亿美元。公司自称内部研究显示，智能体浏览为人设计的网站要多花 45 倍 token。",
+        "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+        "source": "TechCrunch",
+        "date": "12-02",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
+        "image_alt": "Ora 创始人"
+      },
+      {
+        "title": "Motional 在拉斯维加斯 Uber 上开跑无人驾驶",
+        "summary": "Uber 乘客在拉斯维加斯大道、市中心等区域可能被派到无人驾驶的 Motional 车，不加价；不去机场和高速。拉斯维加斯成为 Uber 上首个有两家无人驾驶伙伴的美国城市。",
+        "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+        "source": "TechCrunch",
+        "date": "12-02",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
+        "image_alt": "Motional 无人车"
+      },
+      {
+        "title": "韩国用户在 Claude 里扬言炸 Anthropic，警方上门",
+        "summary": "据 The Decoder 转述韩国媒体，Anthropic 把这条威胁转给 FBI，FBI 通知韩国警方；警察带特警上门没发现爆炸物，按玩笑处理。",
+        "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+        "source": "The Decoder",
+        "date": "12-02",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/alarm_chat-1200x670.png",
+        "image_alt": "聊天警报示意图"
+      },
+      {
+        "title": "Bret Taylor 开源 Truss，一门给 AI 写代码用的语言",
+        "summary": "项目说明称 Truss 是「为智能体编写的软件设计的编程语言」，带契约和形式化正确性证明，Apache 2.0 许可，目前只是原型。",
+        "url": "https://github.com/finiteloop/truss",
+        "source": "GitHub",
+        "date": "12-02",
+        "image": "https://opengraph.githubassets.com/a64cf8442715893a00a0ea5ece98a453f33236c1d8fcd6cdc67238d1f10862d1/finiteloop/truss",
+        "image_alt": "Truss 仓库"
+      }
+    ]
+  }
+}
