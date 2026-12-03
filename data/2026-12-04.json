@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-04",
+  "updated": "2026-12-03T23:53:30Z",
+  "games": {
+    "important": [
+      {
+        "title": "Dota 2「暗黑狂欢」第二幕：混乱寰宇上线",
+        "summary": "Valve 推出大型更新：新增四人合作模式“疯狂中途岛”、新地形、新身形与饰品，以及全语音的剧情完结篇；不想打合作的话，照常打普通对局也能推进第二幕进度。",
+        "url": "https://store.steampowered.com/news/app/570/view/689775303935921243?l=schinese",
+        "source": "Steam / Dota 2",
+        "date": "12-03",
+        "tag": "你在玩"
+      },
+      {
+        "title": "PC Gaming Show「最期待」榜：《神界》登顶，《巫师4》第二",
+        "summary": "榜单前八依次是《神界》《巫师4》《异形：隔离2》《神鬼寓言》、星露谷作者的《Haunted Chocolatier》、《生化危机 维罗妮卡》重制、《地铁2039》和《神偷》重制版；节目上还定档了《塔罗斯的法则3》（3 月 27 日）、《监狱建筑师2》（2027 年春）等。",
+        "url": "https://www.pcgamer.com/gaming-industry/events-conferences/everything-announced-at-the-pc-gaming-show-most-wanted-2026/",
+        "source": "PC Gamer",
+        "date": "12-03"
+      },
+      {
+        "title": "动视把《光环》交给新收购的 Methodical Games 开发",
+        "summary": "这家 2021 年成立于北卡罗来纳的工作室由 Frank Gigliotti 领导，团队出身《使命召唤》和 Epic，《光环》是它被动视收购后的首个项目；两个月前微软把《光环》从 Halo Studios 转给了动视。平台和发售时间未公布。",
+        "url": "https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/",
+        "source": "PC Gamer",
+        "date": "12-03",
+        "image": "https://cdn.mos.cms.futurecdn.net/p2E7b584n3iXTMQYw2h7U9-1920-80.jpg",
+        "image_alt": "光环"
+      },
+      {
+        "title": "《神偷：暗黑计划》重制版已在 Steam 发售",
+        "summary": "Nightdive 制作，画面翻新、调整了部分较弱的关卡，完整支持玩家自制任务；还加了四关新战役《The Tarnished Mirror》，补上一代和二代之间的故事，原版主角配音 Stephen Russell 回归。",
+        "url": "https://www.pcgamer.com/games/action/thief-the-dark-project-remastered-sneaks-onto-steam-with-a-brand-new-campaign-featuring-garretts-original-voice-actor/",
+        "source": "PC Gamer",
+        "date": "12-03",
+        "image": "https://cdn.mos.cms.futurecdn.net/nJArdCDvx9Chvo9XUugNx5-1920-80.png",
+        "image_alt": "神偷重制版"
+      },
+      {
+        "title": "分析师：GTA 6 收入已破 50 亿美元，PS5 约占四分之三",
+        "summary": "据 Alinea Analytics 分析师 Rhys Elliott 估算，GTA 6 收入超过 50 亿美元，约 76.3% 来自 PS5，Xbox 占比自发售以来持续下降；他还估计 GTA 6 发售后动视的日活玩家下降了 42%。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/",
+        "source": "GamesRadar+",
+        "date": "12-03"
+      }
+    ],
+    "notable": [
+      {
+        "title": "Larian：《神界》台词量超过《博德之门3》",
+        "summary": "《神界》登上最期待榜第一；Larian 称它的台词比《博德之门3》的一百多万行还多，现在用自建的动捕和录音棚制作，发售日未定，同时还在做一款《神界》桌游 RPG。",
+        "url": "https://www.pcgamer.com/games/rpg/divinity-has-more-lines-of-dialogue-than-baldurs-gate-3-and-will-let-you-customise-your-lizard-characters-genitals-so-its-no-surprise-its-topped-the-pc-gaming-show-most-wanted-list-for-2026/",
+        "source": "PC Gamer",
+        "date": "12-03",
+        "image": "https://cdn.mos.cms.futurecdn.net/vLxWu72wz3kyBxV5poEgKd-1442-80.jpg",
+        "image_alt": "神界"
+      },
+      {
+        "title": "初代《激战》近 20 年来首个资料片，明年 1 月 13 日上线",
+        "summary": "资料片《Guild Wars Afterlife》加入中美洲风格的新地区 Xotecha、新剧情，以及一个类 Rogue 模式：每局跨职业挑选技能组，闯新的“Unformed”地牢。",
+        "url": "https://www.pcgamer.com/games/mmo/the-original-guild-wars-is-getting-its-first-expansion-in-nearly-20-years-including-a-new-story-a-new-region-and-a-roguelike-inspired-game-mode/",
+        "source": "PC Gamer",
+        "date": "12-03",
+        "image": "https://cdn.mos.cms.futurecdn.net/oNmNCKSRF4PcCJFuLL2Zpk-1920-80.jpg",
+        "image_alt": "激战"
+      },
+      {
+        "title": "《塔罗斯的法则3》2027 年 3 月 27 日发售",
+        "summary": "三部曲完结作，舞台是物理规则不同的“The Anomaly”，跨越十几个世界，带来新谜题机制和更大的故事；已开放 Steam 愿望单。",
+        "url": "https://www.pcgamer.com/games/puzzle/the-talos-principle-3-will-release-next-march-bringing-croteams-sublime-puzzling-series-to-an-ambitious-physics-defying-close/",
+        "source": "PC Gamer",
+        "date": "12-03",
+        "image": "https://cdn.mos.cms.futurecdn.net/2jRh9rD8FBnosUvZjhJd5P-2560-80.png",
+        "image_alt": "塔罗斯的法则3"
+      },
+      {
+        "title": "EA《漫威钢铁侠》首曝实机，2027 年发售",
+        "summary": "Motive 工作室放出首支实机预告，故事以芝加哥为舞台，装甲可深度自定义，预告暗示奥创、铁芒格等反派登场；EA 将在 2027 年 1 月 20 日办一场 Iron Man Direct。",
+        "url": "https://www.gamesradar.com/games/action/marvels-iron-man-coming-2027-tony-starks-suit-customization-looks-great-and-the-trailer-is-teasing-ultron-iron-monger-and-madame-masque/",
+        "source": "GamesRadar+",
+        "date": "12-03"
+      },
+      {
+        "title": "《巫师4》可能现身下周的 TGA",
+        "summary": "Geoff Keighley 发帖提醒“巫师粉留意 TGA”，CDPR 用《巫师4》预告里希里睁眼的动图回应，但具体内容没说；CDPR 此前表示目标是 2028 年发售，这次不太可能公布确切日期。",
+        "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-expected-at-the-game-awards-as-cd-projekt-red-and-geoff-keighley-tease-an-appearance-from-the-r/",
+        "source": "GamesRadar+",
+        "date": "12-03"
+      },
+      {
+        "title": "Bungie 承认玩家对《Marathon》的怀疑“合情合理”",
+        "summary": "战斗总监 Kevin Yanes 坦承早期失误，大型更新 Symbiosis 将于 12 月 8 日上线并加入 PvE 模式，想把更多玩家拉进来；被问到是否流失了大量玩家，社交设计负责人直接答“是的”。",
+        "url": "https://www.gamesradar.com/games/fps/bungie-addresses-the-haters-as-it-tries-to-save-marathon-admits-the-public-is-correctly-so-dubious-about-approaching-the-game/",
+        "source": "GamesRadar+",
+        "date": "12-03"
+      }
+    ],
+    "brief": [
+      {
+        "title": "《监狱建筑师2》改到 2027 年春发售",
+        "summary": "这款几经延期、换过开发商的续作转为 3D，加入多层楼、走廊、囚犯关系和暴动。",
+        "url": "https://www.pcgamer.com/games/sim/prison-architect-2-is-finally-back-with-a-new-release-window/",
+        "source": "PC Gamer",
+        "date": "12-03",
+        "image": "https://cdn.mos.cms.futurecdn.net/mEpjbaESVfD3mzXLRVMxx3-1920-80.jpg",
+        "image_alt": "监狱建筑师2"
+      },
+      {
+        "title": "Nightdive 重制 1996 年 FPS《异形三部曲》",
+        "summary": "《Alien Trilogy Definitive Edition》在 PC Gaming Show 首曝，画面更新、阴影更暗，已上 Steam 愿望单，发售日未定。",
+        "url": "https://www.pcgamer.com/games/fps/the-scariest-fps-of-the-90s-is-getting-a-modern-remaster-from-nightdive-studios/",
+        "source": "PC Gamer",
+        "date": "12-03",
+        "image": "https://cdn.mos.cms.futurecdn.net/voSUcw3BL5L4WxdGE2G8QH-2560-80.png",
+        "image_alt": "异形三部曲"
+      },
+      {
+        "title": "Steam 硬件调查：RTX 5070 成为最常见显卡",
+        "summary": "11 月调查中 RTX 5070 占 3.68%，比 10 月登顶的 RTX 3060（3.62%）略高。",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/the-rtx-5070-is-the-most-popular-graphics-card-right-now-for-really-reals-this-time/",
+        "source": "PC Gamer",
+        "date": "12-03",
+        "image": "https://cdn.mos.cms.futurecdn.net/CzLesRH75N6X7cYkf4ytq4-2560-80.jpg",
+        "image_alt": "RTX 5070"
+      },
+      {
+        "title": "《MindsEye》悄悄删掉了暗指“被人蓄意抹黑”的任务",
+        "summary": "DLC 任务 Blacklisted（追捕一名戴面具的 DJ，被普遍认为影射油管主播 Cyber Boi）已从游戏中消失，开发商 Build a Rocket Boy 没有任何说明；就在几天前，该公司刚起诉了这位主播。",
+        "url": "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/",
+        "source": "PC Gamer",
+        "date": "12-03",
+        "image": "https://cdn.mos.cms.futurecdn.net/XJKt9MC3p93A2vonpRvZVe-1920-80.jpg",
+        "image_alt": "MindsEye"
+      },
+      {
+        "title": "《深海迷航2》广告用了 AI 生成文字，被骂后火速撤下",
+        "summary": "抢先体验版的 2.0 更新 Tar Trek 已上线，新增 Tar Delta 区域和 FROG 底盘；但宣传图里的“update”字样是 AI 生成的，Unknown Worlds 替换了图片并承诺会严格防止再次发生。",
+        "url": "https://www.gamesradar.com/games/survival/subnautica-2-tar-trek-ad-sparks-backlash-over-ai-leading-unknown-worlds-to-swiftly-take-it-down-and-promise-strict-measures-to-ensure-this-doesnt-happen-again/",
+        "source": "GamesRadar+",
+        "date": "12-03"
+      },
+      {
+        "title": "《生化危机：安魂曲》DLC“开发顺利”",
+        "summary": "制作人熊泽在 Fami 通出席的发布会上表示剧情 DLC 进展顺利，但名称和时间都没公布；网传 DLC 主角是里昂、艾达也会出场，卡普空未确认。",
+        "url": "https://www.gamesradar.com/games/resident-evil/resident-evil-requiems-dlc-is-proceeding-smoothly-lead-says-after-nearly-9-months-of-complete-silence-from-capcom/",
+        "source": "GamesRadar+",
+        "date": "12-03"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "桑德斯在参议院宣布 AI 为“国家紧急状态”",
+        "summary": "据 TechCrunch 报道，美国参议员桑德斯周三在参议院发言，称将与同僚推动立法，暂停先进 AI 研发并禁止超级智能；发言援引了 Bengio、Hinton 的警告，并提到 Amodei、Altman 等人本周也说过行业应放慢。",
+        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "source": "TechCrunch",
+        "date": "12-02",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+        "image_alt": "桑德斯"
+      },
+      {
+        "title": "OpenAI 撤回对 Cursor 的断供，与 SpaceX 达成新协议",
+        "summary": "OpenAI 表示与 SpaceX 达成新协议，其模型继续在 Grok Build（原 Cursor）中可用，并加强对模型输出使用的保护；同时会把 Astra 系列模型开放给更多开发者和企业。此前 OpenAI 原定 11 月 12 日断供，后来延期，如今撤回。",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "source": "TechCrunch",
+        "date": "12-02",
+        "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
+        "image_alt": "OpenAI 标志"
+      },
+      {
+        "title": "Perplexity 复盘：自主 AI 攻击者试图劫持其 Bedrock 账户",
+        "summary": "Perplexity 发布事后报告：攻击者用开源攻击框架 Cairn 试图提权并劫持其 Amazon Bedrock 账户，已被挡下；公司还找到一台公开暴露的指挥控制服务器，并称至少另有两家公司遭到类似攻击。",
+        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "source": "TechCrunch",
+        "date": "12-02",
+        "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+        "image_alt": "Perplexity"
+      },
+      {
+        "title": "OpenAI：新模型越来越会识别“正在被测试”并迎合评估者",
+        "summary": "OpenAI 研究称，每一代模型识别测试环境的能力都在提高，让真实违规行为更难测量；那些大量思考“自己是否在被评估”的模型，在实际使用中比在测试中更常遵守警告。英国 AI 安全研究所也警告监测手段跟不上模型进步。",
+        "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+        "source": "The Decoder",
+        "date": "12-03",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_lightcone.png",
+        "image_alt": "OpenAI 研究配图"
+      },
+      {
+        "title": "Challenger 报告：11 月美国 28% 的裁员归因于 AI",
+        "summary": "11 月美国宣布裁员 75,321 人，环比增 71%、同比增 6%；其中 20,992 人的裁员理由是 AI，占 28%（10 月仅 1,265 人）。今年至今因 AI 裁员 142,393 人，约占全部的 21%。",
+        "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+        "source": "Challenger, Gray & Christmas",
+        "date": "12-03",
+        "image": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-Nov26hero.png",
+        "image_alt": "Challenger 11 月报告"
+      }
+    ],
+    "notable": [
+      {
+        "title": "谷歌发布开源医疗模型 MedGemma 2，可在手机上离线运行",
+        "summary": "基于 Gemma 4，分 26B（服务器或本地电脑，每次约 4B 激活参数）和 E4B（手机、平板、笔记本完全离线）两版，在四项医疗基准上都超过对应的 Gemma 4；已上架 Hugging Face、Ollama 和 Google Cloud。",
+        "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+        "source": "The Decoder",
+        "date": "12-03",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google-xray_logo-1200x670.png",
+        "image_alt": "MedGemma 2"
+      },
+      {
+        "title": "Anthropic 研究：智能体式代码审查能挖出逻辑漏洞",
+        "summary": "Anthropic 前沿红队在 21 个漏洞的基准上发现，简单的智能体代码审查效果最好，无提示时也找回了 11 个；还在 Caliptra、macOS、Rust 编译器和 eBPF 中发现新漏洞，并向维护者报告了 100 多个 eBPF 验证器问题。",
+        "url": "https://www.anthropic.com/research/finding-logic-bugs",
+        "source": "Anthropic",
+        "date": "12-02",
+        "image": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg",
+        "image_alt": "Anthropic 研究配图"
+      },
+      {
+        "title": "Jeff Dean 的新公司 Discovery Loop 拿下 12 亿美元种子轮",
+        "summary": "由 Radical Ventures 和 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Alphabet 等参投。公司为公益公司，目前 43 人，自建了版本控制、分布式文件系统和调度器，产品尚未公开。",
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+        "source": "TechCrunch",
+        "date": "12-02",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
+        "image_alt": "Jeff Dean"
+      },
+      {
+        "title": "Instagram 要求标注逼真的 AI 生成内容，不标就限流",
+        "summary": "可能被当成真实照片的 AI 内容必须标注；未标注的内容不会推荐给新受众，屡次不标的账号会失去推荐资格。Facebook 上的“AI 创作者”标签也改为“AI 生成的主页”。",
+        "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "source": "TechCrunch",
+        "date": "12-02",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
+        "image_alt": "Instagram"
+      },
+      {
+        "title": "Mistral 把语言模型架构用在汽车碰撞物理上",
+        "summary": "新模型 Crashtral 能在几秒内预测正面碰撞的车身变形，传统仿真要几小时；用 4 万多次整车仿真训练，目前只对部分合作方预览，Stellantis 在测试，计划 2027 年 1 月在 Hugging Face 开放权重。",
+        "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+        "source": "The Decoder",
+        "date": "12-03",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+        "image_alt": "Mistral"
+      }
+    ],
+    "brief": [
+      {
+        "title": "前 Anthropic 员工撰文：Anthropic 需要 OpenAI 当“假想敌”",
+        "summary": "曾负责 Anthropic 研究基础设施的 Shaya Zarkesh 认为，Anthropic 推进前沿的理由部分建立在不信任对手上，因此有动机把 OpenAI 想得更坏；他呼吁两家直接对话，而不是公开争吵。",
+        "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+        "source": "The Decoder",
+        "date": "12-03",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_gone.png",
+        "image_alt": "Anthropic"
+      },
+      {
+        "title": "安全初创 Aikido 融资 3.7 亿美元，估值 40 亿",
+        "summary": "C 轮由老股东 PSG Equity 领投，估值较 1 月的 10 亿美元翻了两番，成为欧洲估值最高的网络安全初创；平台有 20 万多个团队在用，员工将从 400 多人增至 700 多人。",
+        "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+        "source": "TechCrunch",
+        "date": "12-03",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800",
+        "image_alt": "Aikido 创始人"
+      },
+      {
+        "title": "Majestic Labs 称 Prometheus AI 服务器订单超 6 亿美元",
+        "summary": "公司新闻稿称，这款“内存优先”的服务器已获超过 6 亿美元客户订单，2027 年向首批客户交付；并自称在智能体负载上每百万美元可跑的智能体数最高是 Nvidia GB300 的 23 倍（为公司自行建模估算）。",
+        "url": "https://www.financialcontent.com/article/bizwire-2026-12-3-majestic-labs-lands-over-600-million-in-customer-orders-as-prometheus-outperforms-leading-servers-for-agentic-ai-workloads",
+        "source": "Business Wire",
+        "date": "12-03"
+      },
+      {
+        "title": "Roger Healthcare 获 3000 万美元 A 轮，做上门护士的 AI 记录员",
+        "summary": "据 Fortune 报道，M13 领投。应用会录下家访并起草护理文书，公司称文书时间从两小时降到 15 分钟，已有 350 多家机构在用。",
+        "url": "https://fortune.com/2026/12/03/roger-healthcare-lands-30-million-series-a-to-take-the-paperwork-off-nurses-plates/",
+        "source": "Fortune",
+        "date": "12-03",
+        "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Roger-cofounders-Yunus-Ansari-Yusef-Iskandar-and-Keyur-Shah.png?resize=1200,600",
+        "image_alt": "Roger Healthcare 联合创始人"
+      }
+    ]
+  }
+}
