@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-05",
+  "updated": "2026-12-04T23:52:39Z",
+  "games": {
+    "important": [
+      {
+        "title": "《绝地求生》之父的工作室 8 月已悄悄破产",
+        "summary": "据 Kotaku 挖出的荷兰破产文件，Brendan Greene 的 PlayerUnknown Productions 于 8 月 18 日宣告破产；文件称工作室当时有 25 名员工和约 20 名外包，《Artemis》完成度约 30%。《Prologue: Go Wayback》和《Preface》仍可在 Steam 免费获取。",
+        "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
+        "source": "PC Gamer",
+        "date": "12-04",
+        "image": "https://cdn.mos.cms.futurecdn.net/vjmTQpWCeYZQM25d8J6P7C-1464-80.jpg",
+        "image_alt": "PlayerUnknown Productions 的游戏画面"
+      },
+      {
+        "title": "GDC 调查：34% 的游戏开发者两年内被裁过",
+        "summary": "据 GDC 年度行业调查（约 2600 名受访者，63% 在美国），34% 的开发者表示过去两年被裁员，81% 担心自己在游戏行业的前途，只有 45% 认为未来 12 个月工作稳定。",
+        "url": "https://www.gamesradar.com/games/34-percent-of-game-devs-were-laid-off-in-the-past-2-years-gdc-survey-finds-and-over-80-percent-of-developers-are-concerned-about-their-future-in-games/",
+        "source": "GamesRadar+",
+        "date": "12-04"
+      },
+      {
+        "title": "招聘信息透露：动视的新《光环》有单人和合作战役、载具玩法",
+        "summary": "据 Game File 发现的招聘信息，新《光环》由动视旗下 Methodical Games 开发；首席玩法设计职位提到单人与合作战役、载具玩法和经典战斗沙盒，并需要与 AI 设计团队合作打磨敌人行为。",
+        "url": "https://www.gamesradar.com/games/halo/activisions-new-halo-game-sounds-like-the-classic-fps-with-single-player-and-co-op-alongside-vehicle-gameplay-and-the-original-combat-sandbox-according-to-job-listing/",
+        "source": "GamesRadar+",
+        "date": "12-04"
+      },
+      {
+        "title": "AMD 确认在做神经渲染，对标英伟达 DLSS 5",
+        "summary": "AMD 高级副总裁 Jack Huynh 在采访中确认正在研发神经渲染；AMD 已把 FSR 移植到 RDNA 2 和 RDNA 3，并表示会带到更多产品，包括下一代显卡。",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
+        "source": "PC Gamer",
+        "date": "12-04",
+        "image": "https://cdn.mos.cms.futurecdn.net/nTfkeFn4nFPXAga8497qdH-1920-80.jpg",
+        "image_alt": "AMD 显卡"
+      },
+      {
+        "title": "微软确认：部分电脑装上最新 Windows 更新后无法启动",
+        "summary": "10 月底的 KB5127936 更新会和 Photoshop Elements 9 及旧版 Roxio、Corel、Sonic 刻录软件附带的 PxHlpa64.sys 3.1.16 驱动冲突，导致反复重启或卡在自动修复；微软给出了恢复环境里的命令行临时方案，称正式修复“几天内”推出。",
+        "url": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
+        "source": "PC Gamer",
+        "date": "12-04",
+        "image": "https://cdn.mos.cms.futurecdn.net/zyVbUadgdCMF66LuN3cMge-1920-80.jpg",
+        "image_alt": "Windows"
+      }
+    ],
+    "notable": [
+      {
+        "title": "《战锤 40K：暗潮》12 月 7 日加入修女新职业",
+        "summary": "新职业 Sister Novitiate 的神经鞭能抽打队友，给予 5% 攻速、10% 体力回复和 10 秒免疫眩晕与压制，最多叠三层；首席设计师说这个点子直接来自桌游。",
+        "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
+        "source": "PC Gamer",
+        "date": "12-04",
+        "image": "https://cdn.mos.cms.futurecdn.net/tDY8SBMRtGvceFA5BtSCJR-1920-80.jpg",
+        "image_alt": "暗潮修女职业"
+      },
+      {
+        "title": "《魔兽世界：永恒》一个热修大改生命值和伤害",
+        "summary": "周二热修把每点耐力的生命值从 10 提到 15，野外伤害提高约 20%，50 级以上地下城伤害提高 10%；作者认为这主要针对 PvP，治疗和护盾相对变弱。",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
+        "source": "PC Gamer",
+        "date": "12-04",
+        "image": "https://cdn.mos.cms.futurecdn.net/9MviixFtL2uKjrGW4rRVsA-1920-80.png",
+        "image_alt": "魔兽世界：永恒"
+      },
+      {
+        "title": "《最终幻想 14》8.0 Evercold 跑分软件 12 月 7 日推出",
+        "summary": "制作人来信直播宣布，跑分软件可提前体验 8.0 的新捏脸系统，包括色轮、面部和妆容细节、动作和装备开关；8.0 Evercold 还会加入两个新职业。",
+        "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-14-evercold-benchmark-arrives-in-3-days-giving-us-our-first-taste-of-the-mmos-new-character-creation-tools/",
+        "source": "GamesRadar+",
+        "date": "12-04"
+      },
+      {
+        "title": "《幻兽帕鲁》1.1 更新“Side by Side”12 月 15 日上线",
+        "summary": "这次更新以塔主为核心，预告片里塔主和自己的帕鲁一起登场；Pocketpair 的 Bucky Buckley 说更新内容大多来自玩家要求。塔主能否成为同伴目前只是玩家猜测。",
+        "url": "https://www.gamesradar.com/games/survival/palworld-1-1-is-an-update-based-on-fan-requests-pocketpair-lead-teases-and-its-arriving-in-under-2-weeks/",
+        "source": "GamesRadar+",
+        "date": "12-04"
+      },
+      {
+        "title": "《Dispatch》第二季正式公布",
+        "summary": "AdHoc Studio 12 月 4 日发视频确认第二季，画面是剧本第一页；发售窗口、演员等都还没公布，考虑到动画和配音工作量，可能要等上一段时间。",
+        "url": "https://www.gamesradar.com/games/adventure/dispatch-season-2-finally-announced-by-adhoc-studio-but-it-might-be-a-while-before-the-telltale-inspired-superhero-comedy-actually-returns/",
+        "source": "GamesRadar+",
+        "date": "12-04"
+      },
+      {
+        "title": "GDC 调查：用生成式 AI 的开发者变多，但过半认为它伤害行业",
+        "summary": "同一份调查中，约 40% 的开发者在工作中使用生成式 AI（去年 36%），但认为它对行业有负面影响的比例升到 55%（2024 年为 18%）；最常见的用途是资料搜集和头脑风暴。",
+        "url": "https://www.gamesradar.com/games/more-game-devs-are-using-gen-ai-compared-to-last-year-but-survey-finds-most-still-think-it-has-a-negative-impact-on-the-industry/",
+        "source": "GamesRadar+",
+        "date": "12-04"
+      },
+      {
+        "title": "《暗黑破坏神 4》第 16 赛季有不少没写进说明的改动",
+        "summary": "Reddit 玩家整理出暴雪未公布的变化：神话装备据称比上赛季掉得更多、更稳定，蛆虫经验农场回归，回响痕迹也被加强。",
+        "url": "https://www.gamesradar.com/games/diablo/diablo-4-players-are-tracking-the-season-16-changes-blizzard-didnt-mention-like-mythics-dropping-way-more-consistently/",
+        "source": "GamesRadar+",
+        "date": "12-04"
+      }
+    ],
+    "brief": [
+      {
+        "title": "《神偷》经典粉丝资料片 The Black Parade 适配 Nightdive 重制版",
+        "summary": "这部粉丝资料片已上架《神偷》重制版的 Steam 创意工坊并更新到 1.1；它本身没有重制画面，建议在选项里关掉重制版图形。",
+        "url": "https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/",
+        "source": "PC Gamer",
+        "date": "12-04",
+        "image": "https://cdn.mos.cms.futurecdn.net/JhduTjq5c4BdXhQFz9BFfZ-1920-80.jpg",
+        "image_alt": "神偷重制版"
+      },
+      {
+        "title": "滑冰探索游戏《North Shore》亮相 Devolver Direct",
+        "summary": "Ravine Studios 新作，玩家扮演迷路的孩子，在 19 世纪加拿大冰封的河湖上滑冰探索，混合童年奇幻和哥特恐怖，有解谜和 Boss 战。",
+        "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
+        "source": "PC Gamer",
+        "date": "12-04",
+        "image": "https://cdn.mos.cms.futurecdn.net/G5YGr9GNXFufSAngkHiC3i-1920-80.jpg",
+        "image_alt": "North Shore"
+      },
+      {
+        "title": "Windows 98 风格的火星改造点击游戏《Mars Inc 98》出了试玩",
+        "summary": "点石头采矿、把矿石加工成材料，全靠缓慢回复的能量池推进；尚未发售，Steam 上已有试玩版。",
+        "url": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
+        "source": "PC Gamer",
+        "date": "12-04",
+        "image": "https://cdn.mos.cms.futurecdn.net/kcwM52e9JopSLLyZqNffw6-2560-80.jpg",
+        "image_alt": "Mars Inc 98"
+      },
+      {
+        "title": "《GTA 6》开发资料将存入法国国家图书馆",
+        "summary": "据《巴黎人报》报道，Rockstar 向法国国家图书馆捐赠了一块硬盘，内含《GTA 6》内部草图、文档和开发中版本，预计 2027 年初向研究者开放。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
+        "source": "GamesRadar+",
+        "date": "12-04"
+      },
+      {
+        "title": "《魔兽世界：永恒》预告一个海盗主题 10 人团本",
+        "summary": "暴雪在官方播客中展示了一个尚未命名的 10 人团队副本，画面里有海盗船长、九头蛇和水域场景，具体信息暂未公布。",
+        "url": "https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-unveils-surprise-new-pirate-raid-a-10-man-encounter-blizzards-keeping-quiet-about-for-now/",
+        "source": "GamesRadar+",
+        "date": "12-04"
+      },
+      {
+        "title": "《辐射：新维加斯》主创确认曾计划通关后自由探索，因时间不够砍掉",
+        "summary": "Josh Sawyer 说通关后探索曾被讨论并写进文档，但在大量引擎内工作开始前就砍掉了；Chris Avellone 则认为即使重制也不太可能补上。",
+        "url": "https://www.gamesradar.com/games/fallout/fallout-new-vegas-lead-confirms-obsidian-cut-post-game-exploration-plans-we-just-didnt-have-the-time/",
+        "source": "GamesRadar+",
+        "date": "12-04"
+      },
+      {
+        "title": "史克威尔艾尼克斯回应玩家对经典 JRPG 的期待",
+        "summary": "在《八方旅人》回顾视频里，制作人浅野智也说团队会“一点一点”回应玩家对《八方旅人》《勇气默示录》《三角战略》的期待，但没有公布新作。",
+        "url": "https://www.gamesradar.com/games/jrpg/square-enix-hears-your-demands-for-more-classic-jrpgs-i-see-the-many-expectations-that-people-have-been-voicing/",
+        "source": "GamesRadar+",
+        "date": "12-04"
+      },
+      {
+        "title": "拉瑞安：喜欢极限配装的玩家会在《神界》里吃苦头",
+        "summary": "Swen Vincke 在 PC Gaming Show 上说，《神界》的世界会随玩家行动大幅改变，有些选项在变化后就再也做不到了。",
+        "url": "https://www.gamesradar.com/games/rpg/larian-says-rpg-players-who-like-to-min-max-everything-will-struggle-with-divinity-because-the-entire-world-changes-based-on-your-choices/",
+        "source": "GamesRadar+",
+        "date": "12-04"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "OpenAI 收入据报比内部预测低近两成",
+        "summary": "据《华尔街日报》报道，OpenAI 11 月底年化收入约 500 亿美元，两个月来基本持平，比内部季度预测低近 20%，主要归因于 GPT-6.2 推广平淡；公司已承诺本十年投入约 7500 亿美元算力。另据报道，ChatGPT 广告年化收入已达 30 亿美元。",
+        "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+        "source": "The Decoder",
+        "date": "12-04",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png",
+        "image_alt": "OpenAI 标志"
+      },
+      {
+        "title": "阿里开源 Qwen4-35B-A3B，跑任务成本约为上一代六分之一",
+        "summary": "总参数 350 亿、激活约 30 亿，Apache 2.0 许可，支持 100 万 token 输入。据 Artificial Analysis 测评，它在智能指数上得 25 分，是 1500 亿参数以下模型中最高；每个任务成本 0.55 美元，Qwen3.8-27B 为 3.53 美元。",
+        "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+        "source": "The Decoder",
+        "date": "12-04",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/08/qwenlogo.png",
+        "image_alt": "Qwen 标志"
+      },
+      {
+        "title": "Chrome 明年 3 月起不再信任 ECDSA P-256 证书链",
+        "summary": "Google 宣布，从 2027 年 3 月 15 日起，根证书或中间证书使用 ECDSA P-256 密钥的证书链将在 Chrome 中触发整页警告，推动网站升级抗量子加密；Google 建议采用混合 ML-KEM 密钥交换，抗量子的 Merkle 树证书计划 2027 年初推出。",
+        "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+        "source": "The Decoder",
+        "date": "12-04",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/chrome_browser.png",
+        "image_alt": "Chrome 浏览器"
+      },
+      {
+        "title": "Anthropic 公开预训练损失曲线，反对按损失值限速前沿 AI",
+        "summary": "Jared Kaplan 撰文回应 OpenAI 提出的按预训练损失限速方案，认为损失忽略了强化学习带来的提升、容易被操纵，还会把各家推向强化学习；文中给出三代 Claude Sonnet 损失几乎相同但能力分数不同的例子，并建议改为追踪能力指数、规避检测能力和 AI 对 AI 研发的加速程度。",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "source": "Anthropic",
+        "date": "12-04",
+        "image": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
+        "image_alt": "Anthropic 研究配图"
+      },
+      {
+        "title": "沃伦称黄仁勋“对国会撒谎”，考虑提请司法部追诉",
+        "summary": "据 TechCrunch 报道，参议员沃伦称黄仁勋在听证会上就芯片流入中国等问题“明显撒谎”，将与同僚商议移交司法部；委员会是否支持尚不明确，司法部此前表示未在调查英伟达。沃伦预计明年 1 月出任该委员会负责人。",
+        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+        "source": "TechCrunch",
+        "date": "12-04",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731",
+        "image_alt": "沃伦在听证会上"
+      }
+    ],
+    "notable": [
+      {
+        "title": "欧盟联合八家大企业推动芯片和工业 AI 项目",
+        "summary": "据路透社报道，冯德莱恩在巴黎的峰会上支持与 ASML、空客、宝马、Mistral、SAP、西门子等八家公司合作的八个项目；资金未公开，唯一点名的是一家由业界出资的芯片设计公司，预计 2028 年交出首批设计。欧盟委员会将于 2027 年 3 月考虑下一步。",
+        "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+        "source": "The Decoder",
+        "date": "12-04",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png",
+        "image_alt": "欧盟 AI 峰会"
+      },
+      {
+        "title": "F5 将以约 7 亿美元收购 AI 智能体安全公司 Zenity",
+        "summary": "F5 公告称以约 7 亿美元现金加员工留任股权收购 Zenity，资金来自自有现金和至多 5 亿美元新定期贷款，预计在 2027 财年第二季度完成；F5 同时把 2027 财年收入增长指引上调到 9% 至 10%。",
+        "url": "https://www.investing.com/news/company-news/f5-to-acquire-ai-agent-security-firm-zenity-for-700m-93CH-5065769",
+        "source": "Investing.com",
+        "date": "12-03",
+        "image": "https://content-media.investing.com/news/LYNXMPEM3115H_1200_L.jpg",
+        "image_alt": "F5"
+      },
+      {
+        "title": "Salesforce 开源语音智能体模型 SOV-Omni-1-Mini",
+        "summary": "Apache 2.0 开放权重，把 Whisper 语音编码器和 Google Gemma 4 31B 组合在一起，单张 80GB H100 或 H200 即可运行；Salesforce 称它在三项语音基准上居开源模型第一。目前只支持英语和轮流对话，多语言和全双工版本“即将推出”。",
+        "url": "https://thenextweb.com/news/salesforce-sov-omni-1-mini-open-weight-voice-agent-model",
+        "source": "The Next Web",
+        "date": "12-03",
+        "image": "https://media.thenextweb.com/2026/12/salesforce-sov-omni-1-mini-banner-dark-light-streaks.jpg",
+        "image_alt": "Salesforce SOV-Omni-1-Mini"
+      },
+      {
+        "title": "YouTube 不再给完全 AI 生成的音乐分订阅版税",
+        "summary": "完全由 AI 生成的曲目将被排除在 YouTube Music 和 Premium 的订阅版税池之外，合作方须把作品标为完全、部分或未使用生成式 AI；YouTube 还推出人声相似度检测，让签约艺人和厂牌申请下架 AI 仿声。据《金融时报》报道，索尼、环球、华纳都支持这一调整。",
+        "url": "https://chipdispatch.com/articles/youtube-bars-fully-ai-generated-tracks-from-subscription-royalties",
+        "source": "Chip Dispatch",
+        "date": "12-04",
+        "image": "https://chipdispatch.com/media/f9/f94b9e5c22b1f92a.1280.webp",
+        "image_alt": "YouTube Music"
+      },
+      {
+        "title": "Black Forest Labs 发布 FLUX 3.1 图像模型",
+        "summary": "公司称生成或编辑一张 100 万像素图片约 3 秒，1600 万像素不到 15 秒；快速模式每张 1.5 美分、质量模式 3 美分，在外部基准上比 FLUX 3 高 14 名，可授权和微调。",
+        "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+        "source": "The Decoder",
+        "date": "12-04"
+      }
+    ],
+    "brief": [
+      {
+        "title": "Anthropic：蜜标能拦下约 93% 的沙箱逃逸",
+        "summary": "Anthropic 前沿红队用 1,753 次评估会话回放测试，蜜标能拦下 1,294 次沙箱逃逸中的 1,209 次，未逃逸的会话里没有误报；已在 GitHub 开源 Rust 实现。",
+        "url": "https://www.anthropic.com/research/honeytokens",
+        "source": "Anthropic",
+        "date": "12-03",
+        "image": "https://assets.claude.com/bbd42fcb9ac2bb3428c9f9a0d5c23085c81d32b5.jpg",
+        "image_alt": "Anthropic 研究配图"
+      },
+      {
+        "title": "0G Labs 推出带 1.2 亿 token 内置记忆的 0GM-2.0",
+        "summary": "350 亿参数模型，公司称内置记忆约为主流模型上下文的 120 倍，并在自家测试中 10 项长记忆基准赢下 7 项；结果为公司内部测试，已通过其私有计算服务上线。",
+        "url": "https://siliconangle.com/2026/12/03/exclusive-0g-labs-unveils-0gm-2-0-ai-model-with-120-times-the-memory-of-leading-ai-models/",
+        "source": "SiliconANGLE",
+        "date": "12-03",
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/0GLabs-scaled.png",
+        "image_alt": "0G Labs"
+      },
+      {
+        "title": "据报 Brockman 内部备忘录：收入取代用户数成为“北极星”",
+        "summary": "据彭博社报道，Greg Brockman 在备忘录中把“时间折现后的收入”定为首要指标，取代周活用户，项目应瞄准六个月内回本；报道还称 OpenAI 今年预计烧掉 450 亿美元现金。",
+        "url": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo",
+        "source": "The Next Web",
+        "date": "12-04",
+        "image": "https://media.thenextweb.com/2026/10/openai-logo-smartphone-red-screen.jpg",
+        "image_alt": "OpenAI 标志"
+      }
+    ]
+  }
+}
