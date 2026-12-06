@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-07",
+  "updated": "2026-12-06T23:54:53Z",
+  "games": {
+    "important": [
+      {
+        "title": "《王国风云3》总监承认 DLC 事件文本用了 AI，且未经内部审核",
+        "summary": "据 PC Gamer 援引 Kotaku，游戏总监 Alexander Oltner 在 Paradox 论坛承认，在“丝绸与白银”DLC 的事件文本中用 AI 帮助构思和措辞，并跳过了内部审核，称“一部分事件的文本明显低于我们的质量标准”，这些事件将经完整审核后重写。该 DLC 的 Steam 评价为“多半差评”，商店页没有 AI 使用说明；Paradox 称仍会继续探索 AI。",
+        "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+        "source": "PC Gamer",
+        "date": "12-05"
+      },
+      {
+        "title": "Steam 11 月收入首次同比下滑，新游戏 83% 同时在线不到 10 人",
+        "summary": "据 PC Gamer 引用的 Alinea Analytics 数据，11 月 Steam 上新 11,127 款（含 demo 和 DLC，10 月创纪录为 11,950 款），其中 83% 同时在线从未到 10 人；仅登陆主机的《GTA6》让 Steam 11 月收入首次同比下降。不过截至 11 月底全年收入已达 198.6 亿美元，接近 2025 全年的 199.3 亿，仍有望创纪录。",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
+        "source": "PC Gamer",
+        "date": "12-06"
+      },
+      {
+        "title": "TGA 预热“洛克福特岛，12 月 10 日”，《生化危机 代号维罗妮卡》重制版或将亮相",
+        "summary": "The Game Awards 官方账号发布“Rockfort Island. December 10”，GamesRadar+ 认为这几乎等于确认《代号维罗妮卡》重制版会在颁奖典礼上露面。该作计划 2027 年登陆 PC、PS5 和 Xbox。",
+        "url": "https://www.gamesradar.com/games/resident-evil/resident-evil-code-veronica-remake-officially-teased-for-the-game-awards-show-ahead-of-the-horror-games-2027-release/",
+        "source": "GamesRadar+",
+        "date": "12-06"
+      },
+      {
+        "title": "《桌游模拟器》作者称“零 AI 素材”，2.0 测试版加入 MCP 接口",
+        "summary": "Tabletop Simulator 2.0 大更新引发社区质疑后，作者 Jason Henry（Knils）在 Reddit 表示游戏使用“零 AI 素材”。2.0 公开测试版新增命令行和 MCP 集成，让玩家可接入自己的 AI 做模组；Steam 上有评论称之为“垃圾”。PC Gamer 作者指出，这一说法并未排除开发中用 AI 写代码。",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+        "source": "PC Gamer",
+        "date": "12-06",
+        "image": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
+        "image_alt": "Tabletop Simulator 棋盘"
+      },
+      {
+        "title": "《战锤40K：暗潮》12 月 7 日免费加入热熔枪",
+        "summary": "设计总监 Victor Magnuson 说，加入热熔枪曾让他“非常害怕”，如今却是他最喜欢的武器。它随修女见习者职业在 12 月 7 日免费更新上线，修女和老兵可用，伤害极高但会拖慢移动。",
+        "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
+        "source": "PC Gamer",
+        "date": "12-05"
+      }
+    ],
+    "notable": [
+      {
+        "title": "模组作者以杰森和露西娅身份闯进《GTA6》僵尸小游戏地图",
+        "summary": "据 PC Gamer 援引 Eurogamer，模组作者 Speclizer 把《Street Trash 3》小游戏的地图当作普通区域载入，用两位主角在里面游走，录下夜间僵尸和白天探索的视频，城市细节相当丰富。PC Gamer 认为这只是小游戏地图，不能当作 DLC 的证据。",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+        "source": "PC Gamer",
+        "date": "12-06",
+        "image": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
+        "image_alt": "GTA6 杰森接电话"
+      },
+      {
+        "title": "Nightdive 谈《神偷》重制：沿用《网络奇兵2》团队省了大量时间",
+        "summary": "联合制作人 Grayshon 和 Wimberly 表示，保留《网络奇兵2》重制团队让进度更快，Kex 引擎的底子也来自那次工作。原版的脚本文件缺失，团队在社区帮助下反推了关卡任务结构。",
+        "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
+        "source": "PC Gamer",
+        "date": "12-06",
+        "image": "https://cdn.mos.cms.futurecdn.net/GyqhHc3rSUKcQ5ZKZkVHiJ-2560-80.jpg",
+        "image_alt": "《神偷》重制版过场画面"
+      },
+      {
+        "title": "《神偷》重制版没收录名作模组 The Black Parade，原因是寂静岭音效",
+        "summary": "Nightdive 制作人 Grayshon 告诉 RPS，团队原本想把 The Black Parade 整合进重制版，但该模组复用了《寂静岭2/3》的音效，“立刻就不太可行”，于是转而收录了另一个粉丝资料片 The Tarnished Mirror。",
+        "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
+        "source": "PC Gamer",
+        "date": "12-05"
+      },
+      {
+        "title": "艾德·布恩：下一作《真人快打》不会再重启",
+        "summary": "系列联合创作者 Ed Boon 在社交媒体上否认传闻，称下一作不会是又一次重启。据 GamesRadar+ 报道，《真人快打1》销量已接近 950 万份。",
+        "url": "https://www.gamesradar.com/games/mortal-kombat/mortal-kombat-co-creator-ed-boon-shoots-down-rumors-says-the-next-game-in-the-fighting-series-wont-be-another-reboot/",
+        "source": "GamesRadar+",
+        "date": "12-06"
+      },
+      {
+        "title": "B 社邀请身患重病的玩家试玩《上古卷轴6》",
+        "summary": "据 GamesRadar+ 报道，Bethesda 把患尤文氏肉瘤的 Reddit 用户 Kingvince1512 请到马里兰，试玩了《上古卷轴6：Sentinel》的早期版本；这位玩家晒出了与 Todd Howard 的合影，称开发者是“深切在乎自己作品的人”。",
+        "url": "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-flew-a-terminally-ill-fan-out-to-play-the-elder-scrolls-6-sentinel-unbelievable-people-that-deeply-care-about-the-game-theyre-making/",
+        "source": "GamesRadar+",
+        "date": "12-06"
+      }
+    ],
+    "brief": [
+      {
+        "title": "Rockstar 老板：《GTA6》仍是权力幻想，但给了主角更大的目标",
+        "summary": "Rob Nelson 对《华盛顿邮报》说，《GTA6》依然是权力幻想，但杰森和露西娅的目标是给儿子更好的生活，团队希望给玩家一个“比自己更大”的目标。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself/",
+        "source": "GamesRadar+",
+        "date": "12-06"
+      },
+      {
+        "title": "《GTA6》第一章的酒吧日常任务曾让团队很紧张",
+        "summary": "Rob Nelson 说，团队对第一章 Rusty Anchor 酒吧的非暴力任务一度很没底，但他最喜欢这类日常生活任务，就像《荒野大镖客2》里那样。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-devs-were-nervous-about-a-chapter-1-slice-of-life-mission-but-rockstar-boss-says-those-non-violent-moments-are-his-favorite/",
+        "source": "GamesRadar+",
+        "date": "12-05"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "OpenAI 和 Anthropic 称未发布模型找到加密漏洞，但不构成即时威胁",
+        "summary": "两家公司联合声明，其未发布模型在互联网加密的底层数学中发现弱点，公司称 NIST 后量子标准不受影响，计划在 2027 年上半年完成迁移。据 TechCrunch 报道，Cloudflare CEO 发文称 RSA 和 ECC 可能受影响，亚马逊、苹果、谷歌、Meta、微软等表态支持向后量子加密过渡。",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "source": "TechCrunch",
+        "date": "12-05",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+        "image_alt": "配图"
+      },
+      {
+        "title": "OpenAI 称模型否证了光滑四维庞加莱猜想",
+        "summary": "公司称其模型给出了光滑四维庞加莱猜想的反证，6 份手稿已放在 GitHub 上。据《自然》报道，数学家 Wedrich 说其中一个论证看起来已用 Lean 验证；另据报道 Anthropic 的 Alpöge 也有类似的未发表结果。结论仍待同行审查。",
+        "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+        "source": "The Decoder",
+        "date": "12-06",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof-1200x670.png",
+        "image_alt": "配图"
+      },
+      {
+        "title": "黄仁勋闭门作证中说了 260 次“不知道”“不记得”",
+        "summary": "据 PC Gamer 统计 12 月 1 日闭门作证的记录，黄仁勋说了 138 次“我不知道”和 122 次“我不记得”。",
+        "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+        "source": "PC Gamer",
+        "date": "12-06",
+        "image": "https://cdn.mos.cms.futurecdn.net/sqLSZ3egnaCfSorGaSNRQH-1298-80.jpg",
+        "image_alt": "黄仁勋准备作证"
+      },
+      {
+        "title": "哈佛研究：美国仅 2.9% 消费者付费订阅 AI 聊天机器人",
+        "summary": "据哈佛商学院工作论文（基于 1.74 亿人的银行卡数据），2026 年 4 月只有 2.9% 的美国消费者为 ChatGPT、Claude、Gemini 或 Grok 付费，其中 OpenAI 占 2.4%、Anthropic 占 0.5%；新订阅用户一年后仍在付费的比例为 20% 到 45%。",
+        "url": "https://i10x.ai/news/harvard-study-how-many-americans-pay-for-ai-subscription-retention",
+        "source": "i10x",
+        "date": "12-06",
+        "image": "https://i10x.ai/news/wp-content/uploads/2026/12/harvard-who-pays-for-ai-title.webp",
+        "image_alt": "配图"
+      },
+      {
+        "title": "英国商务大臣：无法靠立法让 AI 风险消失",
+        "summary": "据 ITV 援引 BBC，商务大臣 Reynolds 表示，英国无法通过立法消除 AI 风险，强推规则可能让英国失去接触前沿模型的机会，他更看重准备和自主能力。议员 Byrne 主张立法，军情六处负责人 Metreweli 则呼吁独立测试。",
+        "url": "https://www.itv.com/news/2026-12-06/uk-cannot-pass-a-law-to-make-ai-risks-go-away-business-secretary-says",
+        "source": "ITV",
+        "date": "12-06",
+        "image": "https://images.ctfassets.net/pjshm78m9jt4/headerImage-51303b72-c0bf-43f7-a30f-13c7afcbc2e9/100b3478b0cf0684337fb6209f7cd3c1/headerImage-51303b72-c0bf-43f7-a30f-13c7afcbc2e9?fm=jpg&fit=fill&f=faces&w=1600&h=1067&q=80",
+        "image_alt": "配图"
+      }
+    ],
+    "notable": [
+      {
+        "title": "Ai2 发布 DR Tulu 2：用不到 20 美元的模拟互联网训练研究智能体",
+        "summary": "40 亿参数，Apache 2.0 开源。公司称用模拟搜索训练只花了 17.52 美元，走商业搜索 API 约需 4,548 美元，并在 10 项测试中的 9 项胜过更大的开源对手。",
+        "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+        "source": "The Decoder",
+        "date": "12-06",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg",
+        "image_alt": "Ai2 标志"
+      },
+      {
+        "title": "Anthropic：中期选举日约 10% 美国对话涉及政治",
+        "summary": "公司称选举日美国约 10% 的 Claude 对话与政治有关，只有 3.4% 的用户寻求投票帮助；请 Claude 帮忙权衡选项的请求，在法官选举中占 73%，参议院选举约 11%。约 0.002% 的对话被标记，数百个账号被封。",
+        "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+        "source": "The Decoder",
+        "date": "12-06",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_midterms-1200x670.png",
+        "image_alt": "配图"
+      },
+      {
+        "title": "谷歌 Antigravity 周活 500 万，重置 Gemini 额度",
+        "summary": "谷歌的 Varun Mohan 称 Antigravity 周活跃用户达 500 万并重置了额度；公司称日活增长超 60%，Ultra 订阅用户翻倍有余。另据报道，有 Ultra 用户称 12 月 1 日的调整让额度缩水约 40%。",
+        "url": "https://startupfortune.com/google-says-antigravity-has-5-million-weekly-users-and-resets-gemini-quotas/",
+        "source": "Startup Fortune",
+        "date": "12-06",
+        "image": "https://startupfortune.com/wp-content/uploads/2026/12/google-antigravity-varun-mohan.jpg",
+        "image_alt": "Varun Mohan"
+      },
+      {
+        "title": "IBM 研究：无害的激活引导也会放大越狱风险",
+        "summary": "据 IBM 与香港中文大学的研究，用于提升“配合度”的激活引导让 Llama-3-8B 的攻击成功率从 2% 升到 38.5%，配合 CoP 越狱时 Llama-2-7B 从 77% 升到 95%。研究只测试了小模型。",
+        "url": "https://i10x.ai/news/activation-steering-jailbreak-risk-ibm-study-steering-externalities",
+        "source": "i10x",
+        "date": "12-06",
+        "image": "https://i10x.ai/news/wp-content/uploads/2026/12/activation-steering-title.webp",
+        "image_alt": "配图"
+      }
+    ],
+    "brief": [
+      {
+        "title": "DeepMind 公开 27,939 篇论文的 Lean 4 形式化",
+        "summary": "其中 27,286 篇归于 Gemini 4；据 i10x 统计，有 1,109 篇的结果被否证。DeepMind 提醒形式化可能存在翻译错误。",
+        "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results",
+        "source": "i10x",
+        "date": "12-05",
+        "image": "https://i10x.ai/news/wp-content/uploads/2026/12/deepmind-formal-papers-title.webp",
+        "image_alt": "配图"
+      },
+      {
+        "title": "斯坦福研究：不同 AI 模型可能共享一套“事实空间”",
+        "summary": "研究者在 8 个家族的 12 个模型之间直接迁移激活信号，无需重新训练就能取回存储的事实，与柏拉图式“共同表征”的设想相符。属于基础研究。",
+        "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+        "source": "The Decoder",
+        "date": "12-06",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/platos_key-1200x670.png",
+        "image_alt": "配图"
+      },
+      {
+        "title": "克雷研究所：黎曼证明意义重大，但人类读懂之前不发奖",
+        "summary": "据 The Decoder 援引克雷数学研究所，仅有 Lean 验证不足以拿走 100 万美元奖金，须数学界理解并接受这份证明，审查不会仓促。",
+        "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+        "source": "The Decoder",
+        "date": "12-06",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/riemann_synthwave-1200x670.png",
+        "image_alt": "配图"
+      }
+    ]
+  }
+}
