@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-08",
+  "updated": "2026-12-07T23:54:37Z",
+  "games": {
+    "important": [
+      {
+        "title": "Valve 关闭《传送门2》合作模式在线匹配，正值 Source 引擎安全隐患传闻",
+        "summary": "据 GamesRadar+ 报道，《传送门2》一次标注为“安全修复”的 Steam 更新关掉了“在线寻找搭档”功能。此前该作源代码刚刚泄露，有 Discord 社区管理员警告 Source 1 泄露代码中可能存在远程代码执行漏洞，但这一点尚未证实，Valve 也没有确认这次改动与安全问题有关。",
+        "url": "https://www.gamesradar.com/games/platformer/valve-disables-portal-2-co-op-matchmaking-amid-source-engine-hacking-scare/",
+        "source": "GamesRadar+",
+        "date": "12-07"
+      },
+      {
+        "title": "《战锤40K：战争黎明4》Steam 同时在线峰值 7.1 万，创系列纪录",
+        "summary": "据 GamesRadar+ 引用的 SteamDB 数据，King Art 开发的《战争黎明4》12 月 3 日发售后同时在线峰值达 71,163 人，远超此前系列纪录 25,676 人，接近《帝国时代4》的 73,928 人。",
+        "url": "https://www.gamesradar.com/games/real-time-strategy/warhammer-40k-dawn-of-war-4-sets-a-steam-record-for-the-strategy-game-series-launching-to-a-peak-of-71-000-concurrent-players/",
+        "source": "GamesRadar+",
+        "date": "12-07"
+      },
+      {
+        "title": "《堡垒之夜》负责人称内部在讨论 AI 使用，Tim Sweeney 当场否认",
+        "summary": "据 GamesRadar+ 报道，新赛季部分素材被玩家怀疑由 AI 生成。《堡垒之夜》负责人 Chris Yu 回应称 AI 的使用“正在内部讨论”；Epic CEO Tim Sweeney 随即回复“不，我们没有……Epic 全力押注 AI”。",
+        "url": "https://www.gamesradar.com/games/fortnite/fortnite-lead-says-ai-use-is-being-discussed-internally-following-backlash-to-new-season-but-ceo-tim-sweeney-isnt-having-it-epic-is-all-in-on-ai/",
+        "source": "GamesRadar+",
+        "date": "12-07"
+      },
+      {
+        "title": "EA《钢铁侠》Steam 页面标注“可能使用了”生成式 AI",
+        "summary": "《钢铁侠》的 Steam 页面写明，预渲染或实时生成的内容中“可能使用了”生成式 AI；这条说明曾消失几小时，随后原样恢复，没有解释。PC Gamer 指出措辞含糊，《EA Sports FC 27》也用了同样文字，而该作曾用 AI 复原已故解说 John Motson 的声音。PC Gamer 已向 EA 求证。",
+        "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
+        "source": "PC Gamer",
+        "date": "12-07",
+        "image": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX-2560-80.jpg",
+        "image_alt": "《钢铁侠》配图"
+      },
+      {
+        "title": "BlizzCon 2027 年停办，下一届定在 2028 年 11 月",
+        "summary": "暴雪年终文章称 2027 年不办 BlizzCon，下一届定于 2028 年 11 月 18 至 19 日在阿纳海姆会展中心举行；2027 年上半年改为由开发团队主导的“暴雪展示会”更新。PC Gamer 提到，《暗黑破坏神5》计划 2029 年春推出，星际争霸新作在 2030 年。",
+        "url": "https://www.pcgamer.com/games/blizzcon-wont-be-back-until-november-2028/",
+        "source": "PC Gamer",
+        "date": "12-07",
+        "image": "https://cdn.mos.cms.futurecdn.net/V4dbD2CVJCEfJHYFtbSBPn-2560-80.jpg",
+        "image_alt": "BlizzCon 配图"
+      }
+    ],
+    "notable": [
+      {
+        "title": "台积电 CEO：晶圆一片都不多，怪设备商“没给够工具”",
+        "summary": "据 PC Gamer 报道，魏哲家 12 月 4 日在台积电亚利桑那第五座晶圆厂的奠基仪式上（特朗普在场）说没有多余晶圆可分，并把产能不足归咎于设备商“没给我们足够的工具”，点名 ASML 和应用材料。另据朝鲜日报，先进制程已满载。显卡和 CPU 供货短期难松。",
+        "url": "https://www.pcgamer.com/hardware/tsmcs-ceo-publicly-roasts-equipment-suppliers-over-chip-shortage-we-have-invited-all-our-equipment-vendors-to-come-here-because-they-did-not-give-us-enough-tools-thats-why-we-cannot-create-enough-wafers/",
+        "source": "PC Gamer",
+        "date": "12-07",
+        "image": "https://cdn.mos.cms.futurecdn.net/A9zEhYbLKA7jpXy5pCqUnd-1920-80.jpg",
+        "image_alt": "台积电配图"
+      },
+      {
+        "title": "《勇者斗恶龙怪兽：枯萎的世界》Steam 峰值居系列第二，但 DLC 惹差评",
+        "summary": "据 GamesRadar+ 报道，该作 Steam 同时在线峰值 32,799 人，仅次于《勇者斗恶龙3 HD-2D》的 45,357 人；但 458 条评价中约 70% 好评，玩家批评 60 美元本体之外有 4 个 DLC、35 美元合集，部分便利功能也锁在 DLC 里，内容偏短。",
+        "url": "https://www.gamesradar.com/games/jrpg/square-enixs-latest-dragon-quest-spin-off-hits-the-series-second-highest-steam-player-peak-but-struggles-with-mixed-reviews-over-greedy-dlc-and-short-content/",
+        "source": "GamesRadar+",
+        "date": "12-07"
+      },
+      {
+        "title": "AMD CTO：内存涨价让 PC 出货下滑，能“腾出内存给服务器”",
+        "summary": "据 GamesRadar+ 报道，AMD CTO Mark Papermaster 在瑞银会议上说，受内存危机影响 2027 年客户端 PC 出货量会下降，这将“为服务器腾出更多内存”。AMD 客户端收入同比增 7%，服务器收入翻倍，CFO 预计 2027 年收入增长超过 80%。",
+        "url": "https://www.gamesradar.com/games/amd-chief-suggests-its-good-fewer-people-can-afford-ram-because-thats-going-to-free-up-more-memory-for-server-and-ai-work/",
+        "source": "GamesRadar+",
+        "date": "12-07"
+      },
+      {
+        "title": "《神偷：暗镜》开发者谈为何没做成老派资料片",
+        "summary": "联合总监 Dirk Bogan 告诉 PC Gamer，团队曾考虑做成传统风格的扩展，但想展示连 NewDark 都吃力的大地图，并以三位数帧率运行，风格向《黑色游行》靠拢；关卡兼顾老玩家和新手，并加入自动地图。PC Gamer 的评测称它是 24 年来最好的官方神偷内容。",
+        "url": "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do/",
+        "source": "PC Gamer",
+        "date": "12-07",
+        "image": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1280-80.jpg",
+        "image_alt": "《神偷：暗镜》配图"
+      },
+      {
+        "title": "《战争雷霆》官方论坛年底关闭，改用 Discord",
+        "summary": "Gaijin 宣布官方论坛 12 月 28 日转为只读，2027 年 2 月 8 日彻底删除，之后改设 Discord 论坛。PC Gamer 认为多年社区资料将随之消失，并提到该论坛此前多次出现机密军事手册泄露；作者已去信询问关闭是否与此有关。",
+        "url": "https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year/",
+        "source": "PC Gamer",
+        "date": "12-07",
+        "image": "https://cdn.mos.cms.futurecdn.net/w3d8GJS8Wirn6dLZaPz3GS-2560-80.jpg",
+        "image_alt": "《战争雷霆》配图"
+      },
+      {
+        "title": "英特尔确认 13、14 代酷睿又一勘误，这次不会烧坏 CPU",
+        "summary": "英特尔勘误 RPL081 称，Raptor Lake 13 代和 14 代以及部分至强处理器在某个逻辑线程上可能出现指令延迟执行；据 PC Games Hardware 报道，Alder Lake、Arrow Lake-U 和 Meteor Lake 也有类似条目。英特尔说“没有修复”，但 BIOS 可能可以缓解。PC Gamer 认为远不如此前过压烧毁问题严重。",
+        "url": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
+        "source": "PC Gamer",
+        "date": "12-07",
+        "image": "https://cdn.mos.cms.futurecdn.net/koFPCFMAMYLcReZ7iyTkgA-1920-80.jpg",
+        "image_alt": "英特尔处理器配图"
+      },
+      {
+        "title": "《人间地狱：越南》2.0 更新：新地图溪山、季风天气和新武器",
+        "summary": "Expression Games 发布 2.0 更新，加入以 1968 年溪山战役为原型的新地图和季风天气，新增武器并重新平衡美越双方；医疗兵可以边拖伤员边救治，所有人都能在行走或载具中包扎，还调整了指挥官命令和地道。",
+        "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+        "source": "PC Gamer",
+        "date": "12-07",
+        "image": "https://cdn.mos.cms.futurecdn.net/omHM7Ht69puvQyB7gQSY27-1920-80.jpg",
+        "image_alt": "《人间地狱：越南》配图"
+      }
+    ],
+    "brief": [
+      {
+        "title": "《诡镇奇谈：卡牌版》将出完整数字版，2027 年登陆 Steam",
+        "summary": "Tree Fort Games 与 Fantasy Flight Games 合作开发数字版，官方称“逐卡逐条规则”完整还原桌游；首发包含修订版核心盒和敦威治遗产，支持 1 至 4 人和 15 名调查员，之后推出更多 DLC。Steam 愿望单页面已上线。",
+        "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
+        "source": "PC Gamer",
+        "date": "12-07",
+        "image": "https://cdn.mos.cms.futurecdn.net/4KwAaLtU2NfV6UySFU8eLf-1920-80.jpg",
+        "image_alt": "《诡镇奇谈》配图"
+      },
+      {
+        "title": "《刺客信条：黑旗 Resynced》12 月 8 日推送最后一次更新",
+        "summary": "据 GamesRadar+ 报道，1.0.9 版本是最后一次更新，12 月 8 日 14:00 UTC（新加坡时间晚上 10 点）上线，以修复 bug 为主，Steam 上约 1.3 GB。",
+        "url": "https://www.gamesradar.com/games/assassin-s-creed/assassins-creed-black-flag-resynced-is-getting-one-last-update-and-its-full-of-bug-fixes/",
+        "source": "GamesRadar+",
+        "date": "12-07"
+      },
+      {
+        "title": "Atlus：《女神异闻录》1、2 代重制难度大，但并非不可能",
+        "summary": "据 GamesRadar+ 报道，系列负责人和田和久告诉 This is Game，1、2 代重制正在内部评估，难度很大，但仍有可能。",
+        "url": "https://www.gamesradar.com/games/persona/persona-1-and-2-remakes-would-be-difficult-but-still-possible-atlus-lead-says/",
+        "source": "GamesRadar+",
+        "date": "12-07"
+      },
+      {
+        "title": "Bungie 负责人：设法恢复《命运2》是“毕生使命”",
+        "summary": "据 GamesRadar+ 转述 Gaming World Interviews 的采访，Bungie 的 Josh Deane 谈到《命运2》终止服务时说，设法恢复它是他的毕生使命。《Marathon》的 Symbiosis 更新于 12 月 8 日上线。",
+        "url": "https://www.gamesradar.com/games/destiny/bungie-chief-says-when-destiny-2-went-end-of-service-i-will-say-it-was-a-life-mission-to-try-to-restore-it/",
+        "source": "GamesRadar+",
+        "date": "12-07"
+      },
+      {
+        "title": "《魔兽世界：永恒》被删天赋仍能用聊天命令点出",
+        "summary": "据 PC Gamer 引用 Dave the Dev 的视频，部分已移除的天赋（如强化毒蛇钉刺）只是被藏在界面外 1 万像素处，仍可通过 API 命令购买，实测 5 级后伤害提高 10%。他说这“显然不是有意为之”。",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/",
+        "source": "PC Gamer",
+        "date": "12-07",
+        "image": "https://cdn.mos.cms.futurecdn.net/M468cwcQutVSyhiQd5AcBA-1920-80.png",
+        "image_alt": "《魔兽世界》配图"
+      },
+      {
+        "title": "Windows 资源管理器将显示是哪个程序占用了文件",
+        "summary": "据 PC Gamer 引用 Windows Latest，Windows 预览版 26340-10147 的说明称，删除被占用的文件时资源管理器会尽量显示占用程序的名字，方便关掉后重试。",
+        "url": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
+        "source": "PC Gamer",
+        "date": "12-07",
+        "image": "https://cdn.mos.cms.futurecdn.net/Re9eSiM6o8LrTf8ANCQQ47-1920-80.jpg",
+        "image_alt": "Windows 配图"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "美国情报机构拟限制可能破解加密的 AI 研究",
+        "summary": "据 The Decoder 引述的报道，NSA 正考虑限制 AI 辅助的密码学研究，可能包括对 AI 公司员工做安全审查、提前审阅研究成果；政府与几家头部实验室自夏天起就在秘密商谈。据报道 Anthropic、OpenAI 和谷歌曾向 NSA 和 CAISI 通报数学方法进展超出预期，但并未破解加密；两家公司此前声明不构成即时威胁。",
+        "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+        "source": "The Decoder",
+        "date": "12-07",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/krypto_synthwave-1200x670.png",
+        "image_alt": "加密主题配图"
+      },
+      {
+        "title": "CBS：英伟达 2020 年与北京有“秘密协议”，帮国企拿到 H800",
+        "summary": "CBS 根据中国文件和消息来源报道，英伟达 2020 年为让收购 Mellanox 获批与北京达成协议，帮助有国资背景的企业获得 H800 芯片并配合 Mellanox 网络技术。据众议员 Moolenaar 公布的会谈纪要，英伟达总法律顾问 Tim Teter 承认存在“秘密协议”。英伟达称一直遵守出口规定。",
+        "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+        "source": "CBS News",
+        "date": "12-07",
+        "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/07/25b5fafd-c215-42d8-960e-2fb34f7866ae/thumbnail/1200x630/27c2cfb5e3aaea64f6203dac7c6db322/gettyimages-2308180085.jpg",
+        "image_alt": "黄仁勋配图"
+      },
+      {
+        "title": "Amodei：曾有投资人用“黑帮式威胁”逼 Anthropic 反对加州 SB 1047",
+        "summary": "Anthropic CEO Dario Amodei 在 X 上称，2024 年有投资人威胁公司，要求其全面反对加州 SB 1047 法案；他说公司当时寻求折中。他还表示 Anthropic 和美国都不应单方面暂停 AI 开发，但支持包括中国在内、可核查的全球暂停，并列出五项他会支持的联邦措施。",
+        "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+        "source": "The Decoder",
+        "date": "12-07",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_lobby-1-1200x670.png",
+        "image_alt": "Anthropic 配图"
+      },
+      {
+        "title": "DoorDash 泄露波及超 2.73 亿用户的地址等信息",
+        "summary": "据 TechCrunch 引用 Have I Been Pwned 的数据，超过 2.73 亿 DoorDash 用户受影响，泄露内容包括姓名、邮箱、电话和送餐地址。DoorDash 称黑客“使用了 AI 工具”获取数据，已切断访问并修补系统，但不知道黑客身份和动机，也没说通知了多少用户。",
+        "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+        "source": "TechCrunch",
+        "date": "12-07",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/doordash-2297313981.jpg?resize=1200,912",
+        "image_alt": "DoorDash 配图"
+      },
+      {
+        "title": "11 月美国归因于 AI 的裁员计划超 2 万人，占比 28%",
+        "summary": "据 The Decoder 引用 Challenger, Gray & Christmas 的数据，11 月美国计划裁员 75,321 人，其中 20,992 人归因于 AI（10 月仅 1,265 人）；今年以来累计 142,393 人，同比增 160%。经济状况仍是首要原因，占 33%。一项对 HR 负责人的调查显示，59% 承认夸大过 AI 在裁员中的作用。",
+        "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+        "source": "The Decoder",
+        "date": "12-07",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_workers-1-scaled.png",
+        "image_alt": "美国工人配图"
+      }
+    ],
+    "notable": [
+      {
+        "title": "美国司法部长 Blanche：不认为英伟达或黄仁勋犯了罪",
+        "summary": "据 TechCrunch 援引 NBC，司法部长 Todd Blanche 在《与媒体见面》节目中说没有证据表明英伟达违反刑法，称其为“良好的企业公民”；他表示司法部有多项调查在查服务器如何流入中国。参议员 Warren 此前称黄仁勋对国会撒谎、应被起诉。",
+        "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "source": "TechCrunch",
+        "date": "12-06",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+        "image_alt": "Todd Blanche 配图"
+      },
+      {
+        "title": "众议院公布英伟达总法律顾问 183 页问询记录",
+        "summary": "据 CBS 报道，众议院外交委员会和中国特设委员会公布了闭门问询英伟达总法律顾问 Tim Teter 的 183 页记录，距问询过去五天；黄仁勋的记录已于上周五公布。英伟达因对华出口管制问题已被审查数周。",
+        "url": "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/",
+        "source": "CBS News",
+        "date": "12-07",
+        "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/a3ee6e0b-000e-4412-bb3e-226675349527/thumbnail/1200x630/e509aa31f825c88a4b91c448e57aa472/gettyimages-2307380657.jpg",
+        "image_alt": "国会听证配图"
+      },
+      {
+        "title": "Cohere 开源 Transcribe 2，登顶开源语音识别榜",
+        "summary": "Cohere 称 20 亿参数的 Transcribe 2 在 Hugging Face 开源 ASR 榜单的英语和多语言项均排第一，英语词错率 4.39%；4.5 亿参数的 Nano 版以四分之一体积追平初代。权重以 Apache 2.0 发布，支持 14 种语言。",
+        "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+        "source": "The Decoder",
+        "date": "12-07"
+      },
+      {
+        "title": "Meta 个人 AI 智能体 Muse 在欧盟上线",
+        "summary": "Meta 宣布 Muse 即日起向欧盟 18 岁以上用户开放，覆盖 iOS、Android 和网页，免费并提供可选订阅。公司称 Muse 在发邮件、购物等重要操作前会先询问，看不到密码和银行卡信息，对话不用于广告，用户可选择不参与 AI 训练。",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+        "source": "Meta",
+        "date": "12-07",
+        "image": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200",
+        "image_alt": "Muse 配图"
+      },
+      {
+        "title": "估值 1 亿美元的 AI 建站初创 Anything 关停应用生成器",
+        "summary": "Anything 向用户发信称，编辑器 12 月 11 日关闭、托管 2027 年 1 月 4 日结束，用户须在 3 月 4 日前导出数据，并推荐转用 Replit。据 TechCrunch 报道，公司 2025 年以 1 亿美元估值融资 1,100 万美元，关停原因不明；另一家 vibe coding 初创 Rocket 几天前也已关闭。",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "source": "TechCrunch",
+        "date": "12-06",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+        "image_alt": "Anything 配图"
+      },
+      {
+        "title": "调查：78% 的科技从业者说 AI 让压力变大",
+        "summary": "据 The Register 报道，非营利组织 TechEquity 调查了 373 名科技从业者：78% 的在职者说 AI 增加了压力，59% 说工作量变多，71% 说项目周期被压缩；47% 的被裁者认为 AI 是原因之一。",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
+        "source": "The Register",
+        "date": "12-07"
+      }
+    ],
+    "brief": [
+      {
+        "title": "RMIT 推出 Sans AI 字体，让爬虫抓到的文字变乱码",
+        "summary": "据 RMIT 大学介绍，Sans AI 把每个字符替换成随机隐藏编码，只有配套字体文件才能正常显示，爬虫抓到的是乱码；提供免费 Chrome 扩展和 PDF 转换器。局限是截图 OCR 仍可识别，复制、搜索和翻译也会受影响。",
+        "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+        "source": "The Decoder",
+        "date": "12-07",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/san_ai_title-1200x675.png",
+        "image_alt": "Sans AI 字体配图"
+      },
+      {
+        "title": "G42 CEO：全球 AI 规则会来得太晚，挡不住重大安全事故",
+        "summary": "G42 CEO 肖鹏在 GITEX AI 峰会上说，目前还没有可靠办法约束新的自主 AI 系统，网络安全或生物技术领域出大事故只是时间问题，具约束力的全球规则恐怕来不及。",
+        "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+        "source": "The Decoder",
+        "date": "12-07",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/G42-Pen-Xiao-Gitex2026-Dez-scaled.jpg",
+        "image_alt": "肖鹏演讲配图"
+      },
+      {
+        "title": "DigitalBridge CEO：AI 最先短缺的是电，美国 2027 年将缺约 20GW",
+        "summary": "DigitalBridge CEO Marc Ganzi 在 GITEX AI 峰会上说，AI 行业最先耗尽的是电力，美国最早 2027 年将缺电约 20GW；他还批评德国要求数据中心 50% 使用可再生能源的规定。",
+        "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+        "source": "The Decoder",
+        "date": "12-07",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-DigitalBridge.jpg",
+        "image_alt": "Marc Ganzi 演讲配图"
+      },
+      {
+        "title": "AI 检测工具 Pangram CEO：别把它当成万无一失",
+        "summary": "据 TechCrunch 报道，Pangram CEO Max Spero 在 X 上说，工具对纯人工文本判断很有把握，但人机混写的文本“还有很大改进空间”。此前作家 Eric S. Raymond 的文章被标为含 AI 内容后，他称 Pangram 是“骗局”。",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "source": "TechCrunch",
+        "date": "12-06",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+        "image_alt": "Max Spero 头像"
+      },
+      {
+        "title": "加密初创 QIZ Security 完成 1,900 万美元 A 轮",
+        "summary": "QIZ Security 宣布完成 Team8 领投的 1,900 万美元 A 轮，累计融资 3,600 万美元。联合创始人 Itan Barmes 对 TechCrunch 说，近几天需求激增。此前 NSA 已敦促尽快迁移到后量子加密。",
+        "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+        "source": "TechCrunch",
+        "date": "12-07",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639",
+        "image_alt": "QIZ 创始人"
+      }
+    ]
+  }
+}
