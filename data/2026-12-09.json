@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-09",
+  "updated": "2026-12-08T23:53:48Z",
+  "games": {
+    "important": [
+      {
+        "title": "Steam 反垄断集体诉讼定档：2027 年 5 月 17 日开庭",
+        "summary": "据 GamesRadar+ 引述法院文件（最早由 GameDiscoverCo 通讯发现），Wolfire Games 等原告 2021 年起诉 Valve、指控 Steam 非法垄断 PC 游戏发行的案子，陪审团审理定于 2027 年 5 月 17 日开始，预计持续三周。Gabe Newell 此前被问到时称玩家“有大量选择”。",
+        "url": "https://www.gamesradar.com/games/valve-is-officially-going-to-court-monopoly-lawsuit-against-steam-maker-gets-trial-date/",
+        "source": "GamesRadar+",
+        "date": "12-08"
+      },
+      {
+        "title": "《流放之路2》1.0 补丁说明超 3.6 万字，12 月 11 日正式版上线",
+        "summary": "据 PC Gamer 报道，GGG 将在 12 月 11 日 1.0 正式版发布时推出一个超大补丁，说明超过 36,000 字。改动之一是付少量金币就能让 NPC 把技能和辅助宝石变回未切割宝石；作者还提到手柄和键鼠终于可以随时切换。",
+        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/B5VRFa6jD3SfMuD84K8N2H-1920-80.jpg",
+        "image_alt": "《流放之路2》画面"
+      },
+      {
+        "title": "《喋血复仇2》疑似通过 SteamDB 测试条目泄露",
+        "summary": "据 PC Gamer 报道，SteamDB 上一个封闭测试条目 12 月 7 日被加上了《Back 4 Blood 2》的名字和主视觉，条目本身 11 月 17 日就已出现。条目没写开发商，作者猜是 Turtle Rock；目前没有官方消息，也不确定是否会在 TGA 公布。",
+        "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/FwMPPQxsYc9HfXWamPPJZP-668-80.jpg",
+        "image_alt": "《喋血复仇》配图"
+      },
+      {
+        "title": "前暴雪首席创意官 Rob Pardo 的 Bonfire 工作室关闭，《Arkheron》12 月 31 日停服",
+        "summary": "Rob Pardo 在告别信中称，《Arkheron》抢先体验的玩家数量和收入“远低于”所需，工作室将关闭，服务器 12 月 31 日关停；他写道“我们显然更擅长做游戏，而不是营销游戏”。Bonfire 2016 年成立，2018 年起开发这款游戏。",
+        "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/oLrVTyJmcbJF6e84fPKViX-1920-80.png",
+        "image_alt": "《Arkheron》画面"
+      },
+      {
+        "title": "疑似 Aspyr 版《旧共和国武士》重制截图流出",
+        "summary": "据 PC Gamer 报道，Reddit 的 r/kotor 版块出现一组据称来自 Aspyr 版重制的截图，有 YouTube 博主和自称前 Aspyr 员工的评论者为其背书。PC Gamer 提醒要谨慎看待，但倾向认为可能是真的。该重制 2021 年公布，后据报道被推迟并转交 Saber。",
+        "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
+        "image_alt": "《旧共和国武士》截图"
+      }
+    ],
+    "notable": [
+      {
+        "title": "卡普空：《鬼武者：剑之道》三个月销量破 200 万",
+        "summary": "卡普空在社交媒体上宣布《鬼武者：剑之道》销量突破 200 万份，并称很高兴还有这么多人在玩。该作入围 TGA 最佳动作游戏。",
+        "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/qxoUYt4GHnwx8CxMxugyb4-1876-80.jpg",
+        "image_alt": "《鬼武者：剑之道》画面"
+      },
+      {
+        "title": "据报三星第四季度 DRAM 涨价约 20%",
+        "summary": "据 PC Gamer 引述韩国《电子新闻》援引的业内人士，三星本季度主要内存产品较上季度涨价 15% 到 20% 以上，HBM 和服务器内存涨得最多。PC Gamer 认为这在 AI 热潮下并不意外，固态硬盘闪存价格则略有缓和迹象。",
+        "url": "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/Fwp5FuJFvR6crHHitFXJXE-1920-80.jpg",
+        "image_alt": "内存条"
+      },
+      {
+        "title": "陪恶魔少女拼酒的肉鸽新作《Drunken Goddess Reflux》Steam 峰值近 11 万",
+        "summary": "据 GamesRadar+ 引用 SteamDB 数据，Alliance Arts 的这款“俄罗斯轮盘式拼酒生存”游戏发售当天同时在线峰值达 109,934 人，Steam 评价“好评如潮”。",
+        "url": "https://www.gamesradar.com/games/roguelike/indie-game-where-you-drink-with-an-anime-girl-and-throw-up-a-lot-is-steams-latest-banger-boasts-overwhelmingly-positive-reviews-and-a-concurrent-peak-of-over-100k-players/",
+        "source": "GamesRadar+",
+        "date": "12-08"
+      },
+      {
+        "title": "《魔兽世界》将回滚被误删的界面设置，美服 12 月 9 日维护时恢复",
+        "summary": "暴雪社区经理 Linxy 在论坛称，12 月 1/2 日更新后部分玩家丢失的快捷键、宏、编辑模式设置和 CVar，将在 12 月 9 日（欧服、韩服、台服为 10 日）的短暂维护中回滚到更新前的备份。",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/NMkcWYnUiW6Fr8h3UReQXR-1920-80.png",
+        "image_alt": "《魔兽世界》画面"
+      },
+      {
+        "title": "《守望先锋》新英雄 Hudson 带来十年来首个致盲技能",
+        "summary": "据 PC Gamer 报道，新英雄 Hudson 能用雨伞放烟雾弹致盲对手。高级制作人 Kenny Hudson 称团队“一直想做致盲”，这个技能能和很多英雄配合；美术总监 Dion Rogers 说保留场景可见的版本信息太多，效果更差。",
+        "url": "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/SMbbSoU33GnipdqpNPGmNH-1920-80.png",
+        "image_alt": "《守望先锋》英雄 Hudson"
+      },
+      {
+        "title": "玩《激战2》就能为《激战3》攒奖励",
+        "summary": "据 PC Gamer 报道，ArenaNet 在《激战2》里加入新的“英雄纪念堂”面板，完成目标可同时拿到两作的奖励，首批有三个 Monument Spark，两个大成就可解锁传奇背包和头衔。文章称《激战3》测试定在 2027 年秋季。",
+        "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/9iU3Q8cggPVZjhpxu34Nz4-2116-80.jpg",
+        "image_alt": "《激战》配图"
+      },
+      {
+        "title": "《赛博朋克2077》新补丁削弱双持，玩家不满",
+        "summary": "据 GamesRadar+ 报道，新补丁让双持武器射速变慢，“双重麻烦”天赋的 Heywood Hurricane 效果加了冷却。Reddit 上玩家抱怨双持“本来就够烂了”，GamesRadar+ 认为开发者这次可能失手。",
+        "url": "https://www.gamesradar.com/games/cyberpunk/new-cyberpunk-2077-patch-inexplicably-nerfs-dual-wielding-which-players-called-remarkably-awful-already/",
+        "source": "GamesRadar+",
+        "date": "12-08"
+      },
+      {
+        "title": "Dota 2 12 月 7 日更新：狂欢马戏团奖励调整、修复英雄被永久删除",
+        "summary": "Valve 的小更新：狂欢马戏团对局会奖励 Seeing Stones，击败 Cogliacci 再给半次糖果铺重摇；难度每高一级齿轮收益加 10%，Boss 回合后冷却刷新；修复回合结束时被原始野兽或肉山抓着的英雄被永久删除等问题。另外，因机器人刷高人数，自定义游戏的“活跃对局”排行被移除。",
+        "url": "https://store.steampowered.com/news/app/570/view/689775938650507805?l=schinese",
+        "source": "Steam / Dota 2",
+        "date": "12-07",
+        "tag": "你在玩"
+      }
+    ],
+    "brief": [
+      {
+        "title": "EA 联合创始人 Bing Gordon：现在最让我兴奋的“游戏”是 ChatGPT",
+        "summary": "据 GamesRadar+ 引述 The Game Business 的采访，前 EA 首席创意官 Bing Gordon 说大模型“需要游戏化”，OpenAI 尤其要这么做；他还称 EA 被收购后，新东家“似乎热爱游戏，而且财力雄厚”。",
+        "url": "https://www.gamesradar.com/games/ea-co-founder-says-the-game-that-excites-me-the-most-right-now-is-probably-chatgpt/",
+        "source": "GamesRadar+",
+        "date": "12-08"
+      },
+      {
+        "title": "《星际战甲》创意总监：就算显卡厂商放弃玩家，游戏也照样能玩",
+        "summary": "创意总监 Rebecca Ford 接受 PC Gamer 采访时称，游戏底层“非常耐用”，2012 年的硬件依然能跑，所以即使硬件越来越贵也不怕；她还说游戏的免费模式相对而言“不算掠夺性”。",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/Kysh7KvCA9XWHHnQKaTx24-1920-80.jpg",
+        "image_alt": "《星际战甲》画面"
+      },
+      {
+        "title": "Linus Torvalds 一行代码修好高通 Wi-Fi 固件崩溃后需手动重启的问题",
+        "summary": "据 PC Gamer 引述 Phoronix，Linux 7.4 合入 Torvalds 的改动，让高通 QCA6174 网卡在固件出错后自动重启。他说自己在旧 Dell XPS 13 上跑了将近一个月；这款网卡也有 Killer、戴尔、联想、惠普的贴牌版。",
+        "url": "https://www.pcgamer.com/hardware/networking/linus-torvalds-one-line-linux-wi-fi-driver-fix-means-wireless-no-longer-needs-a-manual-restart-when-the-firmware-goes-tits-up/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/r7kH7a3UqjhfFT7a798xhm-2560-80.jpg",
+        "image_alt": "Wi-Fi 网卡"
+      },
+      {
+        "title": "国产电源品牌 Yestarry 据报因伪造 80 Plus 认证被罚",
+        "summary": "据 PC Gamer 引述 Uniko's Hardware 等，Yestarry 给从未认证的电源印上 80 Plus 标志，Hardware Busters 查了 42 款全都没有认证。罚款据称只有 6,000 元人民币，关门的传言不实。",
+        "url": "https://www.pcgamer.com/hardware/power-supplies/a-psu-brand-has-reportedly-been-fined-by-the-chinese-government-for-faking-power-efficiency-certificates/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/e5UYNjSjZERQvb6ASPqkcB-2560-80.jpg",
+        "image_alt": "电源"
+      },
+      {
+        "title": "《雷曼：传奇 Retold》藏了一条反 AI 彩蛋",
+        "summary": "据 PC Gamer 报道，在暂停菜单输入玩家 Got4n 公开的秘籍并打开菜单旁白，会念出一句话：随便训练你们的 AI，但永远达不到游戏里的爱与灵魂。作者猜是开发团队成员所写，官方未回应。",
+        "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/CzoG3wkqr536KiAhiRAUAR-2212-80.png",
+        "image_alt": "《雷曼》画面"
+      },
+      {
+        "title": "《魔兽世界：永恒》职业调整：盗贼大幅增强，战士没改",
+        "summary": "暴雪发布职业平衡热修，剔骨伤害提高 11%、致命毒药提高 35% 等，主要涉及德鲁伊、圣骑士、牧师、萨满和盗贼；首领掉落的拾取绑定奖励改为只给击杀时在场的玩家。据 GamesRadar+ 报道，战士玩家对没有改动不满。",
+        "url": "https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-patch-buffs-rogues-and-brings-various-other-class-changes-but-still-leaves-warriors-in-the-dust/",
+        "source": "GamesRadar+",
+        "date": "12-08"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "微软 Brad Smith 呼吁国会授权政府叫停危险的前沿模型发布",
+        "summary": "微软总裁 Brad Smith 希望国会在 2027 年上半年通过两党立法，让美国政府能叫停被认为过于危险的前沿模型发布，并要求企业 72 小时内报告重大事故、不让私企开发专门破解加密的 AI。他写道“AI 正在脱离我们的控制”。据 The Next Web 报道，特朗普政府反对 AI 监管。",
+        "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith",
+        "source": "The Next Web",
+        "date": "12-08",
+        "image": "https://media.thenextweb.com/2026/12/brad-smith-microsoft-web-summit-2022-centre-stage.jpg",
+        "image_alt": "Brad Smith"
+      },
+      {
+        "title": "Anthropic 禁止用 Claude 研究破解主流加密",
+        "summary": "Anthropic 更新使用政策，禁止用 Claude 开发破解广泛使用的加密的方法，相关过滤已在 Opus 5.5、Fable 5.2 和 Mythos 5.2 上启用，公司称预计受影响的 Opus 会话不到 0.006%，也承认可能误伤数论等正当研究。据报道，Anthropic 和 OpenAI 的模型此前发现了椭圆曲线加密的弱点，两家的联合声明只提到“保护互联网的部分密码学存在弱点”。",
+        "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+        "source": "The Decoder",
+        "date": "12-08",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_numbers-1200x670.png",
+        "image_alt": "Claude 与数字"
+      },
+      {
+        "title": "《纽约时报》起诉马斯克的 SpaceXSI，指控 Grok 训练侵权",
+        "summary": "据 The Next Web 报道，《纽约时报》在旧金山联邦法院起诉 SpaceXSI，指控侵犯版权并违反 DMCA，称 Grok 能逐字复述其报道、实时抓取文章；据报道索赔达数十亿美元，并要求销毁用到其内容的 Grok 模型和训练集。SpaceXSI 暂未回应。",
+        "url": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
+        "source": "The Next Web",
+        "date": "12-08",
+        "image": "https://media.thenextweb.com/2026/10/grok-logo-smartphone-laptop-keyboard.jpg",
+        "image_alt": "Grok 标志"
+      },
+      {
+        "title": "谷歌发布图像模型 Nano Banana 3，主打分层编辑",
+        "summary": "谷歌称 Nano Banana 3 能把图片拆成 3 到 6 个图层、导出分层 SVG、支持透明 PNG，并可放大到 8K，已在全球推出，Adobe Firefly、Figma、ComfyUI 和虚幻引擎等平台接入。谷歌自己的测试中它在图层分离上领先 GPT-Image-2.5，色彩控制则落后；The Decoder 指出对比的是旧版。模型卡称它基于 Gemini 3.6 Flash。",
+        "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+        "source": "The Decoder",
+        "date": "12-08",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/max_examble-2-scaled.jpg",
+        "image_alt": "Nano Banana 3 示例"
+      },
+      {
+        "title": "OpenAI 申请驳回校园枪击案诉讼，法官拒绝封存 ChatGPT 对话",
+        "summary": "据 TechCrunch 报道，OpenAI 在公开的法庭文件中称自己没有法律义务就枪手的 ChatGPT 使用报警，并称 ChatGPT 拒绝回应其请求超过 1,800 次。法官 Jacqueline Corley 裁定，含聊天记录的诉讼内容可以公开，只做有限遮挡。Altman 此前公开道歉，称没有就 6 月封禁的账号通知执法部门。",
+        "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+        "source": "TechCrunch",
+        "date": "12-07",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+        "image_alt": "ChatGPT"
+      }
+    ],
+    "notable": [
+      {
+        "title": "美国起诉一名中国高管，指控为 Megaspeed 转运英伟达服务器",
+        "summary": "据 The Next Web 报道，纽约公开的追加起诉书指控 Shuwei Shao 协调把英伟达 GPU 运往中国，并为 Megaspeed 及其客户融资购买服务器，其中一名客户与中国军方有关；3 月被起诉的两人据称转运了约 25 亿美元的服务器。Megaspeed 称业务合法；起诉书没有指控英伟达或 Megaspeed 的任何人。",
+        "url": "https://thenextweb.com/news/megaspeed-nvidia-indictment-shuwei-shao-super-micro-china",
+        "source": "The Next Web",
+        "date": "12-08",
+        "image": "https://media.thenextweb.com/2026/12/todd-blanche-attorney-general-doj-podium-remarks.jpg",
+        "image_alt": "美国司法部长 Blanche"
+      },
+      {
+        "title": "Meta 发布 Muse Ember 1.1，降价 30%",
+        "summary": "Meta 称 Ember 1.1 每百万输入 token 0.07 美元、输出 0.35 美元，比原价低 30%，12 月 15 日前在 Meta API 上免费，并且更擅长审合同、写代码和跑智能体。Meta 自家测试显示它在多数项目上胜过 Claude Haiku 5.5 和 GPT-6 Luna，暂无第三方验证。",
+        "url": "https://thenextweb.com/news/meta-muse-ember-1-1-price-cut-business-tasks",
+        "source": "The Next Web",
+        "date": "12-08",
+        "image": "https://media.thenextweb.com/2026/11/meta-logo-blue-infinity-symbol-computer-screen.jpg",
+        "image_alt": "Meta 标志"
+      },
+      {
+        "title": "英国 AI 安全研究所：AI 劝说、筹款能力已超过专业人士",
+        "summary": "据 The Decoder 报道，英国 AISI 汇总了两年来涉及 8 万多名参与者的研究，发现在受控实验中，语言模型的说服力超过世界冠军辩手和职业筹款人，10 分钟对话能让签请愿书的人翻倍；研究者还警告开源模型可能被训练成没有防护、定向影响人。",
+        "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+        "source": "The Decoder",
+        "date": "12-08",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_humans-1200x670.png",
+        "image_alt": "神经网络与人"
+      },
+      {
+        "title": "Suno 推“人类创作”标签，但不说怎么衡量",
+        "summary": "Suno 称未来几周推出 Liner Notes 链接，展示一首歌有多少人类投入，达到可验证门槛的作品可获“Human-authored”标签；CEO Mikey Shulman 表示支持 YouTube 不给纯 AI 歌曲分成。The Decoder 指出 Suno 没解释如何衡量人类贡献；Tidal 已全面下架纯 AI 歌曲。",
+        "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+        "source": "The Decoder",
+        "date": "12-08",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/08/suno_ai_logo.png",
+        "image_alt": "Suno 标志"
+      },
+      {
+        "title": "AI 助手 Instinct 接入 DoorDash，发短信就能点外卖",
+        "summary": "Instinct CEO Noah Shinn 在社交媒体宣布，用户绑定一次 DoorDash 账号后，就能通过短信让智能体从餐厅、超市和零售店下单，还能从日程等信息里自动取地址和日期。TechCrunch 提到，Uber 第三季度只有 500 名用户用过智能体下单。",
+        "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+        "source": "TechCrunch",
+        "date": "12-07",
+        "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
+        "image_alt": "DoorDash"
+      },
+      {
+        "title": "Anthropic 建议企业先看简单代码能否解决，再决定做 AI 智能体",
+        "summary": "Anthropic 发布指南称，原型几天就能做出来，但上线要久得多，主要耗在系统权限、安全审查和专家签核上；它提出五个阶段，第一步就是判断普通代码是否够用，并建议尽早定验收标准、用真实生产数据测试、上线前指定运维负责人。",
+        "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+        "source": "The Decoder",
+        "date": "12-08"
+      }
+    ],
+    "brief": [
+      {
+        "title": "David Sinclair：AI 让抗衰老药物筛选更快更便宜",
+        "summary": "哈佛遗传学家 David Sinclair 在迪拜 GITEX 上称长寿研究将迎来“ChatGPT 时刻”，并说他的实验室几周内虚拟筛选了 650 亿个分子。The Decoder 指出他在同行中有争议，且与行业有很深的利益关系，效果仍未被证明。",
+        "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+        "source": "The Decoder",
+        "date": "12-08",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-David-Sinclair-scaled.jpg",
+        "image_alt": "David Sinclair 在 GITEX"
+      },
+      {
+        "title": "中国学者高志凯：欧洲该担心的是美国 AI 霸权",
+        "summary": "据 The Decoder 报道，中国能源安全研究所主席高志凯在采访中称美国发展 AI 是为了全球主导，开源 AI 是主要制衡力量，还警告美国 AI 金融泡沫可能破裂。The Decoder 指出他对 2018 年中国提议的说法与记录不完全一致。",
+        "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+        "source": "The Decoder",
+        "date": "12-08",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/10/ai_empires-1200x670.png",
+        "image_alt": "AI 帝国配图"
+      },
+      {
+        "title": "英伟达向全体员工开放 Perplexity 的 AI 智能体",
+        "summary": "英伟达称，试点期间 Perplexity Computer 跑了 200 多万次会话，现已向全球员工开放，有团队把每周战略报告从一小时缩到几分钟。The Next Web 指出英伟达是 Perplexity 的投资方，但公告没提。",
+        "url": "https://thenextweb.com/news/nvidia-perplexity-computer-employees-rollout",
+        "source": "The Next Web",
+        "date": "12-08",
+        "image": "https://media.thenextweb.com/2026/12/perplexity-nvidia-logos-black-background.jpg",
+        "image_alt": "Perplexity 与英伟达标志"
+      },
+      {
+        "title": "AI 智能体权限管控初创 Formal 获 a16z 领投 3,500 万美元",
+        "summary": "Formal 称完成 3,500 万美元 A 轮，a16z 领投；CEO Mokhtar Bacha 说给智能体宽泛权限会带来巨大安全风险。公司称每天处理数十亿次请求，客户包括 Cursor、Notion、Asana 和 Mercury。",
+        "url": "https://thenextweb.com/news/formal-35m-series-a-a16z-ai-agent-access-controls",
+        "source": "The Next Web",
+        "date": "12-08"
+      },
+      {
+        "title": "AI 员工初创 Viktor 融资 1 亿美元，估值 20 亿",
+        "summary": "viktor.com 称完成 DST Global 领投的 1 亿美元 B 轮，估值 20 亿美元，同时推出 Viktor Jobs；公司称 9 月年化收入已达 5,000 万美元。",
+        "url": "https://thenextweb.com/news/viktor-ai-employee-100m-series-b-2b-valuation-dst-global",
+        "source": "The Next Web",
+        "date": "12-07",
+        "image": "https://media.thenextweb.com/2026/12/viktor-com-co-founders-peter-albert-fryd-wiatrowski.jpg",
+        "image_alt": "Viktor 联合创始人"
+      }
+    ]
+  }
+}
