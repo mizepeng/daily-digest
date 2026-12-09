@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-10",
+  "updated": "2026-12-09T23:53:46Z",
+  "games": {
+    "important": [
+      {
+        "title": "Dota 2 大更新：新英雄「贝格至友」上线",
+        "summary": "Valve 12 月 9 日发布大更新：新英雄贝格至友是一对好朋友，小女巫小贝和吞噬世界的波格·舒格斯，能召唤宇宙恐怖、让敌人陷入疯狂，还能合体成滚动的球吞掉一切。迷乱奇境新增丑角和傀儡王难度，揭晓科里奥克奇的真身；可解锁的疯魔模式每击败他一次就再加一档难度，没有上限。",
+        "url": "https://store.steampowered.com/news/app/570/view/689775938650508005?l=schinese",
+        "source": "Steam / Dota 2",
+        "date": "12-09",
+        "tag": "你在玩"
+      },
+      {
+        "title": "Paradox 多名开发者为用 Claude 辩护，多款游戏已在 Steam 标注 AI",
+        "summary": "《十字军之王 3》总监承认新 DLC 的事件文本用 Claude 写、没人审，为质量道歉；《欧陆风云 5》总监 Johan Andersson 称公司从 2026 年初开始用 AI，3 月起写代码改用 Claude，说是为了保住岗位。工作室负责人称会收紧质检；EU5、CK3、群星、维多利亚等已在 Steam 披露 AI 使用。",
+        "url": "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/",
+        "source": "PC Gamer",
+        "date": "12-09",
+        "image": "https://cdn.mos.cms.futurecdn.net/PwDdZEChNsy2G6nMJcDGDi-1920-80.jpg",
+        "image_alt": "《欧陆风云 5》"
+      },
+      {
+        "title": "《Marathon》加入 PvE 模式加免费试玩，Steam 峰值冲到 5 万",
+        "summary": "Bungie 12 月 8 日的「Symbiosis」更新加入类 Rogue 的 PvE 模式 Expedition，并开放一周免费游玩。据 SteamDB，24 小时峰值 50,538 人，平时只有 2,800 到 4,000 人，被拿来和《艾尔登法环：黑夜君临》比较。",
+        "url": "https://www.gamesradar.com/games/fps/marathon-gains-45-000-steam-players-overnight-as-its-new-pve-mode-draws-elden-ring-nightreign-comparisons/",
+        "source": "GamesRadar+",
+        "date": "12-09"
+      },
+      {
+        "title": "据报道沙特 PIF 准备把 EA 并入旗下 Savvy Games",
+        "summary": "据报道，匿名知情人士称沙特公共投资基金接近达成交易，将 EA 与 Savvy Games Group 合并，最快几周内完成，EA CEO Andrew Wilson 留任，仍需监管批准。这发生在 PIF 等以 550 亿美元收购 EA 之后；今年 BioWare 已关闭。",
+        "url": "https://www.gamesradar.com/games/saudi-arabian-pif-reportedly-looking-to-merge-ea-with-its-own-savvy-games-group-following-usd55-billion-buyout/",
+        "source": "GamesRadar+",
+        "date": "12-09"
+      },
+      {
+        "title": "CDPR：用 AI 提效，但《巫师 4》《赛博朋克 2》玩家看到的都由人做",
+        "summary": "CD Projekt 财务总监 Piotr Nielubowicz 据报道称，工作室用 AI 工具提高效率，但剧情、美术、动画和音乐都由人完成；开发人员将从约 1,050 人增至 2027 年底的 1,300 多人。",
+        "url": "https://www.gamesradar.com/games/rpg/cd-projekt-red-embraces-ai-for-efficiency-but-the-witcher-4-and-cyberpunk-2-are-made-by-people-for-everything-the-player-sees-and-experiences/",
+        "source": "GamesRadar+",
+        "date": "12-09"
+      }
+    ],
+    "notable": [
+      {
+        "title": "《双峰》要出官方游戏，90 年代画风，登陆 Steam 和 Epic",
+        "summary": "在 TGA 前的 Day of the Devs 上公布，开发商 Observer Interactive。故事设在第二、三季之间，库珀探员被困黑屋；玩法以调查为主，「红房间」里有解谜、移动和战斗。暂无发售日。",
+        "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
+        "source": "PC Gamer",
+        "date": "12-09",
+        "image": "https://cdn.mos.cms.futurecdn.net/ELJMYS5ocYm3CREvBUvrgg-1920-80.jpg",
+        "image_alt": "《双峰》游戏画面"
+      },
+      {
+        "title": "《巫师 4》在 Xbox 商店短暂上架又被撤下",
+        "summary": "据玩家截图，Xbox 商店在 TGA 前出现《巫师 4》页面，还有希里的新造型，很快被撤下。玩家据此期待 TGA 上有新预告；CDPR 官方只说目标 2028 年发售。",
+        "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-appears-on-xbox-store-ahead-of-the-game-awards-only-for-microsoft-to-quickly-take-it-down-enough-for-fans-to-believe-a-new-trailer-is-coming/",
+        "source": "GamesRadar+",
+        "date": "12-09"
+      },
+      {
+        "title": "据报道 GTA 6 在线模式至少还要半年",
+        "summary": "据报道，多名匿名消息人士称 GTA 6 Online 至少还要六个月，可能晚于 2027 年夏天。Rockstar 尚未正式公布在线模式。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/",
+        "source": "GamesRadar+",
+        "date": "12-09"
+      },
+      {
+        "title": "卢卡斯影业游戏老将 Hal Barwood 去世",
+        "summary": "据 PC Gamer 报道，编剧、导演出身的 Barwood 在卢卡斯影业游戏主导过《夺宝奇兵：亚特兰蒂斯之谜》《Desktop Adventures》和《夺宝奇兵与地狱机器》。死讯由其家人在 Facebook 公布，另有报道称他享年 86 岁。",
+        "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
+        "source": "PC Gamer",
+        "date": "12-09",
+        "image": "https://cdn.mos.cms.futurecdn.net/VctWDwbJ9ehEkkpJCx72gH-1920-80.jpg",
+        "image_alt": "Hal Barwood"
+      },
+      {
+        "title": "辐射猫咪找物小游戏《A Wasteland Full of Cats》突袭上线 Steam",
+        "summary": "独立工作室 Devcats 制作，属于辐射「宠物」主题活动的一部分；Bethesda 把最多 25 万美元分成捐给 Dallas Pets Alive。辐射 76 已于 12 月 1 日上了宠物更新，辐射避难所的小死爪活动 12 月 11 日到 1 月 15 日。",
+        "url": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
+        "source": "PC Gamer",
+        "date": "12-09",
+        "image": "https://cdn.mos.cms.futurecdn.net/ihCVmjEU6bvoWnNujnhjbc-1920-80.jpg",
+        "image_alt": "辐射猫咪游戏"
+      },
+      {
+        "title": "沉寂 5 年的《DokeV》12 月 16 日公布实机",
+        "summary": "Pearl Abyss 宣布 12 月 16 日（北京时间 22 点）放出实机演示，先发了 40 秒预告。游戏从 MMO 改成收集怪物的开放世界动作冒险，目标 2028 年下半年发售。",
+        "url": "https://www.gamesradar.com/games/open-world/after-5-years-pokemon-like-dokev-reemerges-as-pearl-abyss-promises-a-proper-gameplay-reveal-for-its-next-open-world-game-after-crimson-desert/",
+        "source": "GamesRadar+",
+        "date": "12-09"
+      }
+    ],
+    "brief": [
+      {
+        "title": "魔兽世界：永恒 热修降低声望配方材料、提高声望收益",
+        "summary": "热修让多份声望配方的制作成本大降，例如虚空珍珠护腕的材料成本接近减半；「You're Hired!」三箱给 3,000 声望，「Special Deliveries」三张工匠订单给 4,000。顺带修了术士、猎人宠物血量问题。",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
+        "source": "PC Gamer",
+        "date": "12-09",
+        "image": "https://cdn.mos.cms.futurecdn.net/X3sGbSyKzBsWnDpLiW576C-1920-80.png",
+        "image_alt": "魔兽世界"
+      },
+      {
+        "title": "Bungie 产品负责人：玩家对《命运》结局不满是合理的",
+        "summary": "Josh Deane 在视频访谈中说，玩家对《命运》和《Marathon》处境的不满「有道理」，并称恢复《命运》是他的「人生使命」。《命运 2》5 月停服后已宣布「复活」。",
+        "url": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/aKsinAhHaPAXyLZ3PqPb6o-1920-80.jpg",
+        "image_alt": "《命运 2》"
+      },
+      {
+        "title": "BioWare 联合创始人：CDPR 会是《质量效应》的好归宿",
+        "summary": "Beamdog CEO Trent Oster 在社交平台上说，CD Projekt 自筹资金的模式适合接手《质量效应》，并对比了 BioWare 2007 年被卖给 Elevation Partners 的经历。这只是他的看法，并无交易。",
+        "url": "https://www.gamesradar.com/games/rpg/cd-projekt-red-would-be-a-great-home-for-mass-effect-bioware-co-founder-says-and-shows-what-could-have-been-for-the-rpg-studio-ea-closed/",
+        "source": "GamesRadar+",
+        "date": "12-09"
+      },
+      {
+        "title": "前微软工程师：Windows 自带小游戏其实都是教学工具",
+        "summary": "Dave Plummer 在社交平台上说，纸牌教会人拖放，扫雷教会右键，3D 弹球证明 Windows 能做实时画面，红心大战用来展示 Windows for Workgroups 的联网。这是他个人的说法。",
+        "url": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
+        "source": "PC Gamer",
+        "date": "12-09",
+        "image": "https://cdn.mos.cms.futurecdn.net/jTBLUxf7yTcezSALaCPxBa-1920-80.jpg",
+        "image_alt": "Windows 纸牌"
+      },
+      {
+        "title": "Windows XP 壁纸「Bliss」摄影师 Charles O'Rear 去世",
+        "summary": "据《旧金山纪事报》报道，O'Rear 11 月 17 日因癌症去世，享年 84 岁。他 1996 年在纳帕和索诺玛交界处拍下这张照片，微软约两年后买下，2001 年用作 XP 默认壁纸。",
+        "url": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
+        "source": "PC Gamer",
+        "date": "12-09",
+        "image": "https://cdn.mos.cms.futurecdn.net/VVxYMB4ju8evTtzf4aF9pP-1920-80.jpg",
+        "image_alt": "Bliss 壁纸"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "据《华盛顿邮报》报道，CIA 首次向美国 AI 公司分享绝密情报",
+        "summary": "据报道，CIA 把中国 AI 研究的绝密情报提供给美国头部 AI 公司，还为此成立了专门部门，目的是保住对华 AI 领先。消息人士提到的名单包括 OpenAI、Anthropic、Google、Meta 和 xAI，但报道无法确认具体是哪些；各方均未回应。这打破了不向本国企业转交外国商业机密的长期惯例。",
+        "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+        "source": "The Decoder",
+        "date": "12-09",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/cia_ai_secrets.jpg",
+        "image_alt": "CIA 与 AI"
+      },
+      {
+        "title": "英国 AISI：开源的 Kimi K3.1 Pro 网络攻击能力追平 Claude Mythos 5",
+        "summary": "英国 AI 安全研究所称，月之暗面的开放权重模型 Kimi K3.1 Pro 是第一个在模拟攻击网络上追平 Mythos 5 的公开模型，而且从不拒绝黑客任务、无需越狱。第一个靶场 10 次成功 3 次（Mythos 5 是 2 次），最难的靶场两者都没攻下；成功一次的 API 花费约 42 美元。AISI 也说明了测试的局限。",
+        "url": "https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges",
+        "source": "The Next Web",
+        "date": "12-09",
+        "image": "https://media.thenextweb.com/2026/10/kimi-logo-phone-colourful-ring-dark-background.jpg",
+        "image_alt": "Kimi"
+      },
+      {
+        "title": "Google 企业版 Gemini 智能体全球上线，可接 Anthropic 模型，并推出 AI 队友「Minis」",
+        "summary": "据报道及 Google Cloud 博客，企业版 Gemini 智能体周三起全球推送，已支持 Anthropic 模型，OpenAI 模型 12 月 14 日起试用接入；可连 Workspace、Microsoft 365、Salesforce 和 Slack。「Minis」是 AI 队友，团队版有公司邮箱、能进群聊，预览期 10 天；按量付费或订阅带额度。",
+        "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+        "source": "The Decoder",
+        "date": "12-09",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+        "image_alt": "Gemini 智能体"
+      },
+      {
+        "title": "据报道字节跳动 CEO 梁汝波直接接管 Seed 大模型团队",
+        "summary": "据 Bloomberg 看到的内部信，基础模型、多模态、数据和评测团队改为直接向梁汝波汇报，被称为字节 2021 年以来最大的调整；前抖音负责人韩尚佑将牵头孵化 AI 原生业务。报道称字节的底层模型仍落后于 Anthropic 和 OpenAI。",
+        "url": "https://thenextweb.com/news/bytedance-ceo-liang-rubo-seed-ai-lab-reshuffle",
+        "source": "The Next Web",
+        "date": "12-09",
+        "image": "https://media.thenextweb.com/2026/10/bytedance-sign-office-building-facade.jpg",
+        "image_alt": "字节跳动"
+      },
+      {
+        "title": "Canva 推出 AI 助手 Cora，此前刚裁员 22%",
+        "summary": "Cora 能做海报、网站、表格、演示和图表，本周向免费和付费用户推送，分 Standard、Premium、Ultra 三档选模型。Canva 称它比其他前沿模型便宜 90%，已有 8,000 多万人用过 Canva 的 AI 功能。",
+        "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+        "source": "TechCrunch",
+        "date": "12-08",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg",
+        "image_alt": "Canva Cora"
+      }
+    ],
+    "notable": [
+      {
+        "title": "OpenAI 的 ChatGPT 文本水印研究：一改就失灵",
+        "summary": "OpenAI 公开的 textGrain 研究显示，未修改的 GPT-5.4 文本能检出约 90%；随机删 20% 的词，检出率掉到 47%（DeepMind 的 SynthID-Text 是 43%）；换掉约 6% 的同义词还剩 80%。The Decoder 认为日常使用不够可靠。代码以 Apache 2.0 开源。",
+        "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+        "source": "The Decoder",
+        "date": "12-09",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/11/gpt_lean_proof.png",
+        "image_alt": "OpenAI 研究"
+      },
+      {
+        "title": "OpenAI 称内部模型在工程设计任务上靠多思考成绩翻倍",
+        "summary": "OpenAI 博客称，一个用流体力学、结构力学和机器人设计仿真训练的内部模型，在没见过的任务（降低汽车风阻、自行车车架受力、机械手）上，平均分随推理时间从 0.26 升到 0.52，对照模型只有 0.21 到 0.25。公司说这为下一代模型带来「激动人心的前沿能力」，但没说明对照模型是否用过类似训练。",
+        "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+        "source": "The Decoder",
+        "date": "12-09",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+        "image_alt": "OpenAI"
+      },
+      {
+        "title": "Claude 帮博士生在 NASA 旧图里找到一颗可能的矮行星",
+        "summary": "据 Anthropic 12 月 8 日的研究文章，多伦多大学博士生 Nolan Koblischke 让 Claude 找第九行星，没找到，却在 TESS 存档图像里找到一个海王星外的天体候选，Subaru 望远镜图像与预测轨道吻合。MIT 团队此前已独立报告同一天体，两边数据合并后轨道精度提高约四倍；是否算矮行星尚未定论。",
+        "url": "https://www.theneuron.ai/news/claude-dwarf-planet-candidate-nasa-telescope-images/",
+        "source": "The Neuron",
+        "date": "12-09",
+        "image": "https://cdn.theneuron.ai/claude-dwarf-planet-candidate-nasa-images.png",
+        "image_alt": "海王星外天体"
+      },
+      {
+        "title": "Roblox 把手机端 AI 做游戏工具 Build 带到美国",
+        "summary": "Roblox 称已有 130 多万玩家用 Build 做出 30 多万款游戏；此前已在加拿大、新西兰、新加坡、塞尔维亚和泰国上线，明年全球推出。",
+        "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+        "source": "TechCrunch",
+        "date": "12-08",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg",
+        "image_alt": "Roblox"
+      },
+      {
+        "title": "Nothing 推出 199 美元录音转写耳机 Ear (note)",
+        "summary": "美国 199 美元、英国 179 英镑，每月免费转写 300 分钟；付费档每年 69.99 美元 1,200 分钟/月，或 149.99 美元不限量，首发送 12 个月不限量。公司称充电盒可存 53 小时录音。",
+        "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+        "source": "TechCrunch",
+        "date": "12-08",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg",
+        "image_alt": "Nothing Ear (note)"
+      },
+      {
+        "title": "Epoch AI 桌游测试：Gemini 4 Carbon 练习后的进步接近人类",
+        "summary": "在桌游《Earthborne Rangers》中练习 8 轮后，Gemini 4 Carbon 多完成 7.2 个目标，约为人类玩家平均进步（9 个）的 80%；Gemini 4 Neon 为 5.0，Claude Fable 5.2 为 4.4。Epoch 说这测的是积累的事实知识而不是真本事，因为模型参数没变。",
+        "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
+        "source": "The Decoder",
+        "date": "12-09",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/epoch_ai_ebr_bench.jpg",
+        "image_alt": "Epoch AI 测试"
+      }
+    ],
+    "brief": [
+      {
+        "title": "Concept 获 1,800 万美元种子轮，做像同事一样入职的 AI 智能体",
+        "summary": "a16z 领投，Ramp 两位联合创始人跟投；其智能体 Operator 已在早期创业公司使用，CEO 称部署它就像带新员工入职。",
+        "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "source": "TechCrunch",
+        "date": "12-08",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg",
+        "image_alt": "Concept 团队"
+      },
+      {
+        "title": "推理加速公司 Inco 获 4,500 万美元种子轮",
+        "summary": "B Capital 等领投；CEO 称每天处理约 4 万亿 token，营收自 8 月起几乎每月翻倍（未披露金额）。平台基于加州大学圣地亚哥分校的开源框架 DFlash。",
+        "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+        "source": "TechCrunch",
+        "date": "12-08",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg",
+        "image_alt": "Inco"
+      },
+      {
+        "title": "Shutterstock 推出 AI 训练数据试用平台",
+        "summary": "Shutterstock 在纽约 AI Summit 上推出 data.shutterstock.com，让 AI 开发者搜索、试用其数据集；公司称库里有 15 亿多可授权素材，客户包括 Google、ElevenLabs 和 Canva。它的数据业务第三季度收入同比下滑 76%，至 1,580 万美元。",
+        "url": "https://thenextweb.com/news/shutterstock-ai-data-platform-sample-training-datasets",
+        "source": "The Next Web",
+        "date": "12-09",
+        "image": "https://media.thenextweb.com/2026/12/shutterstock-office-video-wall-stock-images-lounge.jpg",
+        "image_alt": "Shutterstock 办公室"
+      },
+      {
+        "title": "Google DeepMind 资助英国癌症研究院一个 AI 博士后岗位",
+        "summary": "据 Google 博客，DeepMind 出资在格拉斯哥的 Cancer Research UK Scotland Institute 设立三年期博士后，把分散的基因组、影像和实验数据整理成 AI 可用的格式；DeepMind 不干预研究方向，金额未公布。",
+        "url": "https://thenextweb.com/news/google-deepmind-cancer-research-uk-ai-fellowship-glasgow",
+        "source": "The Next Web",
+        "date": "12-09",
+        "image": "https://media.thenextweb.com/2026/12/cancer-research-uk-scotland-institute-sign-glasgow.jpg",
+        "image_alt": "Cancer Research UK 苏格兰研究所"
+      },
+      {
+        "title": "SACR 报告：企业修漏洞仍比 AI 驱动的攻击者慢几周",
+        "summary": "独立研究机构 Software Analyst Cyber Research 的分析称，自主 AI 智能体让找漏洞变得廉价，攻击方持续领先；企业落后主要因为责任不清、安全检查流于表面和市场碎片化。",
+        "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
+        "source": "The Decoder",
+        "date": "12-09",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/06/cybersecurity_lockdown_mode-1200x670.png",
+        "image_alt": "网络安全"
+      },
+      {
+        "title": "Quiver：用端侧 AI 按主题整理文章的 RSS 阅读器",
+        "summary": "支持 iPhone、iPad，Mac 版将至；免费 12 个订阅源，Quiver+ 每月 1.99 美元或买断 39.99 美元。主题筛选用本地小模型，可接 FreshRSS、Miniflux、Feedbin。",
+        "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+        "source": "TechCrunch",
+        "date": "12-08",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg",
+        "image_alt": "Quiver"
+      },
+      {
+        "title": "Nvidia 因重新聘回黄仁勋被股东起诉",
+        "summary": "据报道，股东 Jennis Trust 起诉 Nvidia、董事会和黄仁勋，指控他隐瞒一段与据称中国情报人员的关系，董事会在他 11 月辞职不到两周就未完成调查而将其聘回，还称公司多花约 2,900 亿美元回购。均为指控。",
+        "url": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
+        "source": "PC Gamer",
+        "date": "12-08",
+        "image": "https://cdn.mos.cms.futurecdn.net/uGEZDfc6uNttbCcRJXCYQ4-2560-80.jpg",
+        "image_alt": "黄仁勋"
+      }
+    ]
+  }
+}
