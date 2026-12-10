@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-11",
+  "updated": "2026-12-10T23:53:47Z",
+  "games": {
+    "important": [
+      {
+        "title": "《生化奇兵》重制合集升级为「传承版」，老玩家免费更新",
+        "summary": "2016 年的前两作重制版连同《无限》改名为 BioShock Legacy Collection，Steam、Epic 和 Xbox 上都有，已拥有 BioShock: The Collection 的玩家免费升级并含全部 DLC。三作都新增补充背景故事的报纸和日记收集品及成就，前两作支持 4K 全屏和超宽屏过场；部分新武器皮肤需要绑定 2K 账号并订阅其邮件。",
+        "url": "https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks/",
+        "source": "PC Gamer",
+        "date": "12-10",
+        "image": "https://cdn.mos.cms.futurecdn.net/BcwyFmKigZkQzv2yXvXxPS-1920-80.jpg",
+        "image_alt": "BioShock Legacy Collection"
+      },
+      {
+        "title": "《旧共和国武士》重制版预告在微软商店提前泄露",
+        "summary": "预告片在 TGA 前出现在微软商店后被撤下。据 PC Gamer 报道，商店页写明主角全程配音，回合制改为「带战术暂停的实时动作战斗」；作者认为 Bastila、Carth 和 HK-47 的原配音演员回归。文章称这是 Saber 在做的版本，此前泄露截图的 Aspyr 版已被砍。",
+        "url": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
+        "source": "PC Gamer",
+        "date": "12-10",
+        "image": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
+        "image_alt": "星球大战：旧共和国武士"
+      },
+      {
+        "title": "怕被 AI 抄袭而取消试玩的《Drunken Goddess Reflux》，两天在线冲到 12.8 万",
+        "summary": "开发者担心有人用 AI 照着试玩克隆游戏，取消了公开试玩，只办封闭试玩。正式上线 Steam 两天，在线峰值达 128,399 人，排名超过《杀戮尖塔 2》和《使命召唤》；5,484 条评测中 96% 好评。这是一款和恶魔拼酒的 roguelite。",
+        "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
+        "source": "PC Gamer",
+        "date": "12-10",
+        "image": "https://cdn.mos.cms.futurecdn.net/wfJJ98tuFh9XAYfNfbJbsH-1920-80.jpg",
+        "image_alt": "Drunken Goddess Reflux"
+      },
+      {
+        "title": "PlayStation Studios CTO：游戏预算膨胀到「危险」地步",
+        "summary": "Luis Villegas 在 Globant 的活动访谈中说，有些游戏预算已超过 2 亿美元，大作「大到不能失败」。他认为出路有两条：把游戏做小、范围定准，以及用 AI；他举例说《命运》用 AI 系统抓外挂，让团队腾出手做更高层的工作，而不是裁员。",
+        "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
+        "source": "PC Gamer",
+        "date": "12-10",
+        "image": "https://cdn.mos.cms.futurecdn.net/L2WH4mt4ZkrLgBJUyxkcQM-2560-80.jpg",
+        "image_alt": "PlayStation Studios"
+      },
+      {
+        "title": "英伟达把黄仁勋年薪降到 1 美元，并警告可能面临出口管制罚款",
+        "summary": "英伟达迟交五天的季报和 8-K 文件披露：黄仁勋 11 月 11 日因违反行为准则和利益冲突规定辞职，放弃约 1.89 亿美元未归属股权；复职后底薪降为 1 美元。公司称出口管制罚款「有合理可能且可能金额重大」，仍在审查涉及某客户的台湾出货。",
+        "url": "https://www.pcgamer.com/hardware/nvidia-reveals-it-has-cut-ceo-jensen-huangs-salary-to-usd1-and-warns-of-potential-risk-of-export-fines-in-its-sec-filings/",
+        "source": "PC Gamer",
+        "date": "12-10",
+        "image": "https://cdn.mos.cms.futurecdn.net/uGEZDfc6uNttbCcRJXCYQ4-2560-80.jpg",
+        "image_alt": "黄仁勋"
+      }
+    ],
+    "notable": [
+      {
+        "title": "《控制：共鸣》在 Steam 推出免费试玩，正式版加入照相模式和剧情难度",
+        "summary": "试玩包含第一个主线任务、训练区和「深入天坑」任务，有剧情和普通两档难度，主线第一关的进度可带入正式版。已购玩家今天收到 1.5 更新，新增剧情难度、照相模式、新服装和多项体验修复。",
+        "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
+        "source": "PC Gamer",
+        "date": "12-10",
+        "image": "https://cdn.mos.cms.futurecdn.net/CXGp73XHJmyU6RY9MzfGzM-2560-80.jpg",
+        "image_alt": "Control Resonant"
+      },
+      {
+        "title": "《Arkheron》宣布关服后人气回升，开发者发起最后一搏",
+        "summary": "前暴雪高管创办的 Bonfire 工作室本周宣布关闭。联合创始人 Min Kim 说 11 月 27 日抢先体验只卖出 1 万份，远低于预期；关服消息反而带来关注，团队打算全天候陪玩家玩。SteamDB 显示 24 小时在线峰值 380 人，服务器定于 12 月 31 日关闭。",
+        "url": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
+        "source": "PC Gamer",
+        "date": "12-10",
+        "image": "https://cdn.mos.cms.futurecdn.net/CVsiQZtTVzJ3ThvzrncYeM-2560-80.jpg",
+        "image_alt": "Arkheron"
+      },
+      {
+        "title": "《命运》粉丝保存项目和 Bungie 见面后集体停工",
+        "summary": "Golden Age、Sunrise 和 Dawn 三个项目的负责人到 Bungie 西雅图总部会面后宣布停止开发，并称是自愿的，不是 Bungie 或索尼要求。Golden Age 基本是初代《命运》的 PC 移植；Bungie 9 月已承诺恢复《命运 2》被删的内容。",
+        "url": "https://www.gamesradar.com/games/destiny/destiny-2-preservation-projects-shut-down-after-meeting-with-bungie-this-is-actually-the-best-possible-outcome/",
+        "source": "GamesRadar+",
+        "date": "12-10"
+      },
+      {
+        "title": "《魔兽世界：永恒》首个团本难度超标，暴雪承认「调得太难了」",
+        "summary": "海加尔山团本上线后把不少玩家打崩，资深设计师 Josh Greenfield 说难度「比预期高一些」，团队会看实际数据再调。暴雪的思路是开服宁可偏难，因为削弱比加强容易。",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected/",
+        "source": "PC Gamer",
+        "date": "12-10",
+        "image": "https://cdn.mos.cms.futurecdn.net/TJXTnMEBeZGYSwDNJNZ4k5-1920-80.jpg",
+        "image_alt": "魔兽世界：永恒 海加尔山"
+      },
+      {
+        "title": "Epic 假日特卖开始，《碧海黑帆》豪华版限时免费",
+        "summary": "特卖持续到 2027 年 1 月 7 日；被育碧 CEO 称为「4A 大作」的《碧海黑帆》豪华版免费领到 12 月 17 日。其他折扣包括《荒野大镖客 2》和《战地 6》三折五、《007 First Light》半价、《地铁：离去》黄金版 5 美元。",
+        "url": "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale/",
+        "source": "PC Gamer",
+        "date": "12-10",
+        "image": "https://cdn.mos.cms.futurecdn.net/ZW7gKTc94wRkih5rr6vfK6-2560-80.png",
+        "image_alt": "Skull and Bones"
+      },
+      {
+        "title": "《不义联盟 3》疑似在 TGA 前泄露",
+        "summary": "Reddit 上流出红眼蝙蝠侠和超人的主视觉，以及三张蝙蝠女侠和蝙蝠侠的截图，看起来延续邪恶超人的剧情。今年 5 月曾有华纳游戏员工的简历透露 NetherRealm 在做续作；官方尚未确认，平台也未知。",
+        "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+        "source": "PC Gamer",
+        "date": "12-10",
+        "image": "https://cdn.mos.cms.futurecdn.net/9D5UDmWP2i7iKJrrnYMtbY-1920-80.jpg",
+        "image_alt": "不义联盟 3 泄露图"
+      }
+    ],
+    "brief": [
+      {
+        "title": "英伟达 Reflex 2 终于上线，首发只有《The Finals》",
+        "summary": "英伟达称在 RTX 显卡上延迟最多降低 74%。它用「帧扭曲」技术降低鼠标移动和视角转动的延迟（不含点击延迟），并用补全填平扭曲留下的空洞；建议在 70 帧以上、不锁帧时使用。开发者 SDK 即将发布。",
+        "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+        "source": "PC Gamer",
+        "date": "12-10",
+        "image": "https://cdn.mos.cms.futurecdn.net/eGamKtyphm56YS2LYUXS5m-1907-80.jpg",
+        "image_alt": "Nvidia Reflex 2"
+      },
+      {
+        "title": "英特尔高管似乎确认：Nova Lake 计算模块用 18A-P 工艺",
+        "summary": "据 PC Gamer 报道，英特尔副总裁 John Pitzer 在一场投资者会议上称，Nova Lake（酷睿 Ultra 400 系列）的 CPU 模块采用 18A-P，I/O 模块仍用 Intel 3；不过他对另一款芯片的工艺说法有误，这条说法也打了折扣。Nova Lake 预计 2027 年 1 月 5 日在 CES 亮相。",
+        "url": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
+        "source": "PC Gamer",
+        "date": "12-10",
+        "image": "https://cdn.mos.cms.futurecdn.net/DiHFyxWzVTST2CGsgkBepk-2560-80.jpg",
+        "image_alt": "Intel Nova Lake"
+      },
+      {
+        "title": "Rockstar 谈《GTA 6》为何选佛罗里达：「能装下各种疯狂」",
+        "summary": "Rockstar North 联合负责人 Rob Nelson 在采访中说，定下佛罗里达「挺快的」，那里「很适合给你各种各样的疯狂」；团队约在 2015 到 2016 年开始去迈阿密考察。PC 版仍无发售日期。",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
+        "source": "PC Gamer",
+        "date": "12-10",
+        "image": "https://cdn.mos.cms.futurecdn.net/eBurYDmZJPjA4ekxZTarPV-2414-80.jpg",
+        "image_alt": "GTA 6 Vice City"
+      },
+      {
+        "title": "《红色沙漠》新补丁：灰鬃荣誉成员上限从 30 提到 100",
+        "summary": "城堡建造改为固定 7 个游戏日完成，婚礼现场会出现主要 NPC，并修复了 PS5 和 Xbox Series S 上的崩溃；Mac 版暂时还收不到这个补丁。",
+        "url": "https://www.gamesradar.com/games/open-world/new-crimson-desert-update-increases-the-amount-of-greymanes-you-can-recruit-to-100-for-maximum-quest-assistance-and-makes-your-weddings-look-a-bit-less-lonely/",
+        "source": "GamesRadar+",
+        "date": "12-10"
+      },
+      {
+        "title": "迪士尼登记信息暗示《王国之心 4》和《辛普森：横冲直撞》重制版或亮相 TGA",
+        "summary": "据 GamesRadar+ 报道，迪士尼最新的影音登记中，《王国之心 4》有一条「TGA 预告」，《辛普森一家：横冲直撞》重制版有一条「公布预告」，日期都是 12 月 10 日；官方尚未确认。",
+        "url": "https://www.gamesradar.com/games/kingdom-hearts/kingdom-hearts-4-and-the-simpsons-hit-and-run-remake-may-get-trailers-at-the-game-awards-as-official-disney-registrations-pop-up/",
+        "source": "GamesRadar+",
+        "date": "12-10"
+      },
+      {
+        "title": "独立工作室称 Epic 曾想在《堡垒之夜》联动里用 AI，被拒绝",
+        "summary": "《Promise Mascot Agency》开发商 Kaizen Game Works 说 Epic 询问能否在联动中使用 AI，工作室拒绝，并称「我们的素材开发中没有用 AI」。工作室坦言下一款游戏还没有发行合同，这次联动「让工作室还能开下去」。",
+        "url": "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/",
+        "source": "GamesRadar+",
+        "date": "12-10"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "美国至少 17 个州的失业救济系统遭攻击，官员称用了 AI",
+        "summary": "至少 7 个州的申领网站被迫下线。据《华盛顿邮报》报道，美国劳工部已立案进行刑事调查；一名官员告诉美联社，攻击用了 AI，从 12 月 4 日开始。德州劳动力委员会确认发生「网络事件」，马里兰州把 BEACON 系统下线。TNW 称尚未独立核实。",
+        "url": "https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline",
+        "source": "The Next Web",
+        "date": "12-10",
+        "image": "https://media.thenextweb.com/2026/12/hands-typing-laptop-keyboard-desk-monitor.jpg",
+        "image_alt": "键盘"
+      },
+      {
+        "title": "英国上诉法院驳回 Getty 上诉：AI 模型权重不算侵权复制品",
+        "summary": "英格兰及威尔士上诉法院一致驳回 Getty Images 对 Stability AI 的上诉。Getty 主张进口到英国的 Stable Diffusion 权重是侵权复制品，法院认为英国进口规则一般只适用于实物，不含复制内容的东西也不可能是侵权复制品。慕尼黑法院关于歌词存在模型参数里的判决尚未生效。",
+        "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+        "source": "The Decoder",
+        "date": "12-10",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage-1200x670.png",
+        "image_alt": "模型权重"
+      },
+      {
+        "title": "Anthropic 正式推出 Claude Duet，150 多个国家免排队可用",
+        "summary": "研究预览结束、取消候补名单。这款独立 App 基于 Claude Opus 5.5，自带云端浏览器，支持 iOS、Android、Mac 和网页，面向 Pro、Max、Ultra 和 Team 订阅用户。欧洲经济区、英国和瑞士暂不可用，公司称下一步会开放但没给时间；付款、删除等高风险操作仍需用户确认。",
+        "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+        "source": "The Decoder",
+        "date": "12-10",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_duet_logos.png",
+        "image_alt": "Claude Duet"
+      },
+      {
+        "title": "AI 初创 Magic 拒绝 100 亿美元估值，停做前沿模型、裁员三分之一转向对齐研究",
+        "summary": "CEO Eric Steinberger 在博客中宣布，公司不再训练前沿模型，新的对齐研究项目叫 Longrun，靠向企业授权技术和卖 GPU 工具来养。Magic 2025 年估值 27.5 亿美元，累计融资 7.68 亿美元；据报道约三分之一员工被裁，获六个月遣散费。",
+        "url": "https://thenextweb.com/news/magic-alignment-longrun-10bn-valuation-layoffs-steinberger",
+        "source": "The Next Web",
+        "date": "12-10",
+        "image": "https://media.thenextweb.com/2026/10/server-rack-orange-cable-equipment-room.jpg",
+        "image_alt": "服务器机房"
+      },
+      {
+        "title": "Nscale 暂停为 Anthropic 建的数据中心，并取消收购 Anyscale",
+        "summary": "Nscale 宣布西弗吉尼亚 Monarch 园区放缓施工，等待项目融资，预计 2027 年一季度到位后「恢复并加速」。据报道，Anthropic 同意六年内在园区一期花 450 亿美元，交付延误可退出。原定 16.5 亿美元的全股票收购 Anyscale 经双方同意终止。",
+        "url": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends",
+        "source": "The Next Web",
+        "date": "12-10",
+        "image": "https://media.thenextweb.com/2026/11/nscale-billboard-mockup-ready-set-deploy.jpg",
+        "image_alt": "Nscale"
+      }
+    ],
+    "notable": [
+      {
+        "title": "谷歌发布 Gemini Transcribe 1 和 Live 1 语音转写模型，降价且错误更少",
+        "summary": "实时版 Live 1 的最终转写词错率从 4.00% 降到 2.58%，说完话 0.33 秒出结果，每千分钟 6.40 美元，便宜 29%。离线版 Transcribe 1 词错率 2.18%，速度为实时的 145 倍，每千分钟 3.20 美元，便宜 36%。两者已上线 Gemini API、AI Studio 和 Gemini 商业版，并用于 Gemini App 和 YouTube 字幕。",
+        "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+        "source": "The Decoder",
+        "date": "12-10",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/04/google_gemini_optical_trick.png",
+        "image_alt": "Google Gemini"
+      },
+      {
+        "title": "沃伦呼吁：AI 造成伤害，高管应坐牢",
+        "summary": "即将出任参议院银行委员会主席的沃伦在美国外交关系委员会演讲，提出「有人受伤」就该追究高管刑责，并主张设立新的联邦 AI 监管机构。据《时代》获得的讲稿，她还提出暂停前沿 AI 开发、禁止自我改进模型、派政府检查员进驻实验室、可阻止模型发布等。",
+        "url": "https://thenextweb.com/news/warren-jail-time-ai-executives-cfr-speech",
+        "source": "The Next Web",
+        "date": "12-10",
+        "image": "https://media.thenextweb.com/2026/12/elizabeth-warren-senate-hearing-dais.jpg",
+        "image_alt": "Elizabeth Warren"
+      },
+      {
+        "title": "共和党参议员霍利提出暂停 AI 数据中心建设一年的法案",
+        "summary": "霍利提出的法案要求数据中心新建和扩建暂停一年，除非满足承担全部电力成本、听取社区意见等五项条件；项目不得要求保密协议，征用土地须按市价 150% 补偿。据其办公室说，他是首位呼吁暂停建设的共和党参议员。",
+        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+        "source": "TechCrunch",
+        "date": "12-09",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg",
+        "image_alt": "Josh Hawley"
+      },
+      {
+        "title": "Black Forest Labs 收购 mimic robotics，进军工厂机器人",
+        "summary": "这家做 FLUX 图像和视频模型的公司收购苏黎世的 mimic robotics，组建 60 多人的机器人部门，成员来自苏黎世联邦理工、Google DeepMind 和特斯拉 Optimus 项目。新部门要交付带自有硬件的整套工业机器人系统，机器人控制模型会以开放权重、API 和企业版三种方式提供；mimic 的模型正由奥迪测试和部署。",
+        "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+        "source": "The Decoder",
+        "date": "12-10",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/10/bfl_black_orest_labs_logo-1.png",
+        "image_alt": "Black Forest Labs"
+      },
+      {
+        "title": "Meta 发布通用脑模型，把基础模型思路用到脑科学",
+        "summary": "Meta FAIR 的模型同时覆盖脑电、脑磁、颅内脑电、fMRI 和近红外五种记录方式，用 526 项研究、约 3.8 万名受试者共 11.3 万小时的公开数据训练，在 NeuralBench 上每种方式都排第一。研究者说它不适合用于医疗诊断；代码以 MIT 许可开源，只放出四个较小的非商用权重。",
+        "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+        "source": "The Decoder",
+        "date": "12-10",
+        "image": "https://the-decoder.com/wp-content/uploads/2025/02/meta-brain-decoding.jpg",
+        "image_alt": "Meta 脑解码"
+      },
+      {
+        "title": "Black Forest Labs 发布首个语言模型 Flung 8B，用做图的扩散技术生成文字",
+        "summary": "Flung 8B 像图像模型一样从噪声中逐步生成文本，最快档每轮平均出 6.5 个 token；后训练后知识测试的错误率从 97% 降到 34%。权重已在 Hugging Face 以非商用许可发布，单张 GPU 可跑，主要用英文和代码训练，定位是概念验证。",
+        "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+        "source": "The Decoder",
+        "date": "12-10",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/09/bfl_black_orest_labs_logo-2.png",
+        "image_alt": "Black Forest Labs"
+      }
+    ],
+    "brief": [
+      {
+        "title": "瑞士初创公司用 5 万个神经网络当训练数据，做出能「改造模型」的 Theta",
+        "summary": "圣加仑的 Weight Space Labs 从 Hugging Face 上 300 多万个模型里挑了 5 万个来训练 Theta，有 2 亿、10 亿、30 亿参数三档，最大的用 8 张 H100 训练约 10 天。它能把一个网络压缩一半再重建；在一项测试里，让小型图像网络达到训练目标的速度快了近三倍。模型和代码均已开源。",
+        "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+        "source": "The Decoder",
+        "date": "12-10",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/theta-00-featured-full.jpg",
+        "image_alt": "Theta"
+      },
+      {
+        "title": "AI 药物研发公司 Valkai 估值 15 亿美元",
+        "summary": "成立不到两年的 Valkai 宣布 B 轮融资，由 Index 领投，红杉和 a16z 也是股东，公司称累计融资超过 2.5 亿美元。它用 AI 帮药企设计临床试验、准备监管文件，客户包括艾伯维和博士伦。",
+        "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+        "source": "TechCrunch",
+        "date": "12-09",
+        "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg",
+        "image_alt": "实验室"
+      },
+      {
+        "title": "曾把 Fig 卖给亚马逊的创始人再融 4100 万美元，给企业做 vibe coding",
+        "summary": "Hercules 完成 General Catalyst 领投、a16z 参投的 A 轮，累计融资 4600 万美元。它为制造、建筑、物流和批发企业定制 CRM、ERP 等软件；创始人 Brendan Falk 说年化收入从 1 月约 100 万美元涨到 11 月的数千万美元。",
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "source": "TechCrunch",
+        "date": "12-09",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/hercules-founders.jpg",
+        "image_alt": "Hercules 创始人"
+      },
+      {
+        "title": "World Mechanics 获 3000 万美元，研究机器人 AI 的可解释性",
+        "summary": "这家今年成立的旧金山公司由 a16z 领投「种子前」轮，专门剖析控制机器人的神经网络内部结构，已和安防、医疗、航空领域的设计伙伴合作；联合创始人之一 Sonia Joseph 曾在 Meta AI 做研究。",
+        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "source": "TechCrunch",
+        "date": "12-09",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg",
+        "image_alt": "机器人"
+      },
+      {
+        "title": "Reflection Robotics 发布首个模型 RM-1，看一遍演示就能让工厂机械臂学会新任务",
+        "summary": "公司 7 月完成 1200 万美元种子轮，RM-1 面向现有的数百万台工厂机械臂，能从简短演示学会分拣、紧固等工序，用数万小时视频训练，已在和几家大型制造商合作。",
+        "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+        "source": "TechCrunch",
+        "date": "12-09",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg",
+        "image_alt": "Reflection Robotics 创始人"
+      },
+      {
+        "title": "Claude 新增 Explore 页面，可找到同事做的 Artifacts 并改用",
+        "summary": "页面只显示公司内本来就有权限看的作品，管理员可以置顶推荐；仅限 Team 和 Enterprise 方案，Team 默认开启，Enterprise 需管理员打开。目前在网页和桌面端以测试版提供，欧盟和英国暂不可用；Anthropic 另有一个公开示例页。",
+        "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+        "source": "TechCrunch",
+        "date": "12-09",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg",
+        "image_alt": "Claude Explore"
+      },
+      {
+        "title": "OpenAI 称其 AI 智能体在仿真中把一款马自达 SUV 的风阻降了 9.3%",
+        "summary": "这是和马自达 11 月宣布的研究合作的成果，只在仿真里验证。此前 Astra 模型重新设计车头，局部能量损失降了 12.8%，但整车仿真时总风阻反而上升；它设计的一个碰撞吸能件在仿真中吸收的能量接近原件两倍。OpenAI 没说会不会真造出来。",
+        "url": "https://thenextweb.com/news/openai-mazda-astra-ai-agents-car-drag-crash-simulation",
+        "source": "The Next Web",
+        "date": "12-09",
+        "image": "https://media.thenextweb.com/2026/10/openai-logo-on-monitor-blue-wall.jpg",
+        "image_alt": "OpenAI"
+      }
+    ]
+  }
+}
