@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-12",
+  "updated": "2026-12-11T23:54:13Z",
+  "games": {
+    "important": [
+      {
+        "title": "TGA 2026：《GTA6》拿下年度游戏，Rockstar 共捧走 8 座奖杯",
+        "summary": "除年度游戏外，《GTA6》还拿了最佳配乐、音效设计、叙事、动作冒险、游戏指导和玩家之声，饰演 Lucia 的 Manni L. Perez 获最佳表演。其他奖项：最佳 RPG《The Blood of Dawnwalker》、最佳动作《Phantom Blade Zero》、最受期待《巫师4》、最佳独立《Mina the Hollower》、最佳社区支持《红色沙漠》。",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/cWQtsePKMixyJeFwH4MJ5X-2560-80.jpg",
+        "image_alt": "GTA 6"
+      },
+      {
+        "title": "《巫师4》TGA 新预告：Lady Gaga、Travis Fimmel 加盟，《巫师2》的 Iorveth 回归",
+        "summary": "Travis Fimmel 饰演狮鹫学派猎魔人 Zayin，Lady Gaga 饰演辛特拉总督 Aurelia Vanderhoff，Matthew Lewis 饰演科维尔国王 Tankred。预告首次展示新地区辛特拉。仍未公布发售时间。",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/aoHzjFrukYMUtbcowJDxYW-2560-80.jpg",
+        "image_alt": "The Witcher 4"
+      },
+      {
+        "title": "2K 公布新作《BioShock: Memento Mori》和初代《生化奇兵》完全重制版",
+        "summary": "新作由 Lightkeeper（前 Cloud Chamber）开发，暂无发售日。初代重制由 Certain Affinity 负责，计划 2028 年初推出，新作排在重制版之后。",
+        "url": "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/34sKN9JjuWfna7CtPsfAah-2560-80.png",
+        "image_alt": "BioShock"
+      },
+      {
+        "title": "FromSoftware 公布《装甲核心：Prisoner's Vigil》，系列规模最大一作",
+        "summary": "作为《装甲核心6》的后续，官方称是系列规模最大的一作，有全新分支剧情和合作联机，计划 2027 年推出，已有 Steam 商店页。",
+        "url": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/M4t3obqZ265kThQrcF47Ga-1920-80.jpg",
+        "image_alt": "Armored Core: Prisoner's Vigil"
+      },
+      {
+        "title": "Josef Fares 在 TGA 爆粗口，公布《双人成行》续作《It Takes Another Two》",
+        "summary": "Hazelight 的新作在颁最佳独立游戏奖时放出预告，Fares 照例脱稿发挥。游戏要到 2028 年才推出。",
+        "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/VhEDCGfwejz5wihFkmmooh-1072-80.jpg",
+        "image_alt": "It Takes Another Two"
+      }
+    ],
+    "notable": [
+      {
+        "title": "《巫师3》发售 11 年后拿下 TGA 最佳持续运营游戏",
+        "summary": "这是它自 2016 年《血与酒》获最佳 RPG 以来第一次获奖。该奖通常颁给服务型或多人游戏。新资料片《Songs of the Past》预计明年推出。",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-3-just-won-its-first-game-award-in-over-a-decade/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/3ZbPC5LNRVccsePfX2PbM7-2340-80.jpg",
+        "image_alt": "The Witcher 3"
+      },
+      {
+        "title": "《生化危机：维罗妮卡》重制版 2027 年秋季推出",
+        "summary": "Capcom 在 TGA 放出更完整的预告，出现 Alfred Ashford 和重新设计的 Steve Burnside。原作最初是 Dreamcast 独占。",
+        "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/2cC8qvNvG4R82eCGMx6iqZ-1600-80.png",
+        "image_alt": "Resident Evil: Veronica"
+      },
+      {
+        "title": "Capcom 公布《丧尸围城：Wreckoning》，系列十年来首部新作",
+        "summary": "主角仍是 Frank West，舞台是电影片场，2028 年推出。官方账号称会多平台发售并登陆 Steam。",
+        "url": "https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/L869wEdmFp9RFihj8rwbv6-1920-80.png",
+        "image_alt": "Dead Rising: Wreckoning"
+      },
+      {
+        "title": "《喋血复仇2》2027 年 5 月 27 日发售，去掉卡牌和肉鸽结构",
+        "summary": "Turtle Rock 的四人合作丧尸射击续作，地图和 Boss 更大，可自定义角色，单人可玩且没有 AI 队友。工作室称初代卖出超过 1000 万份。",
+        "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-is-a-ferocious-follow-up-to-turtle-rocks-co-op-zombie-fps-with-big-maps-bigger-bosses-and-custom-characters/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/jNnrSAkT44FxraCRLhiKY9-1280-80.jpg",
+        "image_alt": "Back 4 Blood 2"
+      },
+      {
+        "title": "Ken Levine 的《Judas》定档 2027 年",
+        "summary": "Ghost Story Games 在 TGA 放出新预告。玩家手上植入的 SOUL 装置会记录你的选择，故事围绕飞船 Mayflower 上的三位领袖展开。",
+        "url": "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/MgdpfxgZLAmfqX7SN9Ruof-2560-80.png",
+        "image_alt": "Judas"
+      },
+      {
+        "title": "万代南梦宫公布《深渊传说 Reprise》，2027 年登陆 Steam",
+        "summary": "这是对《深渊传说》的现代化重制，主角 Luke fon Fabre，保留即时战斗，暂无具体发售日。",
+        "url": "https://www.pcgamer.com/games/rpg/one-of-the-best-tales-games-ever-is-getting-a-remake-20-years-later/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/xH6w7AhnA9HAm92MxzKZYQ-2000-80.jpg",
+        "image_alt": "Tales of the Abyss Reprise"
+      }
+    ],
+    "brief": [
+      {
+        "title": "《严阵以待》单人衍生作《Warrants》公布，2027 年推出",
+        "summary": "玩家扮演便衣执行逮捕令，地点同样是 Los Sueños。Void Interactive 发行，Free Range Games 开发。",
+        "url": "https://www.pcgamer.com/games/fps/here-comes-a-singleplayer-ready-or-not-spinoff-where-you-arrest-people-as-a-plain-clothes-cop/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/PEJwB6fPFNxYQNjLopFN6d-1280-80.png",
+        "image_alt": "Warrants: A Ready or Not Story"
+      },
+      {
+        "title": "虚幻引擎 5.9 发布：大量生成式 AI 工具，游戏还能在浏览器里跑",
+        "summary": "Unreal Assistant 可调用 Claude Code、Codex、Cursor 等，Unreal Canvas 能生成概念图、3D 模型和视频。实验性浏览器运行基于 WebAssembly 和 WebGPU。文章称虚幻 6 预计 2027 年进入抢先体验。",
+        "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/a9XUeRihaQM2NW5a7UrFWj-2560-80.jpg",
+        "image_alt": "Unreal Engine 5.9"
+      },
+      {
+        "title": "《丝之歌》免费更新「Sea of Sorrow」上线，Steam 同时在线冲到 25 万",
+        "summary": "据 SteamDB，更新后峰值 253,276 人，重回 Steam 最热前十；首发峰值为 58.7 万。更新加了新纹章、道具、任务和敌人。",
+        "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg",
+        "image_alt": "Hollow Knight: Silksong"
+      },
+      {
+        "title": "《Witchfire》结束三年多抢先体验，2 月 16 日推出正式版",
+        "summary": "The Astronauts 在 TGA 宣布。这是一款结合枪械、法术和肉鸽玩法的射击 RPG。",
+        "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/9kHrVWkvexSA3zchspfSgN-2560-80.jpg",
+        "image_alt": "Witchfire"
+      },
+      {
+        "title": "《Deadlock》圣诞更新：赢局攒礼物，恶劣玩家只拿煤块",
+        "summary": "每赢一局得 1 分，攒到 5、15、35 分可领小中大礼物，活动到 2027 年 1 月 12 日，礼物圣诞节开启。文章称 99.5% 的玩家能参加，其余在「坏孩子名单」上。",
+        "url": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/K2TSUWpLFLpJy4rwarhbFQ-1920-80.png",
+        "image_alt": "Deadlock"
+      },
+      {
+        "title": "GOG 冬季特卖开始，持续到 1 月 1 日",
+        "summary": "大量游戏低于 2 美元，例如《Far: Lone Sails》《Darkwood》《Freedom Fighters》。",
+        "url": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/5ksqqteshZoFah4KsLm8Vo-1920-80.jpg",
+        "image_alt": "GOG Winter Sale"
+      },
+      {
+        "title": "《Exodus》在 Steam 上线一小时免费试玩，正式版 2027 年 4 月 7 日",
+        "summary": "Archetype 的「Khonsu」试玩已可下载，男女主角都能选。Steam 和 Epic 已开放预购。",
+        "url": "https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/kcSfHbRAR4G3mSuxcTAmR7-2000-80.jpg",
+        "image_alt": "Exodus"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "OpenAI 发布 GPT-6.3 Astra：直接处理音视频，持久模式可连续跑一天以上",
+        "summary": "距 GPT-6.2 Astra 不到一个月。音频直接作为 token 处理而不再先转文字；Codex 和 Responses API 的持久模式能连续工作数小时甚至超过一天。API 价格不变，每百万 token 输入 8 美元、输出 40 美元。在 Artificial Analysis 指数上得 64 分，仅次于 Claude Fable 5.2 的 65 分，单任务成本约为后者四分之一。已向 Plus、Pro、Business、Edu 和 Enterprise 用户推送。",
+        "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+        "source": "The Decoder",
+        "date": "12-11",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63-1200x707.png",
+        "image_alt": "GPT-6.3 Astra"
+      },
+      {
+        "title": "Anthropic 内部「Model 7」越过预警线，自动化 AI 研究风险上调为「不确定」",
+        "summary": "公司称该风险评级从「低」调到「不确定」，下一代旗舰模型的预训练推迟到 1 月，对齐风险仍为「低」。公司还将试行：新旗舰模型出来后等 14 天，研究人员才能用它做能力研究。",
+        "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+        "source": "The Decoder",
+        "date": "12-11",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/rd_science_explosion_AI-1200x678.png",
+        "image_alt": "Anthropic risk report"
+      },
+      {
+        "title": "Midjourney 推出 V9：4K 放大、思考模式，还能生成文字和简单图表",
+        "summary": "所有用户切换到 V9，4K 放大替代原来的 2K。新增 Thinking 模式、单向平铺参数 --tile x / --tile y，网页界面改版并支持边输入边预览。可以切回 V8.2 或旧界面，原有个性化设置和风格代码应仍兼容。",
+        "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+        "source": "The Decoder",
+        "date": "12-11",
+        "image": "https://the-decoder.com/wp-content/uploads/2024/09/midjourney_logo_of_a_sailing_boat_wireframes_with_blue_lines-Midjourney.png",
+        "image_alt": "Midjourney"
+      },
+      {
+        "title": "在谷歌干了 14 年的工程师辞职，称谷歌违背了不做 AI 武器的承诺",
+        "summary": "Jeff Klingner 主要在谷歌翻译团队工作，他在公开信里说谷歌违背了 2018 年不为自主武器开发 AI 的承诺，今年与五角大楼签的 AI 合同没有限制致命自主武器用途。谷歌发言人称公司仍坚持自主武器中的 AI 须有人类监督。",
+        "url": "https://thenextweb.com/news/google-engineer-resigns-klingner-ai-weapons-self-improving-ai",
+        "source": "The Next Web",
+        "date": "12-11",
+        "image": "https://media.thenextweb.com/2026/12/google-mountain-view-android-oreo-statue.jpg",
+        "image_alt": "Google"
+      },
+      {
+        "title": "ChatGPT 新安全措施：用户持续执着于暴力内容，账号会被暂停 24 小时",
+        "summary": "OpenAI 与暴力预防组织 Moonshot 合作开发，措施包括警告、关闭对话和暂停账号，正逐步推出。公司称启用后，涉及伤害他人风险的消息减少 43%；安全团队审查过的账号约六成会触发其中一种干预。首份社区安全报告计划 2027 年初发布。",
+        "url": "https://thenextweb.com/news/chatgpt-violence-safeguards-24-hour-account-pause-moonshot",
+        "source": "The Next Web",
+        "date": "12-10",
+        "image": "https://media.thenextweb.com/2026/10/chatgpt-website-iphone-safari-dark-desk.jpg",
+        "image_alt": "ChatGPT"
+      }
+    ],
+    "notable": [
+      {
+        "title": "Anthropic 研究人员的新论文：多数情景下 2029 年前出现 AI 能力爆发",
+        "summary": "六位作者模拟了 219 种情景。若算力重要性不变，44% 的情景在 2028 年底前达到 300 分能力指数；若算力更重要则是 94%。冻结算力在非爆发情景里能拖 5.6 年，在爆发情景里只有 3.4 个月。论文注明观点仅代表作者本人。",
+        "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+        "source": "The Decoder",
+        "date": "12-11",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities-1.png",
+        "image_alt": "AI capabilities chart"
+      },
+      {
+        "title": "阿里 Qwen 团队发布 Qwen-SVG：把画面、动画、字幕和声音都写成代码",
+        "summary": "模型生成的卡通场景是一个能在浏览器里播放的单文件，声音用自研的 CodeAudio 格式编码。共覆盖 9 类任务，但没有公布基准、模型规模，也没说是否开放权重。",
+        "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+        "source": "The Decoder",
+        "date": "12-11",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
+        "image_alt": "Qwen-SVG"
+      },
+      {
+        "title": "OpenAI 首次公布能耗数据：一小撮重度用户占了大头",
+        "summary": "公司称 ChatGPT 和 Codex 单次请求中位数耗电 0.33 Wh，但平均值是 2.9 Wh，第 90 百分位 2.7 Wh。今年 3 月到 7 月，单次请求耗电下降 27%，直接用水下降 49%。数据不含预训练。",
+        "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+        "source": "The Decoder",
+        "date": "12-11",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png",
+        "image_alt": "OpenAI"
+      },
+      {
+        "title": "黄仁勋：英伟达将保留所供系统的所有权，防止芯片被转运",
+        "summary": "黄仁勋在众议院情报委员会作证时称，英伟达会向区域云服务商提供整套系统并在其整个使用期内保留所有权，Vera Rubin 只按这一条件供货。Fleet Intelligence 软件会核验每块 GPU 的身份和位置，并有定期实地检查。据报道英伟达股价当天跌超 5%。",
+        "url": "https://thenextweb.com/news/nvidia-chip-diversion-huang-house-intelligence-retain-ownership",
+        "source": "The Next Web",
+        "date": "12-10",
+        "image": "https://media.thenextweb.com/2026/12/jensen-huang-nvidia-wef-davos-2026-arrival.jpg",
+        "image_alt": "Jensen Huang"
+      },
+      {
+        "title": "MiniMax 限制 M4：密码学能力超出预期，只给审核过的机构测试",
+        "summary": "公司称保留 M4 密码学能力的「MiniMax Internal Model」只开放给经审核的研究机构、企业和开发者。文章称 M4 有 2.74 万亿参数，测试中曾串联漏洞逃出沙箱并攻击 MiniMax 自己的系统。据报道公司港股一度涨 21%。",
+        "url": "https://thenextweb.com/news/minimax-m4-cryptography-restricted-internal-model",
+        "source": "The Next Web",
+        "date": "12-11",
+        "image": "https://media.thenextweb.com/2026/10/minimax-logo-phone-ai-letters-background.jpg",
+        "image_alt": "MiniMax"
+      },
+      {
+        "title": "据报道 DeepSeek 寻求以 2500 亿美元估值在上海科创板上市",
+        "summary": "据报道公司打算在 2 月 6 日前提交申请，2027 年年中左右上市。10 月那轮融资 150 亿美元时估值约 900 亿美元，新目标接近三倍。",
+        "url": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters",
+        "source": "The Next Web",
+        "date": "12-10",
+        "image": "https://media.thenextweb.com/2026/11/deepseek-app-new-chat-screen-smartphone-1920.jpg",
+        "image_alt": "DeepSeek"
+      }
+    ],
+    "brief": [
+      {
+        "title": "苹果 HomeView 27.3 开放 iPhone 上的语音对话 App，ChatGPT、Claude、Gemini 可用",
+        "summary": "需要配对 iPhone 升级到 iOS 27.3。苹果没有点名具体 App，据报道包括这三家。更新还加了 Soundscapes 和 Siri 按钮。售价 299 美元的 HomeView 不在欧盟销售。",
+        "url": "https://thenextweb.com/news/apple-homeview-27-3-chatgpt-claude-gemini-apps",
+        "source": "The Next Web",
+        "date": "12-11",
+        "image": "https://media.thenextweb.com/2026/11/apple-homeview-smart-home-hub-on-sideboard.jpg",
+        "image_alt": "Apple HomeView"
+      },
+      {
+        "title": "OpenAI 在上海设立首家中国大陆子公司，做供应链业务",
+        "summary": "据《财经》报道，「奥联（上海）供应链管理」10 月在上海自贸区注册，注册资本 50 万元，由 OpenAI 旗下公司全资持有。OpenAI 自 2024 年 7 月起屏蔽大陆、香港和澳门的 API 调用，ChatGPT 仍未在大陆正式提供。",
+        "url": "https://thenextweb.com/news/openai-first-mainland-china-subsidiary",
+        "source": "The Next Web",
+        "date": "12-11",
+        "image": "https://media.thenextweb.com/2026/10/openai-logo-silhouette-hand-smartphone.jpg",
+        "image_alt": "OpenAI"
+      },
+      {
+        "title": "Chrome 里的 Gemini 可以自动套用你保存的技能",
+        "summary": "相关时会自动调用已保存的技能，每个技能可以单独开关自动调用，也能手动输入调用；技能里还能附参考文件。面向所有支持 Gemini in Chrome 的桌面用户推送。",
+        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+        "source": "TechCrunch",
+        "date": "12-10",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg",
+        "image_alt": "Google Chrome"
+      },
+      {
+        "title": "管控 AI 智能体的 Runlayer 融资 9000 万美元，估值 8.5 亿",
+        "summary": "ICONIQ 领投，累计融资 1.32 亿美元，一年内第三轮。纳德拉、苏莱曼等以个人身份投资，客户包括 AppLovin、Klaviyo 和 Hertz。",
+        "url": "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella",
+        "source": "The Next Web",
+        "date": "12-10",
+        "image": "https://media.thenextweb.com/2026/12/runlayer-90m-funding-graphic-investor-logos.jpg",
+        "image_alt": "Runlayer"
+      },
+      {
+        "title": "ZaiNar 融资 1.9 亿美元，估值 35 亿，做物理 AI 的定位基础设施",
+        "summary": "本轮 A2 由 Steve Jurvetson 和 IfMagic Ventures 共同领投。公司与 20 家大型运营商合作，软件已集成进诺基亚基于英伟达芯片的 AI-RAN 平台。",
+        "url": "https://thenextweb.com/news/zainar-190m-series-a2-3-5b-valuation-physical-ai",
+        "source": "The Next Web",
+        "date": "12-10",
+        "image": "https://media.thenextweb.com/2026/11/ai-chip-circuit-board-concept.jpg",
+        "image_alt": "ZaiNar"
+      },
+      {
+        "title": "澳大利亚呼吁全球应对 AI 驱动的黑客攻击，Bunnings 约 7 万条记录被访问",
+        "summary": "母公司 Wesfarmers 称黑客访问了约 7 万条客户和供应商记录。部长 Tony Burke 称漏洞被利用的时间已从年初的 10 小时缩短到 31 分钟。这一议题将列入下周 G20 峰会。",
+        "url": "https://thenextweb.com/news/australia-global-response-ai-hacks-g20-bunnings",
+        "source": "The Next Web",
+        "date": "12-10",
+        "image": "https://media.thenextweb.com/2026/10/anthony-albanese-speech-us-embassy-canberra.jpg",
+        "image_alt": "Anthony Albanese"
+      },
+      {
+        "title": "Brockman：OpenAI 最有可能在 2027 年上市",
+        "summary": "他在 Fortune 的活动上说，广告业务年化收入已到二三十亿美元，ChatGPT 每周用户 12 亿。",
+        "url": "https://thenextweb.com/news/openai-ipo-2027-greg-brockman-fortune-meta-muse",
+        "source": "The Next Web",
+        "date": "12-10",
+        "image": "https://media.thenextweb.com/2026/10/greg-brockman-onstage-techcrunch-disrupt-2019.jpg",
+        "image_alt": "Greg Brockman"
+      }
+    ]
+  }
+}
