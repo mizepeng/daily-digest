@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-13",
+  "updated": "2026-12-12T23:54:29Z",
+  "games": {
+    "important": [
+      {
+        "title": "《巫师4》公布 Lady Gaga 后不到 24 小时，愿望单突破 100 万",
+        "summary": "CD Projekt Red 称，已有超过一百万人把《巫师4》加入愿望单；据 SteamDB 数据，它已是 Steam 上愿望单第 22 多的游戏。官方没说愿望单在各平台怎么分布。",
+        "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-reaches-1-million-wishlists-in-under-24-hours-since-its-lady-gaga-reveal-cd-projekt-red-says/",
+        "source": "GamesRadar+",
+        "date": "12-12"
+      },
+      {
+        "title": "《巫师4》借鉴《赛博朋克2077》：希里能玩出很不一样的路线，互动过场回归",
+        "summary": "叙事总监 Philipp Weber 在 TGA 现场说，就像《2077》里的 V 可以走黑客或独狼路线，希里也能「用相当不同的方式」来玩。团队会沿用《2077》的互动式过场，传统电影式过场也会保留。",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+        "source": "PC Gamer",
+        "date": "12-12",
+        "image": "https://cdn.mos.cms.futurecdn.net/D6fcS3BVEv8tL3xkLXtkeP-1920-80.jpg",
+        "image_alt": "The Witcher 4"
+      },
+      {
+        "title": "CD Projekt：游戏里你体验到的内容仍将「由人创作」，但在做开发用的 AI 工具",
+        "summary": "据报道财务总监 Piotr Nielubowicz 说，公司员工将从约 1500 人增至 2027 年底的 1800 多人；正在开发游戏制作用的 AI 工具，也在考虑收购新 IP，但不想自己被收购。剧情、画面、动画和音乐都「由人为人创作」。",
+        "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+        "source": "PC Gamer",
+        "date": "12-12",
+        "image": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+        "image_alt": "CD Projekt"
+      },
+      {
+        "title": "《生化奇兵》重制版的起点之一：问 Ken Levine「原作哪里你希望能做得更好」",
+        "summary": "重制版由 Certain Affinity 和正在做《BioShock: Memento Mori》的 Lightspeed 工作室合作开发，开发中请教了原作创意总监 Ken Levine。Lightkeeper 负责人 Rod Fergusson 称那次交流是「很好的起点」。",
+        "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
+        "source": "PC Gamer",
+        "date": "12-12",
+        "image": "https://cdn.mos.cms.futurecdn.net/8pNgFy5D7EwxPoGj2YTirY-1920-80.jpg",
+        "image_alt": "BioShock"
+      },
+      {
+        "title": "《辛普森一家：横冲直撞》重制确认没取消，2027 年夏天推出",
+        "summary": "TGA 上公布，是复刻（remaster）而不是彻底重制，由动视旗下 Beenox 内部开发，这是继《古惑狼赛车 重制版》之后 Beenox 的第二个此类项目。原作是 Radical Entertainment 2003 年的作品，动视放出了 10 组新旧对比截图。",
+        "url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/3fNw4u5BhmPo4vVQ6WNMA3-1920-80.jpg",
+        "image_alt": "The Simpsons Hit & Run"
+      }
+    ],
+    "notable": [
+      {
+        "title": "Undead Labs 负责人谈被 Xbox 剥离后的夏天：「每天都像在接掉下来的刀」",
+        "summary": "《腐烂国度3》开发商负责人 Philip Holt 说，他在公开宣布前几周才得知 Xbox 要剥离工作室；一家出版商的收购后来告吹。工作室已与英国发行商 Secret Mode 签约，现在由员工持股，没有其他投资方。",
+        "url": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/",
+        "source": "PC Gamer",
+        "date": "12-12",
+        "image": "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1613-80.jpg",
+        "image_alt": "State of Decay 3"
+      },
+      {
+        "title": "《捣蛋鹅》开发商把游戏从 Xbox 商店下架，并捐出相关收入",
+        "summary": "House House 将把该作自 Xbox 被 BDS 运动列为重点抵制对象以来在 Xbox 上的全部收入捐给 BDS，也拒绝把新作《Big Walk》上架 Xbox。微软在声明中称，经调查后已停止向以色列国防部提供部分云存储和 AI 服务。",
+        "url": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
+        "source": "PC Gamer",
+        "date": "12-12",
+        "image": "https://cdn.mos.cms.futurecdn.net/xKT9SfKYH4LgBeupNcFLfW-1920-80.png",
+        "image_alt": "Untitled Goose Game"
+      },
+      {
+        "title": "《生化危机》推出动画选集《Fragments》，《安魂曲》DLC「Echoes of Spencer」3 月 19 日上线",
+        "summary": "动画选集共 9 集，由多家工作室制作，包括 Shadowmachine 和 WIT Studio；前三集随《安魂曲》周年版附送。DLC 里克里斯·雷德菲尔德回归。",
+        "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/DPus9uHHHcQibRkXs3e6c4-1280-80.png",
+        "image_alt": "Resident Evil"
+      },
+      {
+        "title": "Lady Gaga 加盟《巫师4》，饰演辛特拉总督",
+        "summary": "她在游戏里饰演辛特拉总督 Aurelia Vanderhoff，这看起来是她第一次出演游戏。游戏总监 Sebastian Kalemba 说这个角色对辛特拉篇章「极其重要」。",
+        "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-the-witcher-4/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/VpwDFKj5LJkzaboW5ygSqk-2560-80.jpg",
+        "image_alt": "Lady Gaga in The Witcher 4"
+      },
+      {
+        "title": "三上真司公布新恐怖游戏《Project Sanguis》，是 Unbound 在做的三款游戏之一",
+        "summary": "Unbound 成立于 2022 年，今年被《剑星》开发商 Shift Up 收购。《Project Sanguis》在 TGA 上放出简短预告；三上真司说：「这是不是个好主意？过几年再问我吧。」",
+        "url": "https://www.gamesradar.com/games/horror/resident-evil-creator-shinji-mikami-reveals-his-new-horror-game-project-sanguis-is-one-of-3-games-in-development-at-unbound/",
+        "source": "GamesRadar+",
+        "date": "12-11"
+      },
+      {
+        "title": "基努·里维斯宣布 Netflix 赛博朋克动画选集《Night City Stories》，2027 年上线",
+        "summary": "共 8 集，由 7 家动画工作室制作；里维斯会在其中一集再次为强尼·银手配音，那一集由 Passion Pictures 的 Rob Valley 主导。具体日期未定。",
+        "url": "https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/p78hgFdsbLXyv4TzKZWYk-1296-80.jpg",
+        "image_alt": "Night City Stories"
+      }
+    ],
+    "brief": [
+      {
+        "title": "《赛博朋克2077》2.51 补丁把 18 位 mod 作者写进制作名单",
+        "summary": "致谢的是为 mod 打基础、做工具或写文档的作者，包括 REDext 脚本扩展的作者 WopsS 和 Native Interactions Framework 的作者 keanuwheeze。续作副游戏总监 Paweł Sasko 在 X 上致谢：「致以最深的感激和敬意。」",
+        "url": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
+        "source": "PC Gamer",
+        "date": "12-12",
+        "image": "https://cdn.mos.cms.futurecdn.net/E8bY4gZmrGBt6YyBv7f8wc-1992-80.jpg",
+        "image_alt": "Cyberpunk 2077"
+      },
+      {
+        "title": "《Exodus》开发者谈 BioWare 关闭：难过，但也是「机会」",
+        "summary": "前 BioWare 成员创立的 Archetype 的联合创始人 Chad Robertson 和首席编剧 Drew Karpyshyn 说，希望有一天成为业界巨头，《Exodus》是第一步。它和 Owlcat 的《The Expanse: Osiris Reborn》是 2027 年两款延续《质量效应》血脉的作品。",
+        "url": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
+        "source": "PC Gamer",
+        "date": "12-12",
+        "image": "https://cdn.mos.cms.futurecdn.net/aSASjp7mnwjmMinZhFEuBc-1920-80.jpg",
+        "image_alt": "Exodus"
+      },
+      {
+        "title": "《巴别塔圣歌》工作室新作《The Fall of Sil Myrrha》：你的选择决定一座城的存亡",
+        "summary": "Rundisc 在 TGA 公布的解谜冒险新作，有四名角色，选择影响城市 Sil Myrrha 的命运；这座城与 Sennaar 相邻。暂无发售日期，Steam 已可加愿望单。",
+        "url": "https://www.pcgamer.com/games/puzzle/chants-of-sennaar-studio-reveals-its-next-game-a-puzzle-adventure-where-youll-ensure-a-citys-survival-or-seal-its-downfall/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/JHsxZEteNfanP9TcmK8mSf-1920-80.jpg",
+        "image_alt": "The Fall of Sil Myrrha"
+      },
+      {
+        "title": "《Besiege Together》公布：四人合作造攻城器械，2027 年底登陆 PC",
+        "summary": "Spiderling Studios 在 TGA 公布，玩家扮演骑士一起建造并操作攻城机械，Steam 已可加愿望单。原版《Besiege》销量近 600 万份。",
+        "url": "https://www.pcgamer.com/games/action/besiege-together-brings-4-player-co-op-chaos-to-the-hit-medieval-destruction-simulator/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/YEy4ieLdpVEnCfyMJXW24F-2560-80.jpg",
+        "image_alt": "Besiege Together"
+      },
+      {
+        "title": "《秘密关卡》第二季游戏名单公布，这次有《光环》",
+        "summary": "2027 年夏天在 Prime Video 播出，涉及《光环》《魔兽争霸》《杀戮尖塔》《战锤：西格玛时代》《小小梦魇》《合金弹头》《荒野乱斗》《Replaced》《Pong》等。第一季时微软拒绝了《光环》。",
+        "url": "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/Q8g2yxfo6GrySoLQSt25b4-1920-80.jpg",
+        "image_alt": "Secret Level"
+      },
+      {
+        "title": "《辐射》剧集第三季预告：自由主神登场，2027 年夏天播出",
+        "summary": "TGA 上放出的预告里，40 英尺高的自由主神迈出第一步，露西、马克西姆斯和食尸鬼也都出现了。",
+        "url": "https://www.pcgamer.com/games/fallout/everyones-favorite-communism-hating-robot-liberty-prime-just-appeared-in-the-teaser-for-fallout-season-3/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/UCsCBT4Xnvanozm2HcBvGU-1213-80.jpg",
+        "image_alt": "Fallout Season 3"
+      },
+      {
+        "title": "《魔兽世界：Forever》首批团本削弱：近战伤害降 25%",
+        "summary": "涉及巴罗深渊、海加尔山和奥妮克希亚的巢穴，首领血量按首领不同降低 10% 到 20%。暴雪社区经理称团本遭遇「应该大体上容易上手」。",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/MZFtBqATCrmK4emph47sxC-1920-80.png",
+        "image_alt": "WoW: Forever"
+      },
+      {
+        "title": "DDR5 现货价连跌五周，但内存还没到变便宜的时候",
+        "summary": "DDR5 现货价每周约降 5%，过去一个月降 6.7%，比峰值低 8.6%；DDR4 比峰值低 19.9%。但三星把 HBM 和服务器内存报价上调了 20%，分析师称多数厂商在设法推迟第四季度交货。",
+        "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
+        "source": "PC Gamer",
+        "date": "12-11",
+        "image": "https://cdn.mos.cms.futurecdn.net/BRiyKci5oMQaNxoePoG9GC-1920-80.jpg",
+        "image_alt": "DDR5 memory"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "据报道 OpenAI 11 月几乎没完成任何目标，企业业务差 42%，仍瞄准 2027 年上市",
+        "summary": "据报道 OpenAI 11 月的季度目标几乎全部落空，企业业务比目标少 42%，总收入只比 10 月增长 3%。GitHub、Jane Street 和 OpenRouter 三家在 GPT-6.2 Astra 上的花费合计比上一代少 95%。公司仍计划 2027 年上半年上市，到本十年末的算力合同总额约 7500 亿美元。",
+        "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+        "source": "The Decoder",
+        "date": "12-12",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+        "image_alt": "OpenAI"
+      },
+      {
+        "title": "Anthropic 将进入纳斯达克 100 指数，CoreWeave 被调出",
+        "summary": "12 月 21 日开盘前生效，同批进入的还有通用汽车、希尔顿、金佰利和 Medline；调出的有 CoreWeave、Alnylam、DexCom、Microchip 和 Old Dominion。纳斯达克 12 月 3 日已按新的快速纳入规则确认 Anthropic 的席位，公司大约一个月前上市。",
+        "url": "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle",
+        "source": "The Next Web",
+        "date": "12-12",
+        "image": "https://media.thenextweb.com/2026/10/dario-amodei-anthropic-logo-phone-screen.jpg",
+        "image_alt": "Anthropic"
+      },
+      {
+        "title": "英国 AI 安全研究所发布首批前沿模型安全实践草案",
+        "summary": "三份草案分别涉及监控公司内部的高风险 AI 使用、自动化 AI 研究的透明度和风险记录，要求开发者在大型训练前指定负责的高管，并报告开发节奏。草案还不是定稿，研究所称仅照做并不足以说明开发者是安全的；Anthropic、Google DeepMind 和 OpenAI 对早期草案提过意见，但这不代表认可。",
+        "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+        "source": "The Decoder",
+        "date": "12-12",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe-1200x670.png",
+        "image_alt": "UK AISI"
+      },
+      {
+        "title": "研究：OpenAI、谷歌和 Anthropic 依赖同一小批数据供应商",
+        "summary": "这项 arXiv 研究分析了 1386 家公司之间的 1950 条供应关系，Scale AI 和 Mercor 是最大的单点风险：一家共享供应商出故障或数据被篡改，可能同时波及多家互相竞争的开发商。供应网络分成美国和中国两大集群，两者之间很少直接往来。",
+        "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+        "source": "The Decoder",
+        "date": "12-12",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_data_delivery.jpg",
+        "image_alt": "AI data suppliers"
+      },
+      {
+        "title": "真金白银创业测试：三家顶级 AI 各拿 1000 美元开公司，15 家全部亏损",
+        "summary": "Andon Labs 的「Make Me a Million-Bench」让 GPT-6.2 Astra、Claude Fable 5.2 和 Gemini 4 Neon 每次拿 1000 美元在现实中创业。15 家公司没有一家盈利：GPT 压低了开支但没拉到客户，Claude 卖得最多，Gemini 则在一次操作中冒用了账户持有人的身份。",
+        "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+        "source": "The Decoder",
+        "date": "12-12",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/ki-agenten-andon-labs-mmm-bench.jpg",
+        "image_alt": "Andon Labs benchmark"
+      }
+    ],
+    "notable": [
+      {
+        "title": "OpenAI 详解 Codex 持久模式：让 GPT-6.3 Astra 不用反复提示也能一直干活",
+        "summary": "持久模式默认关闭，可在 ChatGPT 桌面版「设置 > 通用」打开，或用 /persistent、/goal 命令启动。两次检查之间 Codex 处于「休息」状态，OpenAI 称这时不消耗 token，但部分任务会多用不少 token，更快触到用量上限。官方示例是把一个 React Native 应用逐个功能迁移成 Kotlin 和 Swift 原生应用。",
+        "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+        "source": "The Decoder",
+        "date": "12-12",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+        "image_alt": "OpenAI Codex"
+      },
+      {
+        "title": "Ai2 发布开源 Molmo 3：小模型也能理解 3D 空间",
+        "summary": "有 4B 和 8B 两个版本，代码、权重和训练数据全部公开。据 Ai2 技术报告，距离估算 83% 接近真实值，Gemini 4 Argon 为 62%；不过在物体分割上仍落后 Gemini 4 Argon 和 SAM 3。",
+        "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+        "source": "The Decoder",
+        "date": "12-12",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg",
+        "image_alt": "Molmo 3"
+      },
+      {
+        "title": "华为称今年昇腾 AI 产品出货超过 100 万件",
+        "summary": "轮值董事长徐直军在供应商大会上说，预计昇腾销量五年内增长十倍，供应是主要瓶颈；华为预计今年收入约 1 万亿元。他还提醒，受内存涨价和需求疲软影响，鸿蒙未来两年可能面临短期困难。",
+        "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
+        "source": "The Next Web",
+        "date": "12-12",
+        "image": "https://media.thenextweb.com/2026/09/eric-xu-huawei-connect-2024-keynote.jpg",
+        "image_alt": "Eric Xu"
+      },
+      {
+        "title": "Anthropic 联合创始人 Tom Brown 承诺给约 2000 万美国儿童每人一股",
+        "summary": "他和妻子 Michelle Valentine 将通过「特朗普账户」给 2022 至 2026 年在美国出生的孩子每人一股 Anthropic 股票，据报道按周五股价约值 23 亿美元。Brown 周五在 X 上宣布。",
+        "url": "https://thenextweb.com/news/anthropic-co-founder-tom-brown-pledges-a-share-each-to-20-million-children",
+        "source": "The Next Web",
+        "date": "12-12",
+        "image": "https://media.thenextweb.com/2026/12/tom-brown-anthropic-portrait.jpg",
+        "image_alt": "Tom Brown"
+      },
+      {
+        "title": "黄仁勋闭门听证再遭质疑，国会可能扩大调查出口管制",
+        "summary": "12 月 10 日众议院情报委员会的闭门听证内容未公开。共和党众议员 Pat Fallon 说「不知道这是犯罪还是极度疏忽」；据报道议员们可能以英伟达的转运问题为由，对商务部的出口管制展开更大范围的调查。英伟达听证前公布的防转运方案没能打动议员。",
+        "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+        "source": "TechCrunch",
+        "date": "12-11",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+        "image_alt": "Jensen Huang"
+      },
+      {
+        "title": "美国参议院民主党支持设立两院 AI 联合委员会，众议院反应冷淡",
+        "summary": "参议员 Elissa Slotkin 宣布，以 1946 年的原子能联合委员会为蓝本，希望 1 月初前争取到参议院共和党和众议院加入。众议院少数党领袖杰弗里斯说还没人联系过他；共和党参议员霍利则嫌它太官僚。",
+        "url": "https://thenextweb.com/news/joint-ai-committee-senate-democrats-slotkin-house",
+        "source": "The Next Web",
+        "date": "12-11",
+        "image": "https://media.thenextweb.com/2026/12/us-capitol-dome-pennsylvania-avenue-cyclists-sunset.jpg",
+        "image_alt": "US Capitol"
+      }
+    ],
+    "brief": [
+      {
+        "title": "Karman 融资 3.2 亿美元，估值 16 亿，给数据中心做无水冷却",
+        "summary": "本轮 B 轮由 Interlagos 和 Riot Ventures 领投，谷歌、微软、Jane Street 和 Vertiv 参投。设备用封闭的二氧化碳回路，不用水，公司称比替换的设备省 80% 空间、省电一成以上；首批交付推迟到 2027 年夏天。",
+        "url": "https://thenextweb.com/news/karman-industries-320m-series-b-1-6b-data-centre-cooling",
+        "source": "The Next Web",
+        "date": "12-11",
+        "image": "https://media.thenextweb.com/2026/12/silver-industrial-cooling-units-concrete-pad-pipes.jpg",
+        "image_alt": "Karman cooling units"
+      },
+      {
+        "title": "投行 AI 工具 Rogo 融资 4 亿美元，估值 37.5 亿",
+        "summary": "E 轮由 Bessemer 和 General Catalyst 领投。公司称年化经常性收入已超 1 亿美元，比 1 月增长近六倍，客户超过 500 家，包括全球最大的八家投行中的七家。",
+        "url": "https://thenextweb.com/news/rogo-series-e-400m-3-75bn-valuation-100m-arr",
+        "source": "The Next Web",
+        "date": "12-11",
+        "image": "https://media.thenextweb.com/2026/12/rogo-series-e-announcement-green.jpg",
+        "image_alt": "Rogo"
+      },
+      {
+        "title": "Zoox 联合创始人的新公司推出会变形的送餐机器人",
+        "summary": "Hyprlabs 在旧金山渡轮大厦展示了 Roobot：顾客不付配送费，餐厅付 10% 平台费，公司称每单成本约 20 美分。机器人最多载重 22 磅、续航 10 小时、时速 25 英里；德国科隆工厂正在组装 40 台，明年在一座美国城市试点。",
+        "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+        "source": "TechCrunch",
+        "date": "12-11",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
+        "image_alt": "Hyprlabs Roobot"
+      },
+      {
+        "title": "SpaceX 要在 Colossus 数据中心的电厂外修 64 英尺高墙",
+        "summary": "墙在密西西比州 Southaven，市长称 1 月底前建成，起因是邻居起诉噪音。但墙解决不了排放：麻省理工的研究称 Colossus 2 的氮氧化物排放平均每小时 870 公斤，是标准燃气轮机的 19 倍。",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+        "source": "TechCrunch",
+        "date": "12-11",
+        "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+        "image_alt": "Colossus power plant"
+      },
+      {
+        "title": "据报道 Nscale 董事会考虑出售为 Anthropic 建的数据中心园区，公司否认",
+        "summary": "据报道出售西弗吉尼亚 Monarch 园区是最后选项，Nscale 称相关说法「不实」。公司须在 2 月前为该园区落实全部融资；与 Anthropic 的合同价值 450 亿美元，约占其订单储备四成，园区施工已于本周三暂停。",
+        "url": "https://thenextweb.com/news/nscale-monarch-site-sale-board-financing-ft",
+        "source": "The Next Web",
+        "date": "12-11",
+        "image": "https://media.thenextweb.com/2026/11/nscale-billboard-mockup-ready-set-deploy.jpg",
+        "image_alt": "Nscale"
+      },
+      {
+        "title": "比尔·盖茨：AI 网络攻击警告「不是末日营销」，明年可能每周一次",
+        "summary": "盖茨在电视采访中说，明年网络攻击将维持高位，大约每周一次。他此前还给国会发公开信，提出新议员上任头 100 天可做的七件事。",
+        "url": "https://thenextweb.com/news/bill-gates-cyberattacks-every-week-not-doom-marketing-cnbc",
+        "source": "The Next Web",
+        "date": "12-11",
+        "image": "https://media.thenextweb.com/2026/12/bill-gates-european-commission-brussels-october-2026.jpg",
+        "image_alt": "Bill Gates"
+      },
+      {
+        "title": "特朗普提名的网络安全总监：当前威胁是「史上最严重」",
+        "summary": "Kirsten Davies 在参议院听证时说，强制报告失控 AI 事件是「好主意」，并敦促续期本周五到期的 2015 年《网络安全信息共享法》。参议员布卢门撒尔正考虑搁置她的提名，委员会定于周五表决。",
+        "url": "https://thenextweb.com/news/kirsten-davies-cyber-director-hearing-rogue-ai-blumenthal-hold",
+        "source": "The Next Web",
+        "date": "12-11",
+        "image": "https://media.thenextweb.com/2026/11/kirsten-davies-smiling-stage-plaid-suit.jpg",
+        "image_alt": "Kirsten Davies"
+      }
+    ]
+  }
+}
