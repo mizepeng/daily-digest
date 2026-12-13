@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-14",
+  "updated": "2026-12-13T23:56:02Z",
+  "games": {
+    "important": [
+      {
+        "title": "《EVE Online》数据泄露：大部分账号的用户名和角色名外泄",
+        "summary": "开发商 Fenris Creations（原 CCP）12 月 11 日发布安全通告：12 月 5 日有第三方从其某个网站拿到登录服务的内部凭证，大批收集账号信息；9 日发现后当天修复。外泄的是多数账号的用户名和角色名，部分账号（主要是 2019 年 6 月前注册的）还有全名和生日；密码、支付信息和游戏资产不受影响。官方建议开启两步验证、提防钓鱼。玩家担心小号和真人身份被对上，暴露游戏里的间谍网络。",
+        "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+        "source": "PC Gamer",
+        "date": "12-13",
+        "image": "https://cdn.mos.cms.futurecdn.net/NRnZEzkyvdXudjAyoY9aXY-1280-80.jpg",
+        "image_alt": "EVE Online"
+      },
+      {
+        "title": "《流放之路2》1.0 免费上线，Steam 同时在线近 63 万，史上第 18 高",
+        "summary": "据 SteamDB 数据，峰值超过了两年前抢先体验时约 58 万的纪录，也超过《Apex 英雄》《空洞骑士：丝之歌》《杀戮尖塔2》《辐射4》等。1.0 补丁说明超过 3.5 万字，新增 24 个区域、18 个首领和 120 多件物品，主机版同时上线并加入同屏合作。",
+        "url": "https://www.gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-free-to-play-launch-reaches-almost-630-000-concurrent-players-on-steam-the-18th-highest-all-time-peak-of-any-game/",
+        "source": "GamesRadar+",
+        "date": "12-13"
+      },
+      {
+        "title": "《007 初露锋芒》公布付费任务「阿列夫之王」，2027 年 2 月推出，Doja Cat 加盟",
+        "summary": "IO Interactive 12 月 11 日在官方公告里说，「零零委托」第一个任务「阿列夫之王」明年 2 月上线：巴瓦马请邦德帮他揭开一场针对他的阴谋，Doja Cat 饰演他的安保主管妮妮。前一天的 1.4.0 免费更新加了可反复游玩的「加倍或死亡」模式（十个竞技场）、只有一条命的剧情模式、G2 眼镜新装置和隐藏 HUD 选项，PC 版还升级到 AMD FSR 4.1，并修了 180 多个问题。",
+        "url": "https://store.steampowered.com/news/app/3768760/view/688650672310060299?l=schinese",
+        "source": "Steam / 007 初露锋芒",
+        "date": "12-11",
+        "tag": "你在玩"
+      },
+      {
+        "title": "《Marathon》PvE「Cryo Archive」12 月 15 日上线，新地图明年 3 月",
+        "summary": "Bungie 在 Steam 博客上说，Cryo Archive 为远征（Expeditions）模式做了大幅改造；明年 3 月的新地图设在 Tau Ceti IV，暂未命名，「更偏向异形和诡异」。上周的 Symbiosis 更新带来了自 3 月上线以来最多的玩家回流，游戏目前限时免费玩几天。",
+        "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/",
+        "source": "PC Gamer",
+        "date": "12-13",
+        "image": "https://cdn.mos.cms.futurecdn.net/oSkZFntjoJSp2WERSC49od-1920-80.jpg",
+        "image_alt": "Marathon"
+      },
+      {
+        "title": "《Pragmata》早期试玩差到卡普空自家 QA 说：「把用掉的开发时间还回来」",
+        "summary": "制作人大山直人接受 GamesRadar+ 采访时说，早期版本被内部 QA 评为「就是不好玩」；核心的黑客玩法（通过操作迷宫削弱机器人敌人）很难和战斗结合。他说面对这种意见「只能迎难而上」。游戏开发了六年，后来口碑销量双收。",
+        "url": "https://www.gamesradar.com/games/action/pragmata-was-so-bad-in-early-play-tests-that-capcoms-own-qa-team-said-give-back-the-development-time-you-used/",
+        "source": "GamesRadar+",
+        "date": "12-13"
+      }
+    ],
+    "notable": [
+      {
+        "title": "《巫师4》：会有「真正巨大的抉择」，游戏还会记录你怎么玩",
+        "summary": "叙事总监 Philipp Weber 接受 IGN 采访时说，有些后果要过好几个小时才显现，让玩家没法靠读档来试；游戏也会追踪你的行为，比如有没有杀某个人，「有些选择你甚至意识不到自己在做」。",
+        "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-tease-some-truly-humongous-choices-and-cd-projekt-red-even-tracks-how-you-play-too/",
+        "source": "GamesRadar+",
+        "date": "12-12"
+      },
+      {
+        "title": "Rockstar：《荒野大镖客2》的随机事件「制作过度」，《GTA6》改为抬高所有 NPC 的水准",
+        "summary": "Rockstar North 负责人 Rob Nelson 说，RDR2 里很多随机遭遇是完整动捕的，和普通路人放在一起「很突兀」。《GTA6》把这类遭遇做得简单些，同时提升开放世界里每个 NPC 的质量，他称之为「抬高地板」。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/",
+        "source": "GamesRadar+",
+        "date": "12-13"
+      },
+      {
+        "title": "Rockstar 谈《GTA6》的真挚爱情故事：在愤怒撕裂的世界里，这本身就是一种叛逆",
+        "summary": "Rob Nelson 说，团队思考的是怎么讽刺一个已经超越讽刺的世界，答案是一个真诚的爱情故事。他还说任务报酬刻意给得有限，推动玩家去开放世界里自己挣钱。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry/",
+        "source": "GamesRadar+",
+        "date": "12-13"
+      },
+      {
+        "title": "《旧共和国武士》重制版：不改叙事方向，选择后果不打折扣",
+        "summary": "联合游戏总监 Ivan Zorkic 对星战官网说，目标是重现原作体验，「同一个传说，换一个讲述者」；Saber 会请回各同伴的原配音演员（已故的 John Cygan 除外）。另一位联合总监 Uros Banjesevic 说「没有为改而改」。《旧共和国武士2》主创 Chris Avellone 此前说，如果重制版乱改对话他会「很难过」。",
+        "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-builds-upon-the-original-but-devs-assure-the-rpg-isnt-here-to-take-the-narrative-in-a-new-direction/",
+        "source": "GamesRadar+",
+        "date": "12-12"
+      },
+      {
+        "title": "PlayStation CTO：AI 能缓解游戏预算问题，很多工作室在缩小规模",
+        "summary": "据报道 PlayStation 首席技术官 Luis Villegas 说，公司用 AI「放大创作产出」、减少重复劳动；团队也在评估「200、300 小时的游戏」是否值得做，不少工作室在想怎样不堆内容也能给玩家更多乐趣。",
+        "url": "https://www.gamesradar.com/games/playstation-exec-thinks-ai-could-be-the-cure-to-the-games-industrys-budget-problem/",
+        "source": "GamesRadar+",
+        "date": "12-12"
+      },
+      {
+        "title": "GZDoom 的 GitHub 仓库被归档，社区分裂约一年后正式「死亡」",
+        "summary": "去年 10 月作者 Christoph Oleckers 回归并推送多项更新，其他贡献者批评这些更新是「氛围编程」写的，随后分叉出 UZDoom；如今 UZDoom 已基本取代 GZDoom，成为 Doom mod 作者的首选。归档后的仓库只读。",
+        "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
+        "source": "PC Gamer",
+        "date": "12-13",
+        "image": "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg",
+        "image_alt": "GZDoom"
+      }
+    ],
+    "brief": [
+      {
+        "title": "Roger Craig Smith 将在《不义联盟3》配音蝙蝠侠，据报道也会出演 Rocksteady 的新阿卡姆游戏",
+        "summary": "《不义联盟3》的消息是他本人在 X 上确认的；新阿卡姆游戏的部分来自一则未经证实的报道，Rocksteady 和他本人都没确认，报道还称该作用虚幻 5 开发。他此前在《阿卡姆：起源》和 VR 作品《阿卡姆暗影》里都配过蝙蝠侠。",
+        "url": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
+        "source": "PC Gamer",
+        "date": "12-13",
+        "image": "https://cdn.mos.cms.futurecdn.net/eKBhYJSm93srEmJVD27erP-1280-80.jpg",
+        "image_alt": "Batman"
+      },
+      {
+        "title": "世嘉请粉丝投票：哪些老 IP 进入「Sega Universe」重新登场",
+        "summary": "从 36 个系列里选 3 个，前 10 名加入 2027 年阵容；已入选的有《OutRun》《怒之铁拳》《NiGHTS》《樱花大战》等 9 款，候选包括《亚历克斯小子》《忍》《战斧》《铁甲飞龙》《莎木》《Rez》等。世嘉说会把它们用于「游戏之外的新娱乐形式」。",
+        "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+        "source": "PC Gamer",
+        "date": "12-13",
+        "image": "https://cdn.mos.cms.futurecdn.net/tGP4ss3Zs7bmR9BVfRDa73-1920-80.jpg",
+        "image_alt": "Sega"
+      },
+      {
+        "title": "《神偷》重制版已有指南针 mod，不用再翻物品栏",
+        "summary": "Athlon-x64 做的 mod 把指南针挂在光亮宝石旁边，仿照《神偷3：死亡阴影》的样式；原版要先选中物品、查看再收起才能看方向。可从 Steam 创意工坊或作者的 GitHub 下载。",
+        "url": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
+        "source": "PC Gamer",
+        "date": "12-13",
+        "image": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1280-80.jpg",
+        "image_alt": "Thief"
+      },
+      {
+        "title": "主播连续 799 天每天击败《装甲核心6》同一个首领，终于因新作「解脱」",
+        "summary": "主播 Lilie 两年多来每天打一次首个难关 Balteus，用过各种机体，包括观众投稿的配装。TGA 上公布的系列新作《Armored Core Prisoner's Vigil》让这段连胜画上句号。",
+        "url": "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/",
+        "source": "PC Gamer",
+        "date": "12-13",
+        "image": "https://cdn.mos.cms.futurecdn.net/W5734Y9sbGgVqVEejKtj9a-1920-80.jpg",
+        "image_alt": "Armored Core 6"
+      },
+      {
+        "title": "《巫师4》叙事总监：「原著就是我们的圣经」",
+        "summary": "Philipp Weber 在 TGA 现场说，书里的一切对游戏都是正史，比如预告里由 Matthew Lewis 饰演的坦克雷德国王。希里的演员 Ciara Berkeley 说她入选前没读过原著，现在觉得书是她理解希里的根本。",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
+        "source": "PC Gamer",
+        "date": "12-13",
+        "image": "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg",
+        "image_alt": "The Witcher 4"
+      },
+      {
+        "title": "Rob Nelson：自己玩《GTA6》超过 100 小时，仍没做完想做的事",
+        "summary": "他说内部试玩时有点「沮丧」，因为时间有限；「有些人等这个游戏等了很久，它不是用来赶着通关的」。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/",
+        "source": "GamesRadar+",
+        "date": "12-12"
+      },
+      {
+        "title": "《巫师4》开发者：要撑起希里，但不贬低杰洛特",
+        "summary": "Philipp Weber 接受 IGN 采访时说，杰洛特仍是「非常重要的角色」，团队不想亏待这位原著和前三作的主角；希里这次也继承了杰洛特那种干巴巴的幽默。",
+        "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-dev-says-it-was-really-important-to-prop-up-ciri-without-pushing-geralt-down-in-cd-projekt-reds-next-rpg/",
+        "source": "GamesRadar+",
+        "date": "12-13"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "OpenAI 发布 12 篇数学论文，含约 150 页的广义黎曼猜想证明；数学家称其为「超人 AI 的迷幻梦境」",
+        "summary": "OpenAI 12 月 12 日放出的这批手稿里，广义黎曼猜想的证明还依赖另外两篇分别超过 200 页和 100 页的 AI 论文，数论学者 Abhishek Saha 说它似乎用到了一套新理论。MIT 的 Andrew Sutherland 用 Claude Code 跑了 Lean 检查，黎曼和 abc 猜想的证明都通过了，但他提醒这只验证了 Lean 里写下的命题本身。",
+        "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+        "source": "The Decoder",
+        "date": "12-13",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions-1200x670.png",
+        "image_alt": "OpenAI math"
+      },
+      {
+        "title": "Anthropic 调查近 50 万 Claude 用户：最大的担心是忘了怎么自己思考",
+        "summary": "调查覆盖 180 个国家的 490,074 名用户，其中 215,038 人在没被问到的情况下主动提到对 AI 的依赖；这些人里 62% 说已经看到过度依赖（30% 在自己身上，22% 在别人身上，10% 两者都有），其余 38% 担心会发生。一位日本受访者写道，自己「不再思考」，只是去问。",
+        "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+        "source": "The Decoder",
+        "date": "12-13",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+        "image_alt": "Anthropic Claude"
+      },
+      {
+        "title": "GPT-6.3 Astra 用 20 分钟学会操作缩微胶片扫描机器人",
+        "summary": "历史学者 Mark Humphries 让它通过 Computer Use 控制 ScanPro 3000，自己调对焦、缩放、亮度和对比度并绕片；每页约 3.7 秒，一卷不到两小时扫完，他说结果没有错误。一卷约消耗 500 万 token，按 OpenAI 补贴后的订阅价约合 50 美分。2014 到 2017 年，劳里埃中心的学生曾手工扫了 1000 万页一战档案。",
+        "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+        "source": "The Decoder",
+        "date": "12-13",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/historian_films_astra.jpg",
+        "image_alt": "Microfilm scanner"
+      },
+      {
+        "title": "特朗普签署备忘录：要求联邦机构用 AI 查自己的网络安全漏洞",
+        "summary": "NSPM-19 日期为 12 月 11 日：各机构 15 天内指定负责人、30 天内列出所有联网系统、90 天内完成风险评估，过时系统在有经费的前提下 12 个月内淘汰；善意报告漏洞的企业可免于处罚。此前十多个州的失业救济和工资系统遭网络攻击，马里兰州州长宣布进入紧急状态。",
+        "url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems",
+        "source": "The Next Web",
+        "date": "12-13",
+        "image": "https://media.thenextweb.com/2026/10/donald-trump-reporters-air-force-one-tarmac.jpg",
+        "image_alt": "Donald Trump"
+      }
+    ],
+    "notable": [
+      {
+        "title": "前 OpenAI、Anthropic 安全研究员转向立法，推动加州法案限制前沿 AI 研发算力",
+        "summary": "前 Anthropic 员工 Gavin Weinberg 和前 OpenAI 安全研究员 Jasmine Wang 加入非营利组织 Encode，它联合发起的加州 SB 27 法案允许州政府限制前沿 AI 研发（包括递归自我改进）的算力。Weinberg 说，Claude 在 Anthropic 研发工作中的占比从他 2 月入职时约 1% 升到 8 月约 26%。",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "source": "TechCrunch",
+        "date": "12-12",
+        "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+        "image_alt": "Capitol"
+      },
+      {
+        "title": "据报道谷歌暂停与数据标注公司 Mercor 的合作",
+        "summary": "谷歌是 Mercor 最大的客户之一，知情人士称决定与其中国业务无关，谷歌拒绝置评。此前有匿名账号指控 Mercor 让中国 AI 公司借数据蒸馏美国模型，CEO Brendan Foody 称指控不实，中国业务占收入不到 1%，并据报道正在收缩。",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "source": "TechCrunch",
+        "date": "12-12",
+        "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+        "image_alt": "Mercor"
+      },
+      {
+        "title": "微软 AI 负责人 Suleyman 回应 Amodei：要谦逊，黄仁勋和扎克伯格也该得到更多肯定",
+        "summary": "Mustafa Suleyman 在电视采访中说 Amodei 有一定道理，但批评 Claude 的「福祉训练」是误导，认为模型容易欺骗，主张监管自我改进循环；他说微软自研模型更便宜，Copilot 用户想用 Claude 也可以选。Amodei 的《60 分钟》完整专访将于美东时间周日晚 7 点播出。",
+        "url": "https://thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes",
+        "source": "The Next Web",
+        "date": "12-13",
+        "image": "https://media.thenextweb.com/2026/11/mustafa-suleyman-microsoft-ai-ignite-2026-mai-models-stage.jpg",
+        "image_alt": "Mustafa Suleyman"
+      },
+      {
+        "title": "Daniela Amodei：「AI 会杀死所有人」的看法在 Anthropic 并不普遍",
+        "summary": "Anthropic 总裁在 Nicholas Thompson 的播客里说，公司支持芯片出口管制，Claude 现在写了 Anthropic 90% 的代码；被问到捐出 80% 财富的承诺时，她说会投向全球健康。",
+        "url": "https://thenextweb.com/news/daniela-amodei-anthropic-doom-fears-huang-export-controls-podcast",
+        "source": "The Next Web",
+        "date": "12-13",
+        "image": "https://media.thenextweb.com/2026/10/daniela-amodei-anthropic-president-press-kit.jpg",
+        "image_alt": "Daniela Amodei"
+      },
+      {
+        "title": "英伟达 Nanolize：让 AI 智能体从零重写臃肿的代码库",
+        "summary": "英伟达研究院的工具用智能体重建开源项目，重写后的代码平均少 45% 到 59%，功能完整保留；写代码的智能体和设计测试的智能体之间设了隔离，防止 AI 钻测试的空子。代码已放到 GitHub。",
+        "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+        "source": "The Decoder",
+        "date": "12-13",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+        "image_alt": "Nvidia"
+      }
+    ],
+    "brief": [
+      {
+        "title": "斯坦福等研究：按管理学原则组织 AI 智能体团队，难题解题率从 35% 升到 78%",
+        "summary": "斯坦福和东北大学的研究者把几十年的组织管理研究用在多智能体设计上；按这些原则搭建的系统解出 78% 的高难数学题，单个智能体只有 35%，但运行成本约是四智能体团队的三倍。",
+        "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+        "source": "The Decoder",
+        "date": "12-13",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg",
+        "image_alt": "AI agent teams"
+      },
+      {
+        "title": "分析：难以评估的开放式任务，未必是 AI 过不去的墙",
+        "summary": "Benjamin Todd 认为 AI 在难评估任务上的进步速度与数学和编程差不多；按 METR 数据，AI 能完成的任务长度每 2 到 5 个月翻一番，他估计 2028 年初 AI 会在 Redwood Research 的哲学基准上达到人类专家水平。",
+        "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+        "source": "The Decoder",
+        "date": "12-13",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_progress_verifiable_tasks.jpg",
+        "image_alt": "AI progress"
+      },
+      {
+        "title": "据报道美国商务部长卢特尼克游说参议员，让财长贝森特分担英伟达芯片风波的责任",
+        "summary": "争议涉及被指把英伟达芯片转运到中国的新加坡公司 Megaspeed，参议员想知道商务部是否行动迟缓；卢特尼克下周出席参议院银行委员会听证。财政部称不能怪贝森特，TNW 表示未独立核实。",
+        "url": "https://thenextweb.com/news/lutnick-reportedly-lobbies-senators-to-share-nvidia-blame-with-bessent",
+        "source": "The Next Web",
+        "date": "12-12",
+        "image": "https://media.thenextweb.com/2026/12/howard-lutnick-official-portrait.jpg",
+        "image_alt": "Howard Lutnick"
+      },
+      {
+        "title": "小米称手机还会继续涨价：今年内存涨了 400%；谷歌 Gemini 眼镜开卖",
+        "summary": "小米 18 在国内起售 5499 元，小米总裁卢伟冰在微博上说内存价格今年涨了 400%。谷歌与三星合作的 Gemini 智能眼镜 12 月 10 日开卖，通过 Warby Parker 和 Gentle Monster 销售，395 美元起。",
+        "url": "https://thenextweb.com/news/phone-launches-gemini-glasses-huawei-pura-x-max-xiaomi-18",
+        "source": "The Next Web",
+        "date": "12-13",
+        "image": "https://media.thenextweb.com/2026/12/huawei-pura-x-max-folded-and-open.jpg",
+        "image_alt": "Huawei Pura X Max"
+      }
+    ]
+  }
+}
