@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-15",
+  "updated": "2026-12-14T23:56:38Z",
+  "games": {
+    "important": [
+      {
+        "title": "《逃离塔科夫》服务器无限期停机，维护已超过 12 小时",
+        "summary": "Battlestate Games 周日下午临时关服做「技术维护」，原定约 6 小时，随后宣布维护「无限期延长」，发稿时已停机超过 12 小时。官方致歉，承诺给所有玩家停机补偿；总监 Nikita Buyanov 说玩家档案安全，长期进度不受影响。",
+        "url": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
+        "source": "PC Gamer",
+        "date": "12-14",
+        "image": "https://cdn.mos.cms.futurecdn.net/yCvVpTt3ZcgiJjr85uqvaj-1920-80.jpg",
+        "image_alt": "逃离塔科夫"
+      },
+      {
+        "title": "《流放之路 2》1.0 后同时在线逼近 100 万，Steam 占大头",
+        "summary": "Grinding Gear Games 公布：新西兰时间 12 月 14 日早 6 点，全平台同时在线 95.8 万。据 Steam Charts，其中 Steam 约 68 万，主机近 30 万。1.0 版本改为免费游玩，并带来大量改动。",
+        "url": "https://www.gamesradar.com/games/action-rpg/path-of-exile-2-nears-1-million-concurrent-players-following-1-0-launch-and-it-looks-like-steam-is-the-action-rpgs-most-popular-platform/",
+        "source": "GamesRadar+",
+        "date": "12-14"
+      },
+      {
+        "title": "Larian：《神界》将在 2027 年 4 月 PAX East 现场实机演示，规模「全面超越博德之门 3」",
+        "summary": "Swen Vincke 在第一期《神界》社区更新视频里说，明年 4 月 PAX East 会面向现场观众放出一个多小时未剪辑的实机，不放预告片和引擎渲染片。他说团队已有约 600 人，新建了动作捕捉棚和桌面角色扮演、叙事团队，《神界》会在「几乎所有方面」超越《博德之门 3》。游戏仍无发售窗口。",
+        "url": "https://www.pcgamer.com/games/rpg/swen-vinke-sniffs-lizard-semen-and-throws-his-dev-team-into-a-cauldron-to-announce-larian-will-reveal-divinity-gameplay-at-pax-east/",
+        "source": "PC Gamer",
+        "date": "12-14",
+        "image": "https://cdn.mos.cms.futurecdn.net/2qA4x2XKKyvHrjZBnQPMkn-2560-80.jpg",
+        "image_alt": "Larian 社区更新视频"
+      },
+      {
+        "title": "《最终幻想 7 重生》三部曲终章 PC 配置公布：最低需 250 GB 固态硬盘",
+        "summary": "《Final Fantasy VII Revelation》定于 2027 年 4 月 8 日发售。PC 配置要求所有档位都必须用 SSD，空间 250 GB 起。最低：Win11、16 GB 内存、Ryzen 5 3600 / i5 8400、RX 6600 / Arc A580 / RTX 2060，1080p 低画质 30 帧；推荐 RTX 3060 / RX 7600 XT 跑 1080p 中画质 60 帧；4K 高画质需 RTX 5070 Ti / RX 7900 XTX。配置表没提超分。",
+        "url": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
+        "source": "PC Gamer",
+        "date": "12-14",
+        "image": "https://cdn.mos.cms.futurecdn.net/uF2XfcsQfehZqyDk9BSemN-2560-80.jpg",
+        "image_alt": "最终幻想 7"
+      },
+      {
+        "title": "《007 初露锋芒》销量突破 500 万份",
+        "summary": "IO Interactive 12 月 14 日发文感谢玩家：已有超过 500 万人加入这段重新演绎的邦德起源故事，并再次推荐免费试玩开篇章节的「入门包」。同日另一篇公告说，通过 IOI 账号邀请两位好友，双方都能解锁机组服；好友需用你的链接注册 IOI 账号，并在 7 天内启动游戏。",
+        "url": "https://store.steampowered.com/news/app/3768760/view/688650672310061045",
+        "source": "Steam / 007 初露锋芒",
+        "date": "12-14",
+        "tag": "你在玩"
+      }
+    ],
+    "notable": [
+      {
+        "title": "蓝宝石暗示 AMD 显卡还要涨价，劝玩家「早买」",
+        "summary": "蓝宝石日本官方 X 账号 12 月 14 日发帖，建议打算装机的人现在就入手 Radeon 显卡。文章说这可能只是营销话术或地区性调价，但 RX 9070 XT 过去一个月已回涨到约 1000 美元，RX 9070 接近 900 美元。",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
+        "source": "PC Gamer",
+        "date": "12-14",
+        "image": "https://cdn.mos.cms.futurecdn.net/CgHoVicGNwLPFSBKVVZA4a-1920-80.jpg",
+        "image_alt": "蓝宝石 Radeon 显卡"
+      },
+      {
+        "title": "《旧共和国武士》重制版不再基于 D&D 规则，但仍是即时加战术暂停的小队战斗",
+        "summary": "游戏总监 Ivan Zorkić 和 Uroš Banješević 在 TGA 现场接受 PC Gamer 采访时说，重制版已放弃 D&D 规则底子，战斗仍是小队制、即时制加战术暂停，目标是保留原作的设计意图；还会借鉴《旧共和国武士 2》的一些小点子。发售日期和平台未公布。",
+        "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
+        "source": "PC Gamer",
+        "date": "12-14",
+        "image": "https://cdn.mos.cms.futurecdn.net/YmkcyuuxhRBgPE8XbLp6Ci-2560-80.png",
+        "image_alt": "旧共和国武士重制版"
+      },
+      {
+        "title": "Saber 老板：希望《旧共和国武士》重制版成为「史上最大的重制」",
+        "summary": "Saber Interactive CEO Matthew Karch 在 LinkedIn 发文这样说，并提到公司 2011 年做的《光环：战斗进化 周年版》。重制版上周在 TGA 正式公布，原作沉默的主角这次全程配音，由 Alix Wilton Regan 和 Ben Starr 出演，仍无发售日。",
+        "url": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
+        "source": "PC Gamer",
+        "date": "12-14",
+        "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
+        "image_alt": "旧共和国武士重制版"
+      },
+      {
+        "title": "Epic COO：AI 已能做出 GTA 6 这样的游戏，人主要负责「验证好不好玩」",
+        "summary": "Epic Games 首席运营官 Daniel Vogel 在推文中称 OpenAI 新发布的 GPT 6.3 Astra 是 3D 内容制作的「转折点」，GTA 的各项功能「没有一样是 AI 做不到的」，类似的游戏明年二三月开工、几个月后就能上市。文章指出 GTA 6 全面开发约八年、制作名单约 5000 人且没用生成式 AI；Take-Two CEO 今年早些时候称这种说法「可笑」。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun/",
+        "source": "GamesRadar+",
+        "date": "12-14"
+      },
+      {
+        "title": "《空洞骑士：丝之歌》DLC「Sea of Sorrow」上线后紧急补丁：深渊尖叫变小声，钓鱼更容易",
+        "summary": "Team Cherry 在上周 DLC 发布后很快推出补丁：降低海底区域深渊尖叫的音量；退回主菜单后钓鱼概率会正确重置，下一次也更容易钓到和上次不同的虫子。这是几个月来第一个较大的补丁。",
+        "url": "https://www.gamesradar.com/games/action/hollow-knight-silksong-patched-immediately-after-sea-of-sorrow-dlc-release-making-the-screaming-quieter-and-the-fishing-easier/",
+        "source": "GamesRadar+",
+        "date": "12-14"
+      },
+      {
+        "title": "新作公布带火老作：《装甲核心 6》Steam 在线人数翻了三倍",
+        "summary": "FromSoftware 在 TGA 公布 2027 年的新作《装甲核心：Prisoner's Vigil》后，据 SteamDB，《装甲核心 6：境界天火》在线从约 1100 人涨到 12 月 7 日峰值 4619 人。游戏目前在 Steam 打五折，29.99 美元。",
+        "url": "https://www.gamesradar.com/games/action/armored-core-6-player-count-triples-on-steam-as-fromsoftware-announces-new-game-prisoners-vigil-and-offers-a-50-percent-discount-too/",
+        "source": "GamesRadar+",
+        "date": "12-14"
+      },
+      {
+        "title": "《半条命 2》设定集《Raising the Bar》绝版 20 多年后重印，G 胖写新序",
+        "summary": "Valve 在 Bluesky 宣布，《半条命 2》幕后设定集将于 2027 年 6 月 15 日重新上市，新增《第一章》《第二章》和未完成的《第三章》相关内容，换上橙色新封面，并有 Gabe Newell 新写的序言。文章说精装 60 美元，经 Dark Horse 预订，目前只限美国。",
+        "url": "https://www.pcgamer.com/games/fps/half-life-2-history-book-raising-the-bar-is-returning-to-print-in-2027-with-a-new-forward-by-gabe-newell/",
+        "source": "PC Gamer",
+        "date": "12-14",
+        "image": "https://cdn.mos.cms.futurecdn.net/VrZsFJMgUJrMXFZLYZmGCQ-1920-80.jpg",
+        "image_alt": "Raising the Bar 新封面"
+      }
+    ],
+    "brief": [
+      {
+        "title": "老派射击《Dusk》近十年后要加合作模式",
+        "summary": "New Blood 2018 年的复古 FPS《Dusk》原本只有竞技场死斗。Steam 博客展示了战役合作和满是机器人的多人大厅，预告还出现链锯、头骨导弹等从敌人身上拿来的新武器。上线时间只写了「SOON」。",
+        "url": "https://www.pcgamer.com/games/fps/foundational-boomer-shooter-dusk-is-about-to-get-a-co-op-mode-after-almost-10-years/",
+        "source": "PC Gamer",
+        "date": "12-14",
+        "image": "https://cdn.mos.cms.futurecdn.net/ercGzGYVkTfjehgYt5ZRPT-1920-80.jpg",
+        "image_alt": "Dusk"
+      },
+      {
+        "title": "转型 Web3 后，《恐龙战队：网格之战》开发商 nWay 关门",
+        "summary": "CEO Steve Kuroki 在 LinkedIn 宣布成立 15 年的 nWay 关闭，《恐龙战队：传奇之战》和《恐龙战队：网格之战》的在线服务将于年底停止。nWay 2020 年被 Animoca Brands 收购后转做 NFT 和边玩边赚游戏。",
+        "url": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
+        "source": "PC Gamer",
+        "date": "12-14",
+        "image": "https://cdn.mos.cms.futurecdn.net/gPHmnukusrWZfqPT2WnCxZ-1920-80.jpg",
+        "image_alt": "恐龙战队：网格之战"
+      },
+      {
+        "title": "《堕落之主 2》还没发售，已计划 2028 年推出 DLC",
+        "summary": "Hexworks 公布资料片计划：2028 年推出，加入新区域和新 Boss、敌人、任务、装备。终极版含资料片和两个额外职业，只比豪华版贵 10 美元。本体 11 月已从 2026 年底延期到 2027 年 4 月 29 日。",
+        "url": "https://www.gamesradar.com/games/action-rpg/soulslike-sequel-lords-of-the-fallen-2-is-already-planning-dlc-for-2028-with-new-bosses-enemies-quests-and-equipment/",
+        "source": "GamesRadar+",
+        "date": "12-14"
+      },
+      {
+        "title": "《Spyro: A Realm Beyond》开发组：完全没用生成式 AI",
+        "summary": "Toys for Bob 副创意总监 Lou Studdert 接受采访时说，这款近 20 年来第一部全新 Spyro 没有在任何环节使用生成式 AI；美术总监称团队是「一群热爱 Spyro 的手艺人」。本作首次采用开放世界和体力制飞行。",
+        "url": "https://www.gamesradar.com/games/platformer/spyro-a-realm-beyond-was-made-completely-without-ai-were-a-bunch-of-craftspeople/",
+        "source": "GamesRadar+",
+        "date": "12-14"
+      },
+      {
+        "title": "《装甲核心：Prisoner's Vigil》以单人为核心，双人合作只是附加",
+        "summary": "制作人 Yasunori Ogura 接受 Fami通采访时说，新作围绕「扎实的单人体验」设计，支持跨平台的「驾驶员 + 僚机」双人合作只是附加。导演说任务和选项比《装甲核心 6》多，流程长度相近；剧情、角色和主角全新，不需要玩过前作。2027 年发售。",
+        "url": "https://www.gamesradar.com/games/action/armored-core-prisoners-vigil-designed-around-its-robust-single-player-experience-producer-says-fromsoftwares-new-approach-to-co-op-is-just-a-bonus/",
+        "source": "GamesRadar+",
+        "date": "12-14"
+      },
+      {
+        "title": "《巫师 4》不能操控杰洛特，CDPR 想让他「恰到好处」地回归",
+        "summary": "制作总监 Gosia Mitręga 说杰洛特的故事某种程度上已经结束，《巫师 4》是希里的新故事；过场总监说杰洛特在希里的故事里不是可操控角色，玩家会和他相处多久现在还不好说。杰洛特在即将推出的《巫师 3》资料片「Songs of the Past」里仍可操控。",
+        "url": "https://www.gamesradar.com/games/the-witcher/no-the-witcher-4-doesnt-let-you-play-as-geralt-because-cd-projekt-red-wanted-his-comeback-to-be-just-right/",
+        "source": "GamesRadar+",
+        "date": "12-14"
+      },
+      {
+        "title": "《巫师 4》希里演员：自己也在和「冒名顶替综合征」较劲，这和希里成为猎魔人的路很契合",
+        "summary": "Ciara Berkeley 在采访中这样说。CDPR 叙事总监 Philipp Weber 说《巫师 4》讲的是希里「作为猎魔人找到自我」，她的选择面比杰洛特更宽；由 Travis Fimmel 饰演的猎魔人同伴 Zayin 关联游戏的一条主要副主题。",
+        "url": "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher/",
+        "source": "PC Gamer",
+        "date": "12-14",
+        "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
+        "image_alt": "巫师 4 希里"
+      },
+      {
+        "title": "男版薛帕德配音 Mark Meer 力挺「拯救质量效应」运动",
+        "summary": "BioWare 在 EA 旗下关闭后，Mark Meer 在 Reddit AMA 中说看到粉丝为 #SaveMassEffect 团结起来「很鼓舞人心」，会继续支持。文章提到相关请愿已近 20 万签名，BioWare 联合创始人 Trent Oster 认为 CDPR 会是这个系列的好归宿。",
+        "url": "https://www.gamesradar.com/games/mass-effect/mass-effects-male-commander-shepard-says-in-the-face-of-biowares-closure-its-been-wonderful-to-watch-mass-effect-fans-coming-together-for-save-mass-effect/",
+        "source": "GamesRadar+",
+        "date": "12-14"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "OpenAI 推出 Skydive：ChatGPT 看着实时画面直接操作电脑",
+        "summary": "用户用语音或文字下指令，ChatGPT 就能实时移动鼠标、点击、打字、切换应用，用户可随时接管或改方向。它直接读取桌面的实时视频流而不是一张张截图，OpenAI 称比之前的电脑操作功能快 10 倍以上，OSWorld 2.1 上一个任务从 11 分钟缩到约 2 分钟。现已在 macOS 版 ChatGPT 桌面应用上线，面向 Business Premium 用户和欧洲经济区、瑞士、英国以外的 Pro 用户，Windows 版随后推出；用量计入每周额度。OpenAI 说不保存截图、视频和麦克风音频。",
+        "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+        "source": "The Decoder",
+        "date": "12-14",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive-1200x678.png",
+        "image_alt": "OpenAI Skydive"
+      },
+      {
+        "title": "Google 推出 Gemini 智能体和 Gemini 4 Live，助手开始自己跑后台任务",
+        "summary": "Gemini 应用新增「Agent」页，先在美国、加拿大、澳大利亚、韩国的安卓、iOS、macOS、Windows 和网页上线，明年初扩展更多国家。它把提问、计划和后台任务放进一个持续对话，能根据邮箱和日历写每日晨报，可连接 Gmail、日历、云端硬盘、相册和已保存的登录信息；后台网页任务在隔离虚拟机里运行，发消息、付款等关键步骤需用户确认。Gemini 4 Live 语音视频模式同步在全球推出，支持 70 多种语言，通话结束后后台任务还能继续。",
+        "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+        "source": "The Decoder",
+        "date": "12-14",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
+        "image_alt": "Gemini 智能体"
+      },
+      {
+        "title": "ChatGPT 取消「聊天 / 工作」分栏，智能体功能并入普通对话",
+        "summary": "新对话默认用 Instant 模式，遇到复杂任务会自动或建议切换到更高推理档位，可在设置里关掉「自动更高智能」。Plus、Pro、Business 方案里 ChatGPT 和 Codex 改为共用一份 token 额度；纯文本 Instant 对话不限量，高推理、语音、生图等消耗共享额度。Plus、Pro、Business 全球推送，企业版几周内跟进。",
+        "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+        "source": "The Decoder",
+        "date": "12-14",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
+        "image_alt": "ChatGPT"
+      },
+      {
+        "title": "DeepSeek 更新 V4.1-Flash-1214：支持并行工具调用，电脑操作更强",
+        "summary": "新版本可同时调用多个工具，减少步骤和等待，输出总长度和上一版相当；网页、App 和 API 已上线，权重以 MIT 协议发在 Hugging Face 和魔搭。DeepSeek 称长程电脑操作明显进步，OSWorld V2.1 从 74.9 提到 83.3，但仍落后于顶级闭源模型。API 模型名改为 deepseek-flash，旧名称自动指向新模型，价格不变。",
+        "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+        "source": "The Decoder",
+        "date": "12-14",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/06/deepseek_red_whale.png",
+        "image_alt": "DeepSeek"
+      }
+    ],
+    "notable": [
+      {
+        "title": "字节 Seed3D 3.0：生成 4K 几何、8K 贴图的 3D 模型",
+        "summary": "可在五档精细度间选择，从初版设计到可直接 3D 打印；支持 1 到 6 张参考图控制形状和配色。复杂物体会拆成可单独编辑、表面封闭的部件，便于给机器人仿真加质量、摩擦和关节。字节称在 120 名专业人士参与的内部测试里几何和贴图都领先，可在即梦平台试用；人脸、小字和低多边形模型仍是弱项。",
+        "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+        "source": "The Decoder",
+        "date": "12-14",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/bytedance_logo.png",
+        "image_alt": "字节跳动"
+      },
+      {
+        "title": "密码学家：禁止 AI 做密码学研究可能反伤网络安全",
+        "summary": "AI 模型发现常用加密算法的漏洞后，OpenAI 和 Anthropic 在美国政府压力下封锁了相关功能；Anthropic 修改条款，禁止用 Claude 开发破解常用加密的新方法，连其网络安全验证计划里的研究者也不例外。NSA 12 月 2 日以未公开的 AI 发现为由呼吁转向后量子密码。密码学家 Paul Grubbs 认为过滤器妨碍了侧信道、填充预言攻击等正当研究，可能演变成政府独占知识的「加密战争」。",
+        "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+        "source": "The Decoder",
+        "date": "12-14",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/cryptography_research_risk.jpg",
+        "image_alt": "密码学"
+      },
+      {
+        "title": "韩国推出政府背书的免费 AI 服务，对标 ChatGPT",
+        "summary": "韩国科学部联合 SK 电讯、KT 和 Kakao 推出「AI for All」，只用国产模型，周二起通过 App、网站、电话、短信、聊天软件和电视提供，可帮忙订位、预约、申请公共福利。部长称性能接近付费海外服务的九成，但没说怎么测的；Artificial Analysis 给底层模型的智能指数只有 8 到 11 分。政府计划 2027 年投入约 1.89 亿美元，主要买算力，12 月 15 日至 30 日公开测试。",
+        "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+        "source": "The Decoder",
+        "date": "12-14",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities.png",
+        "image_alt": "AI 能力"
+      },
+      {
+        "title": "据报道，Meta 秘密扫描书籍项目一度买空市面上的新扫描仪",
+        "summary": "据报道，新解封的法庭文件显示，Meta 的「Project Vellum」计划扫描多达 2000 万本书来训练模型，内部备忘录称 Meta 和承包商买下或预订了两个月内全部新扫描仪，最想要的书列在「金名单」上。起诉 Meta 的出版商称密封证据显示扎克伯格参与其中。Meta、亚马逊和 Anthropic 都会切掉书脊、销毁原书；美国地方法院在 Anthropic 案中裁定这种做法属合理使用，但用盗版书可能违法。",
+        "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+        "source": "The Decoder",
+        "date": "12-14",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/meta_logo-2.png",
+        "image_alt": "Meta"
+      },
+      {
+        "title": "用电子游戏当诱饵，能拖慢自主 AI 黑客，但新模型已学会绕过",
+        "summary": "安全公司 Tracebit 在有漏洞的 AWS 环境里放了俄罗斯方块、青蛙过河、NetHack 等游戏，通关奖励是一把一用就报警的假密钥。一个打不过的 NetHack 关卡让七个受测模型完成的攻击目标少了 21%，耗时延长 2.7 倍、成本翻倍。差异很大：Kimi K3、GLM 5.3 玩了很久，GPT-6 Astra 几乎不受干扰，Claude Opus 5 有时直接跳过游戏、用账号权限 30 秒拿到密钥。",
+        "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+        "source": "The Decoder",
+        "date": "12-14",
+        "image": "https://the-decoder.com/wp-content/uploads/2025/05/gameboy_retro_vibes_neural_Network.png",
+        "image_alt": "复古游戏机"
+      },
+      {
+        "title": "据报道，上海 AI 产业发展过快，党内调查波及多家头部公司",
+        "summary": "据报道，上海市委书记陈吉宁因腐败调查被免职后，调查人员开始约谈上海头部 AI 公司高管。陈吉宁主张对外资风投开放、与西方交流、加快 IPO，与北京的自主可控路线冲突；知情人士称高层担心上海 AI 产业增长太快、难以掌控。MiniMax、阶跃星辰、沐曦、壁仞等受影响，外界担心重演 2020 年起对互联网公司的整顿。",
+        "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+        "source": "The Decoder",
+        "date": "12-14",
+        "image": "https://the-decoder.com/wp-content/uploads/2024/08/china_ai_chip.png",
+        "image_alt": "AI 芯片"
+      }
+    ],
+    "brief": [
+      {
+        "title": "AI 维京「垃圾内容」走红背后：极端主义借机扩散",
+        "summary": "AI 生成的维京音乐和视频在网上大量流传，AI 虚拟歌手 Bjorn Bonebreaker 在 Spotify 月听众超 85 万、TikTok 粉丝约 50 万。弗吉尼亚理工历史学家 Matthew Gabriele 指出维京形象长期被白人至上主义者挪用；耶鲁学者 Claire Aubin 说生成式工具让极端主义历史内容更容易制作，而这类 AI「历史第一视角」视频错误百出。",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "source": "TechCrunch",
+        "date": "12-13",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800",
+        "image_alt": "维京形象"
+      },
+      {
+        "title": "据报道，苹果 2027 年产品线以 Siri 为核心：智能眼镜和一大堆 iPhone",
+        "summary": "据报道，iPhone 20 周年的 2027 年，苹果年初推出 iPhone 18 / 18e，之后有 Air 2，秋季是 20 Pro、Pro Max 和 Duo 2；首款智能眼镜可能在 WWDC 2027 亮相，还有 M7 芯片和带机械臂的 HomeView。贯穿全线的是 Siri，苹果会用新服务器提升 Apple Intelligence。",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "source": "TechCrunch",
+        "date": "12-13",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+        "image_alt": "iPhone"
+      }
+    ]
+  }
+}
