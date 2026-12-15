@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-16",
+  "updated": "2026-12-15T23:55:56Z",
+  "games": {
+    "important": [
+      {
+        "title": "《幻兽帕鲁》1.1 更新上线：所有塔主都能收为伙伴",
+        "summary": "这是 1.0 之后第一个大更新。每个塔主都能招募为伙伴，并配有讲背景故事的支线任务；Panthalus 和世界树 Boss 新增极限难度。基地管理也改进了：生产队列、箱子筛选，体力消耗更少。等级上限没有提高。Steam 正打七折，约 21 美元。",
+        "url": "https://www.pcgamer.com/games/survival-crafting/palworld-1-1-brings-better-base-management-and-lets-you-recruit-every-tower-boss-as-a-companion-weve-focused-on-adding-things-youve-been-asking-us-for/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/24r4BTYCLdGxDczr9WaHk7-1920-80.png",
+        "image_alt": "幻兽帕鲁"
+      },
+      {
+        "title": "Xbox PC 应用用 Rust 重写：启动最快 1.7 秒，内存少约七成",
+        "summary": "这是 Xbox Labs 的第一个项目。微软称新版初次加载最多快 60%，最快 1.7 秒打开，内存占用约降低 70%。预览版先通过 Xbox Insiders 推送。Xbox Labs 由 CEO Asha Sharma 在 10 月宣布成立。",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/WC6bGUCypPXHqMYFTQMMSk-935-80.jpg",
+        "image_alt": "Xbox PC 应用"
+      },
+      {
+        "title": "多代 AMD Radeon 显卡有 VBIOS 漏洞，RX 5000/6000 不会修",
+        "summary": "AMD 发布安全公告 AMD-SB-6023 和 6017，最严重的是 CVE-2023-20502，德国联邦信息安全办公室 BSI 也发了提醒。RX 7000 系列可通过 AMD 固件更新工具或板卡厂商修复，RX 5000 和 6000 系列不在修复范围内。",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/generations-of-amd-radeon-gpus-have-a-potentially-nasty-vbios-vulnerability-but-only-a-handful-of-cards-will-actually-get-a-fix-for-it/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/38YqKkKHAmFZjatvidM5rD-1920-80.jpg",
+        "image_alt": "AMD Radeon 显卡"
+      },
+      {
+        "title": "《全面战争：战锤 3》攻城战大改：城门会反击，鼠人能爬墙",
+        "summary": "随 2 月的 9.1 更新上线。云梯改为战前建造；城门自带塔楼火力；Skaven 和蜥蜴人 Skink 等单位能直接爬墙，灵体单位可以穿墙。不喜欢的玩家可以开关切回旧系统。",
+        "url": "https://www.pcgamer.com/games/strategy/total-war-warhammers-new-siege-rework-includes-gates-that-fight-back-rats-climbing-walls-and-ghost-units-ignoring-them-entirely/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/hLGhVMbjD5fg9bHiZ6Xjhb-2560-80.jpg",
+        "image_alt": "全面战争：战锤 3"
+      },
+      {
+        "title": "《Splitgate 2》开发商复盘：曾认真考虑关掉公司",
+        "summary": "1047 Games 创始人说，游戏在 Steam 上峰值只有约 2300 人，团队从约 90 人裁到 25 人。匹配模式将在 2027 年 1 月底回归，Empulse 将于 2027 年 3 月 16 日转为免费。他们说以后的游戏不再做长线运营。",
+        "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/dzJKLFTFmMGxzUcBukbegk-1920-80.jpg",
+        "image_alt": "Splitgate 2"
+      }
+    ],
+    "notable": [
+      {
+        "title": "《魔兽世界》放慢更新节奏，12.2 推迟到 2 月中",
+        "summary": "接连几个补丁问题不断，最近一次甚至删掉了玩家的界面设置和宏，只好回滚。12.2「月蚀」从 1 月底推到 2 月中，大概是 2 月 16 日。游戏总监 Ion Hazzikostas 说，质量出问题时，更新再多再快也没意义。",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/irLNNbGC9mEpQToqm3vq8T-1920-80.png",
+        "image_alt": "魔兽世界"
+      },
+      {
+        "title": "《全面战争：战锤 40K》首次展示灵族对战兽人，加兹库尔登场",
+        "summary": "年终直播里放出的是 pre-alpha 画面。灵族有守护者、嚎叫女妖、黑暗收割者、幽魂领主和凯恩化身，并能用网道之门调兵；兽人军阀加兹库尔·萨拉卡首次亮相，技能能把兽人直接投放到战场。仍没有发售日期，明年的直播会展示更多。",
+        "url": "https://www.pcgamer.com/games/strategy/total-war-warhammer-40k-gives-us-our-first-look-at-the-aeldari-and-orks-going-toe-to-toe-including-ghazghkull-thraka/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/8JbDZpsMvX9dN4oJG2MQ7o-2560-80.png",
+        "image_alt": "全面战争：战锤 40K"
+      },
+      {
+        "title": "《星球大战：旧共和国武士》重制版：完全不用生成式 AI，写代码也不用",
+        "summary": "游戏总监 Zorkić 接受采访时说，开发中不用任何生成式 AI，连写代码都不用；Saber 也确认了这一点。Saber 希望在 2028 年推出这款重制版。",
+        "url": "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/UgNdqrHHaQFpUomriSWTAN-1920-80.jpg",
+        "image_alt": "旧共和国武士重制版"
+      },
+      {
+        "title": "《吸血鬼幸存者》公布「最终更新」：与《泰拉瑞亚》联动",
+        "summary": "联动 DLC 将于 2027 年 2 月推出，预告称有 30 多个新角色、80 多种武器和进化、15 首曲子和新 Boss。之后还有 Pyroclasm 补丁、一个非联动 DLC 和 Final Flight 补丁，开发商希望在 2027 年底前做完。价格未公布。",
+        "url": "https://www.gamesradar.com/games/roguelike/vampire-survivors-announces-final-update-a-terraria-expansion-so-expect-at-least-3-more-final-updates-ideally-by-the-end-of-2027/",
+        "source": "GamesRadar+",
+        "date": "12-15"
+      },
+      {
+        "title": "微软承认：Win11 任务管理器可能一直把 CPU 频率显示错",
+        "summary": "自 KB5132265 更新起，任务管理器显示的 CPU 速度可能卡在基础频率不动，影响 Windows 11 24H2 到 26H2。暂时没有修复，临时办法是卸载这个更新。",
+        "url": "https://www.pcgamer.com/hardware/task-manager-might-have-been-telling-you-the-wrong-cpu-speeds-since-last-month-according-to-ms/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/sM9ZgtUVQf9UdK3jNxtbAA-1920-80.jpg",
+        "image_alt": "任务管理器"
+      },
+      {
+        "title": "据报道 Legion Go 第二代将用英特尔 Arc G3 Extreme",
+        "summary": "据报道，联想新款 Legion Go 会在 CES 2027 亮相，采用 8.8 英寸 OLED 屏和英特尔顶级移动芯片 Arc G3 Extreme。PC Gamer 自己的测试里，G3 Extreme 比 Z2 Extreme 快 30% 到 50%，但价格可能是个大问题。",
+        "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/Mtd9KE9GGKAYgcADYHEt2L-1920-80.jpg",
+        "image_alt": "联想 Legion Go"
+      }
+    ],
+    "brief": [
+      {
+        "title": "Steam 年度回顾上线，今年首次统计完成的成就",
+        "summary": "今年的 Steam Replay 会显示手柄和键鼠的使用比例、游戏类型雷达图，并首次列出你全部完成的成就组。",
+        "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/cJ5UsnAyeCLjdYB4U2CWYb-2560-80.jpg",
+        "image_alt": "Steam 年度回顾"
+      },
+      {
+        "title": "《深海迷航 2》抢先体验两个月卖出 500 万份",
+        "summary": "创意总监 Anthony Gallegos 透露，他为抢先体验发售不顺准备过一套提前收尾剧情的备用方案。他还说之后的更新会保留存档。",
+        "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/5b3tAQ7Y2TBiUrXt2shrnJ-1920-80.jpg",
+        "image_alt": "深海迷航 2"
+      },
+      {
+        "title": "《漫威争锋》封禁一批故意掉分的账号",
+        "summary": "网易 12 月 14 日发公告，封禁了多个故意输掉比赛压分的账号，并说检测机制已加强，加入了人工复核。",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/3GZ2XXkGAKsH5XsbcbMGLi-1920-80.png",
+        "image_alt": "漫威争锋"
+      },
+      {
+        "title": "分析师预测微软 2027 年开始筹划拆分 Xbox",
+        "summary": "Alinea Analytics 的 Rhys Elliott 在自己的年度预测里说，微软明年会开始把 Xbox 当发行商而不是主机业务来做，真正拆分最早也要 2028 年。他自己也说这很投机。Xbox CEO Asha Sharma 此前说过 Xbox 不卖。",
+        "url": "https://www.gamesradar.com/games/analyst-predicts-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027/",
+        "source": "GamesRadar+",
+        "date": "12-15"
+      },
+      {
+        "title": "《英雄无敌：上古纪元》开发商：策略游戏的周期又来了",
+        "summary": "Unfrozen CEO Denis Fedorov 说，《博德之门 3》和《光与影：33 号远征队》带火了 RPG，策略游戏正在迎来同样的周期。游戏目前在 Steam 抢先体验，他说表现超出预期。",
+        "url": "https://www.gamesradar.com/games/strategy/after-baldurs-gate-3-and-clair-obscur-spiked-rpg-interest-heroes-of-might-and-magic-olden-era-lead-thinks-the-same-thing-is-happening-with-strategy-games-the-cycle-begins-anew/",
+        "source": "GamesRadar+",
+        "date": "12-15"
+      },
+      {
+        "title": "《丝之歌》玩家从文件里挖出线索，猜下个 DLC 主角是钢铁刺客",
+        "summary": "维基团队在项目设置里发现新增了「steel」字样，玩家推测下个 DLC 会围绕 2018 年就公布过的钢铁刺客 Sharpe。Team Cherry 联合创始人 Ari Gibson 去年说过想把 Sharpe 加回来，但官方没有确认。",
+        "url": "https://www.gamesradar.com/games/action/hollow-knight-silksong-sleuths-think-theyve-already-found-what-the-next-dlc-is-about-and-team-cherry-may-have-given-us-our-first-hint-over-a-year-ago/",
+        "source": "GamesRadar+",
+        "date": "12-15"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "Anthropic 再次拒绝英国议会索要未删节的 AI 安全报告",
+        "summary": "议会想看 METR 那份报告的完整版，Anthropic 连保密审阅也拒绝了。它在 12 月 11 日致委员会主席 Liam Byrne 的信里说，被删内容可能帮其他 AI 公司加快进度，带来安全和商业风险，愿改为提供保密简报。METR 11 月发现 Anthropic 的研发速度几乎翻倍，可能在 7 月就越过了它自己设定的预警线；METR 说被删的正是最关键的发现。",
+        "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+        "source": "The Decoder",
+        "date": "12-15",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png",
+        "image_alt": "Anthropic 与英国议会"
+      },
+      {
+        "title": "据报道英伟达暂停向中国发货四款合规 AI 芯片",
+        "summary": "据报道，暂停的包括 L20、RTX Pro 5000 和 RTX Pro 6000D，这些芯片本身符合美国出口规定；原定 12 月出货的新款 RTX Pro 5500 也取消了。字节、阿里、腾讯此前订了 300 多万张，价值超过 350 亿美元。暂停原因和时长都没说，背景是美国两党正在调查英伟达和黄仁勋。",
+        "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+        "source": "The Decoder",
+        "date": "12-15",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/11/nvidia_logo_glitch.png",
+        "image_alt": "英伟达"
+      },
+      {
+        "title": "Claude 企业版上线自动选模型：在 Haiku、Sonnet、Opus 间切换",
+        "summary": "新的「Auto」选项目前是测试版，会根据第一条消息决定用哪个模型和多少推理强度：简单任务给 Haiku 5.5，日常工作给 Sonnet 5.5，多步骤或高风险任务给 Opus 5.5。需管理员开启，开启后成为默认，用户仍可手动换。Anthropic 测试里总花费大致不变。零数据保留、HIPAA 等配置的组织暂不能用。",
+        "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+        "source": "The Decoder",
+        "date": "12-15",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_claude-2.png",
+        "image_alt": "Claude"
+      },
+      {
+        "title": "DeepSeek 新模型在黑客能力测试里排第一，单价也最低",
+        "summary": "开源权重的 DeepSeek V4.1 Flash 1214 在 Blackbox Arena 的 20 个配置里排名第一：100 个任务解出 37 个，其中 28 个一次成功，每个解法成本 1.08 美元，是榜上最低。它排在 Claude Opus 5 和亚马逊 Ergo 1.0 之前，而且没有以安全为由拒绝过任何请求。作者认为攻击方可能比防守方更先受益。",
+        "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+        "source": "The Decoder",
+        "date": "12-15",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber-1200x678.png",
+        "image_alt": "DeepSeek"
+      }
+    ],
+    "notable": [
+      {
+        "title": "Gemini Mac 版免费用户也能让 AI 在后台操作电脑",
+        "summary": "Gemini 的 Computer Use 现在可以在后台跑任务，比如填网页表单、比较运费、修图，不占用你的屏幕和鼠标。目前只有英文，限美国、印度、日本、韩国。同时上线的还有 Apple 邮件、备忘录、日历等集成，以及 Windows 上用 Alt+G 打开的迷你聊天窗。",
+        "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+        "source": "The Decoder",
+        "date": "12-15",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+        "image_alt": "Gemini"
+      },
+      {
+        "title": "可灵 4.5 预览版：一次生成最长 45 秒视频",
+        "summary": "所有订阅用户现在可在网页和桌面端使用，手机端稍后。支持 3 到 45 秒的文生和图生视频，提示词最长 16000 token，带立体声音乐、音效和多语言对口型台词。可先用 480p 草稿试，再出 1080p 成片；按秒计费，480p 每秒 0.014 美元起，1080p 每秒 0.072 美元起，发布周最多五折。",
+        "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+        "source": "The Decoder",
+        "date": "12-15",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/klingai.png",
+        "image_alt": "可灵 AI"
+      },
+      {
+        "title": "OpenAI 报告：企业用 AI 越来越多，但头部公司甩得更远",
+        "summary": "据 OpenAI 自己的企业数据，普通公司 2026 年的 AI 用量翻了一倍多，但头部 10% 公司每个活跃用户的输出量是中游的 8.1 倍，5 月时还是 4.9 倍。智能体在企业 AI 输出中的占比半年内从 38% 涨到 76%。文章提醒，OpenAI 有动机把差距讲大。",
+        "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+        "source": "The Decoder",
+        "date": "12-15",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+        "image_alt": "OpenAI"
+      },
+      {
+        "title": "Perplexity 新一轮融资估值 350 亿美元，英伟达参投",
+        "summary": "CEO Aravind Srinivas 在 LinkedIn 宣布，融资额没有公开；上一轮是 2025 年 9 月以 200 亿美元估值融 2 亿美元。他说企业业务已占收入 48%，今年处理的 token 超过 1 千万亿，其中 74% 来自智能体任务。",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "source": "TechCrunch",
+        "date": "12-14",
+        "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
+        "image_alt": "Perplexity"
+      },
+      {
+        "title": "甲骨文称 AI 基建资金已全部到位，直到 2030 财年",
+        "summary": "甲骨文发布第二财季财报：营收增 38% 至 221 亿美元，高于预期；但当季自由现金流为负 244 亿美元，未履约合同额 6380 亿美元也低于分析师预期。公司说 2027 到 2030 财年的投资已全部有钱（不含旧债再融资），得州阿比林的吉瓦级数据中心园区已提前完工。",
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+        "source": "TechCrunch",
+        "date": "12-15",
+        "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
+        "image_alt": "甲骨文"
+      }
+    ],
+    "brief": [
+      {
+        "title": "Claude 手机应用能用一句话生成桌面小组件",
+        "summary": "iPhone、iPad 和 Android 都支持：描述你想要什么，Claude 就做出一个小组件，可连接一个应用或指定网站，内容通常每 15 到 60 分钟刷新。每个小组件每台设备每天 30 次请求，计入套餐用量。测试版需要 iOS 26.4 或 Android 12 以上，以及付费订阅。",
+        "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+        "source": "The Decoder",
+        "date": "12-15",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+        "image_alt": "Claude"
+      },
+      {
+        "title": "Perplexity：强模型带便宜模型，比自动路由更好更省",
+        "summary": "Perplexity 在 158 个智能体任务上测试：Gemini 4 Neon 主导、把子任务交给 DeepSeek V4.1 Flash，得分 53.1%，每任务 3.32 美元；两个自动路由器只有约 41%，成本 7 美元左右；Gemini 单干 53%，6.32 美元。反过来让便宜模型主导，分数掉到 33.5%。每种配置只跑了一次，而且 Perplexity 自己就卖路由产品。",
+        "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+        "source": "The Decoder",
+        "date": "12-15",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/11/perplexity.png",
+        "image_alt": "Perplexity"
+      },
+      {
+        "title": "维基百科硬件开支一年翻三倍，爬虫流量也在加压",
+        "summary": "维基媒体基金会说，硬件开支以前每年约 400 到 500 万美元，本财年预计约 1300 万美元，主要因为内存、存储和处理器涨价，机器人和爬虫流量也在消耗资源，虽然已经过滤，仍会周期性暴涨。基金会将把更多预算转向基础设施。",
+        "url": "https://www.pcgamer.com/hardware/wikipedias-hardware-costs-tripled-this-year-with-no-sign-of-easing-in-the-near-future-as-costly-bot-and-scraper-traffic-hit/",
+        "source": "PC Gamer",
+        "date": "12-15",
+        "image": "https://cdn.mos.cms.futurecdn.net/BAWeoLkBMndbdruzsVi7RT-2560-80.jpg",
+        "image_alt": "维基百科"
+      },
+      {
+        "title": "苹果推迟 Siri Recap 和 Live Rewind，不随 iOS 27.3 上线",
+        "summary": "这两个功能用 Apple Watch 转写现场音频，Recap 总结要点和待办，Live Rewind 能回看刚才说了什么。苹果说还要继续打磨，目前仍只在开发者和公测版里。正在推送的 iOS 27.3 让 Siri AI 更好地配合应用，并新增繁体中文等四种语言。",
+        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+        "source": "TechCrunch",
+        "date": "12-14",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800",
+        "image_alt": "Siri"
+      }
+    ]
+  }
+}
