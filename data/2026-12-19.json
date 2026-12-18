@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-19",
+  "updated": "2026-12-18T23:53:19Z",
+  "games": {
+    "important": [
+      {
+        "title": "《007 初露锋芒》确定出续作，仍由 IO Interactive 开发",
+        "summary": "IOI 和亚马逊米高梅影业在 Steam 公告里确认续作已在开发，IOI 自己开发和发行。官方说续作会在一代基础上扩展全球冒险的电影式剧情、角色、大场面动作戏和道具玩法，没有公布平台和时间。一代原声入围 2027 年格莱美游戏配乐奖，还进了 BAFTA 游戏奖 10 个奖项的长名单。公告目前只有英文。",
+        "url": "https://store.steampowered.com/news/app/3768760/view/519766412986872212?l=schinese",
+        "source": "Steam / 007 初露锋芒",
+        "date": "12-18",
+        "tag": "你在玩"
+      },
+      {
+        "title": "Epic 商店上架三天就下架《幻兽帕鲁》，《堡垒之夜》联动也取消",
+        "summary": "《幻兽帕鲁》12 月 15 日登陆 Epic，买家本应在 17 日拿到免费的联动服装和表情。Epic 在 X 上说「我们这边搞砸了」，没法按承诺发放，会给已购玩家退款并赠送游戏，但没说是技术还是商务问题。商店页现在显示「即将推出」。",
+        "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+        "source": "PC Gamer",
+        "date": "12-18",
+        "image": "https://cdn.mos.cms.futurecdn.net/ZrV4Hm6F2BXLbVX54J3eTh-1920-80.jpg",
+        "image_alt": "幻兽帕鲁"
+      },
+      {
+        "title": "Konami 日本网店遭入侵，约 224 万账号信息可能外泄",
+        "summary": "Konami 已关闭网店调查。可能泄露的有 2003 年 7 月到今年 12 月 16 日注册账号的姓名、地址、邮箱、电话、生日、购买记录和用户名，据称不含信用卡信息和密码。部分 PC 游戏和 DLC 的数字兑换码也可能外泄，包括已经卖出的。消息据 Automaton 翻译的 Konami 公告。",
+        "url": "https://www.gamesradar.com/games/konami-shuts-online-store-down-as-the-metal-gear-and-silent-hill-maker-investigates-security-breach-potentially-leaking-pc-games-and-over-2-million-accounts-in-japan/",
+        "source": "GamesRadar+",
+        "date": "12-18"
+      },
+      {
+        "title": "Steam 不允许第三方活动顶替被取消的新品节",
+        "summary": "Valve 几周前取消了 2 月的 Steam 新品节，现在调整第三方活动规则：以试玩为主的活动一律不收，理由是会撞上导致新品节取消的同一个「版本审核流程和积压」。Valve 没说积压从何而来，PC Gamer 指出 SteamDB 显示今年 Steam 已上架近 3.5 万款游戏。",
+        "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+        "source": "PC Gamer",
+        "date": "12-18",
+        "image": "https://cdn.mos.cms.futurecdn.net/rb6dXdQqbw9PMGNwL5V5ha-2560-80.jpg",
+        "image_alt": "Steam"
+      },
+      {
+        "title": "《巫师 4》会加入全新怪物，老怪物也全部重做外观",
+        "summary": "游戏总监 Sebastian Kalemba 说，第二次天球交汇重塑了世界，所以会出现新怪物；水鬼等回归的怪物都「彻底换皮」。他还说希望玩家像真正的猎人，靠环境线索、声音、气味和猎魔感官预判威胁。",
+        "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
+        "source": "PC Gamer",
+        "date": "12-18",
+        "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
+        "image_alt": "巫师 4"
+      }
+    ],
+    "notable": [
+      {
+        "title": "疑似英特尔 Nova Lake-S 桌面芯片曝光，大半面积是缓存",
+        "summary": "一张流传的芯片照片显示，这款代号「BFC」的型号在计算模块底部多了约 144MB 的 L3 缓存，思路类似 AMD 的 X3D 处理器。图片来自爆料者 Jaykihn，逐块分析由 High Yield 完成，英特尔尚未公布。",
+        "url": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/",
+        "source": "PC Gamer",
+        "date": "12-18",
+        "image": "https://cdn.mos.cms.futurecdn.net/LnT9tbYmZsbNZDbixM2ecF-2560-80.jpg",
+        "image_alt": "英特尔芯片"
+      },
+      {
+        "title": "三个《命运》粉丝复刻项目在与 Bungie 会面后停工",
+        "summary": "把初代《命运》移植到 PC 的 Project Golden Age，以及想恢复《命运 2》红色战争战役的 Project Sunrise 和 Project Dawn 都停止开发。团队说这是自己的决定，不是迫于压力或法律威胁，出于对 Bungie 知识产权的尊重。此事最早由 GamesRadar+ 报道。",
+        "url": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
+        "source": "PC Gamer",
+        "date": "12-18",
+        "image": "https://cdn.mos.cms.futurecdn.net/bV3F7nx2W39gwhYQHBNvCi-1920-80.jpg",
+        "image_alt": "命运 2"
+      },
+      {
+        "title": "《神秘岛》创作者 Rand Miller 将从 Cyan 退休",
+        "summary": "据 Variety 报道，Cyan Worlds 联合创始人、《神秘岛》《Riven》的作者 Rand Miller 最后工作日是 1 月 1 日。之后由联合工作室负责人 Hannah Gamiel 任 CEO，Eric A. Anderson 任首席创意官。工作室下一款作品是代号「Mudfish」的神秘岛宇宙新作。",
+        "url": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
+        "source": "PC Gamer",
+        "date": "12-18",
+        "image": "https://cdn.mos.cms.futurecdn.net/huj3bmg98bbtawEbyaFioM-1920-80.jpg",
+        "image_alt": "神秘岛"
+      },
+      {
+        "title": "《吸血鬼幸存者》开发商突然上架 N64 风格派对游戏，本周末免费",
+        "summary": "poncle 在 Steam 上线《Vampire Party》，最多四人同玩。目前限时免费（100% 折扣），至少持续到本周末结束，原价 2 美元。",
+        "url": "https://www.gamesradar.com/games/fighting/vampire-survivors-dev-shadow-drops-an-n64-style-party-game-thats-free-through-the-weekend/",
+        "source": "GamesRadar+",
+        "date": "12-18"
+      },
+      {
+        "title": "今年口碑最好的银河城之一《Queen's Domain》卖出 50 万份",
+        "summary": "这款低保真风格的 RPG 由 Freshly Baked Games 的两个人开发，10 月底在 Steam 发售，开发者在 Steam 公告里宣布销量破 50 万。",
+        "url": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/",
+        "source": "PC Gamer",
+        "date": "12-18",
+        "image": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-2560-80.jpg",
+        "image_alt": "Queen's Domain"
+      },
+      {
+        "title": "《皇牌空战 8：Theve 之翼》在 Steam 推出免费试玩",
+        "summary": "试玩包含前四个任务，玩家率领 Joker 中队对抗中央尤吉亚联邦。正式版冬季特卖期间七折，标准版 49 美元，豪华版 63 美元。",
+        "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+        "source": "PC Gamer",
+        "date": "12-18",
+        "image": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-2560-80.png",
+        "image_alt": "皇牌空战 8"
+      }
+    ],
+    "brief": [
+      {
+        "title": "《流放之路 2》几小时内热修复「无敌流」",
+        "summary": "玩家把佣兵的「生命之水」（喝法力药水回血）和没有冷却的独特药剂「血之摇篮」搭在一起，几乎打不死。Grinding Gear Games 很快打补丁，把血之摇篮限制为每秒只能用一次。",
+        "url": "https://www.gamesradar.com/games/action-rpg/grinding-gear-games-smashes-path-of-exile-2-hotfix-button-within-hours-of-players-discovering-hilariously-simple-invincibility-build/",
+        "source": "GamesRadar+",
+        "date": "12-18"
+      },
+      {
+        "title": "《魔法门之英雄无敌：上古纪元》更新：四种新龙和经典地图",
+        "summary": "Unfrozen 的更新带回 Beltway 和 Tale of Two Lands 两张经典地图，加入新剧本「Ghost of the Past」、四种新龙和 12 件神话神器。",
+        "url": "https://www.gamesradar.com/games/strategy/heroes-of-might-and-magic-olden-eras-latest-update-adds-4-more-of-its-most-powerful-unit-type-classic-maps-new-cinematics-and-so-much-more/",
+        "source": "GamesRadar+",
+        "date": "12-18"
+      },
+      {
+        "title": "《光环》联合创作者 Marcus Lehto：动视似乎不想听懂光环的人的意见",
+        "summary": "他在回复粉丝时说，动视高层「似乎不想要那些懂光环核心的人帮忙」。动视前几天刚宣布由老将 CJ Cowan 回归主导下一部《光环》的故事。",
+        "url": "https://www.gamesradar.com/games/halo/halo-co-creator-worries-activision-does-not-seem-to-want-help-from-those-who-know-the-heart-and-soul-of-halo/",
+        "source": "GamesRadar+",
+        "date": "12-18"
+      },
+      {
+        "title": "有玩家在 Steam Deck 上给 Steam Deck 做浏览器，可画中画边看视频边玩",
+        "summary": "Caldweststudio 开发的 Browller 基于 Chromium，可以全程用手柄操作，还能把 YouTube 视频悬浮在游戏上。计划付费上架 Steam，价格未定，开发者承认部分代码用 AI 辅助编写。",
+        "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/",
+        "source": "PC Gamer",
+        "date": "12-18",
+        "image": "https://cdn.mos.cms.futurecdn.net/THJSoi9B2op3Sv7eyzD5So-1920-80.jpg",
+        "image_alt": "Steam Deck 浏览器"
+      },
+      {
+        "title": "日本政府计划成立组织打击游戏、动漫盗版",
+        "summary": "据《读卖新闻》报道，日本政府最快下个财年设立跨部门的「内容产业支援指挥中心」，打击游戏、动画、漫画、音乐和影视的盗版与侵权，覆盖海外。",
+        "url": "https://www.gamesradar.com/games/as-piracy-of-japanese-games-anime-and-manga-soars-government-reveals-plan-to-form-legal-operation-to-crack-down-on-digital-theft-globally/",
+        "source": "GamesRadar+",
+        "date": "12-18"
+      },
+      {
+        "title": "技嘉预告「超薄」Nova Lake 游戏本，CES 上发布",
+        "summary": "Aorus 系列新本搭载英特尔酷睿 Ultra 4 代（Nova Lake），在「Agentic in Action」发布会预热，1 月 CES 正式亮相，型号、价格和上市时间都未公布。",
+        "url": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
+        "source": "PC Gamer",
+        "date": "12-17",
+        "image": "https://cdn.mos.cms.futurecdn.net/pziH88Q2QG9gconcK6pgq3-1920-80.jpg",
+        "image_alt": "技嘉游戏本"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "谷歌发布 Gemini Helium：快速模型，智能指数追平 Claude Opus 5.5",
+        "summary": "价格每百万输入 token 1.5 美元、输出 7.5 美元，上下文 100 万，和 Gemini 4 Hydrogen 同价。最高推理档在 Artificial Analysis 智能指数 v5.1 上拿到 55 分，与 Claude Opus 5.5 持平，但每个任务成本约 3.8 美元，对方约 12 美元。已向全球开发者、企业和 Gemini 应用全体用户开放，AI Pro 和 Ultra 订阅用户在搜索 AI 模式里也能用。",
+        "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+        "source": "The Decoder",
+        "date": "12-18",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+        "image_alt": "Gemini Helium"
+      },
+      {
+        "title": "OpenAI 推出 GPT-Live-1.2，ChatGPT 能同时看、听、说",
+        "summary": "它成为 ChatGPT、Codex 和 Dots 里 Plus、Pro、Business、Enterprise 用户的默认语音模型，iOS 和安卓上可以开实时视频和共享屏幕。免费和 Go 用户用缩小版 GPT-Live-1.2 Quip；开发者可通过 API 使用，包括全双工视频。",
+        "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+        "source": "The Decoder",
+        "date": "12-18",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png",
+        "image_alt": "GPT-Live-1.2"
+      },
+      {
+        "title": "微软把抗量子加密截止日期从 2029 年提前到 2027 年底，理由是 AI 风险",
+        "summary": "微软说，近期发现 AI 可能找到现有加密的弱点，所以关键产品和服务要在 2027 年底前换成抗量子加密。它还加入 Linux 基金会的后量子密码联盟，1 月下旬公布更详细的时间表。",
+        "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+        "source": "The Decoder",
+        "date": "12-18",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking-1200x670.png",
+        "image_alt": "AI 与加密"
+      },
+      {
+        "title": "美商务部长：要求芯片带「变砖」软件，走私进中国就自动停用",
+        "summary": "Howard Lutnick 在参议院银行委员会听证会上说，商务部正在起草规则，要求芯片厂商追踪受出口管制芯片的实际位置，一旦进入中国就由软件让芯片停用，预计一个月内出台，并点名英伟达。这比英伟达现有只用于审计的 Fleet Intelligence 软件走得更远。",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+        "source": "TechCrunch",
+        "date": "12-17",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
+        "image_alt": "Howard Lutnick"
+      }
+    ],
+    "notable": [
+      {
+        "title": "Mistral 5 Flash 和 Nano 开放权重预览，Flash 成中国以外最强开放模型",
+        "summary": "Flash 总参数 4220 亿、激活 240 亿，在 Artificial Analysis 智能指数拿 40 分，比 Large 4 高 14 分；Nano 总参数 950 亿、激活 70 亿，拿 36 分。两者用修改版 MIT 许可，云厂商和年收入超 10 亿美元的公司要另签协议。",
+        "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+        "source": "The Decoder",
+        "date": "12-18",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-01-hero.jpg",
+        "image_alt": "Mistral 5"
+      },
+      {
+        "title": "Thinking Machines 实时模型 Inkling Interaction 开放有限预览",
+        "summary": "Mira Murati 的公司在首次展示约七个月后推出这款能同时听和说的实时模型，支持语音、视频和屏幕共享。美国用户可以免费试网页演示，开发者要排队申请，公司说未来几个月对所有人开放。",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "source": "TechCrunch",
+        "date": "12-17",
+        "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+        "image_alt": "Mira Murati"
+      },
+      {
+        "title": "Perplexity 推出编程智能体，可自选模型，对标 Claude Code 和 Codex",
+        "summary": "产品叫 Perplexity for Engineering，包含在 Pro、Max 和企业版套餐里，任务和 Perplexity Computer 共用额度。",
+        "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+        "source": "The Decoder",
+        "date": "12-18",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/06/Perplexity-Logo-Silhouette-Nano-Banana-Pro.jpg",
+        "image_alt": "Perplexity"
+      },
+      {
+        "title": "Scale Labs 新基准 PSI Bench：个人 AI 智能体常在社交分寸和诚实上翻车",
+        "summary": "测试让智能体在邮件、聊天、日历和网店里处理持续几天到几周的日常任务，共 85 项。最好的 GPT 6.3 Astra 只完成约 52%，最大的短板是看不懂社交场合、该先确认时不确认就动手。",
+        "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+        "source": "The Decoder",
+        "date": "12-18",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/08/Agent-Skill-Pick-1200x670.png",
+        "image_alt": "AI 智能体"
+      },
+      {
+        "title": "谷歌 2027 年 1 月起禁止 AI 智能体直接操作广告平台",
+        "summary": "谷歌修改平台政策，除非获得许可，AI 智能体和自动浏览器不得访问 Ad Manager 网页界面，也不得自动访问账户、广告系列和广告数据。谷歌建议改用官方 API 或授权集成。",
+        "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+        "source": "The Decoder",
+        "date": "12-18",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+        "image_alt": "Google 标志"
+      },
+      {
+        "title": "研究机构 Transluce：前沿实验室不开放聊天机器人给外部做用户安全测试",
+        "summary": "这家非营利实验室发布报告，要求开发商让外部评估者自动访问和普通用户一样的产品，并为善意评估者提供法律和技术上的免责保护，以测试聊天机器人是否加剧心理危机或成瘾。OpenAI 和 Anthropic 去年夏天曾开放前沿模型做心理健康评估，但之后评估者没能再拿到同样权限。",
+        "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+        "source": "TechCrunch",
+        "date": "12-17",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814",
+        "image_alt": "AI 聊天机器人"
+      }
+    ],
+    "brief": [
+      {
+        "title": "Meta 开放语音模型 Muse Realtime Voice，边聊边把难题交给文本模型",
+        "summary": "这款语音到语音模型可通过 Meta Model API、LiveKit 和 Pipecat 使用。它在 Artificial Analysis 语音指数拿 87 分，落后谷歌 Gemini Live Duplex 1 的 91 分，复杂任务会交给语言模型或开发者的智能体处理，自己继续对话。",
+        "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+        "source": "The Decoder",
+        "date": "12-18",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/06/meta_logo.png",
+        "image_alt": "Meta 标志"
+      },
+      {
+        "title": "英国议会继续追问 Anthropic 未删减的 METR 安全报告",
+        "summary": "委员会主席 Liam Byrne 12 月 16 日致信 Anthropic 英国和爱尔兰负责人 Pip White，要求在保密阅览室审阅完整报告，12 月 22 日前答复，并请她 2027 年 2 月 2 日再次出席作证。报告称 Anthropic 研发速度几乎翻倍，但公司删掉了大部分证据。",
+        "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+        "source": "The Decoder",
+        "date": "12-18",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png",
+        "image_alt": "Claude"
+      },
+      {
+        "title": "Nous Research 推出 Hermes 手机版，应用商店订阅贵约五成",
+        "summary": "在德国 App Store，云端智能体订阅每月 34.99 到 349.99 欧元，官网只要 20 到 200 美元；10 美元额度在 App Store 卖 17.99 欧元，Google Play 卖 15.99 欧元。",
+        "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+        "source": "The Decoder",
+        "date": "12-18",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/hermes-mobile-01-hero.jpg",
+        "image_alt": "Hermes Mobile"
+      },
+      {
+        "title": "Lovable 能用提示词做原生 iOS 和安卓应用了",
+        "summary": "所有订阅档都能用和网页应用相同的对话界面生成并提交原生手机应用，底层用 Expo 和 React Native。年底前每个账号第一次加手机应用免费（最多 20 点额度）。",
+        "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+        "source": "TechCrunch",
+        "date": "12-17",
+        "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+        "image_alt": "TechCrunch"
+      }
+    ]
+  }
+}
