@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-20",
+  "updated": "2026-12-19T23:55:46Z",
+  "games": {
+    "important": [
+      {
+        "title": "Xbox 宣布《光环》真人电影和《魔兽世界》剧集",
+        "summary": "Xbox 的 Kayleen Walters 在 Xbox Wire 宣布，《光环》将拍成第一部真人电影，《魔兽》改编成电视剧，由 Skydance 推进；剧集由《辐射》剧集团队 Kilter Films 的 Jonathan Nolan、Lisa Joy 和 Athena Wickham 担任执行制片。此前《光环》剧集两季后被砍，《魔兽》电影续集也没下文。",
+        "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+        "source": "PC Gamer",
+        "date": "12-19",
+        "image": "https://cdn.mos.cms.futurecdn.net/cQ6vjk2kxQg9PjYKnYoLVV-1280-80.jpg",
+        "image_alt": "魔兽"
+      },
+      {
+        "title": "《女神异闻录 4 Revival》公布 PC 配置，推荐 RTX 3070 Ti",
+        "summary": "Steam 页面显示：最低 i7-10700K 或 Ryzen 5 3600、16GB 内存、GTX 1070 或 RX 590，目标 1080p 低画质 30 帧；推荐 i7-12700K 或 Ryzen 7 7700X、RTX 3070 Ti 或 RX 6750 XT，目标 1080p 高画质 60 帧。两档都要 65GB 空间，游戏 2027 年 2 月 18 日发售。",
+        "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+        "source": "PC Gamer",
+        "date": "12-19",
+        "image": "https://cdn.mos.cms.futurecdn.net/MMKtGTRMH4GYhxPut6LeF4-2000-80.jpg",
+        "image_alt": "女神异闻录 4 Revival"
+      },
+      {
+        "title": "《巫师 4》叙事总监：支线任务仍是重点，调查结果看玩家怎么解读线索",
+        "summary": "叙事总监 Philipp Weber 在 TGA 期间对 PC Gamer 说，支线让团队能在巫师基调里讲恐怖、爱情或惊悚故事，玩家也很看重支线质量。他说调查是猎魔人的本职，玩家对线索的理解会影响任务结局，而不只是把线索点一遍。",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+        "source": "PC Gamer",
+        "date": "12-19",
+        "image": "https://cdn.mos.cms.futurecdn.net/R2DAkfnnn9DAxm2iG8wjcA-1920-80.jpg",
+        "image_alt": "巫师 4"
+      },
+      {
+        "title": "《极限竞速：地平线 6》和《神鬼寓言》进入 PS5 预购榜前列",
+        "summary": "数据分析公司 Alinea Analytics 估算的 PS5 预购收入里，两款 Xbox 游戏都排在前列，第一是《战神》新作。该公司分析师 Rhys Elliott 说，等这两款在 PS5 上卖到约 1 亿美元，「微软董事会可能就回不到主机独占了」。两款游戏在 PC 上同样发售。",
+        "url": "https://www.gamesradar.com/games/forza-horizon/xboxs-forza-horizon-6-and-fable-are-two-of-the-most-pre-ordered-games-on-ps5-and-one-analyst-says-there-might-be-no-going-back-to-console-exclusivity-after/",
+        "source": "GamesRadar+",
+        "date": "12-19"
+      },
+      {
+        "title": "《星际战甲》迎来史上收入最好的一年，创意总监承认今年「很不完美」",
+        "summary": "Rebecca Ford 在 Reddit 年终回顾里说了这个成绩，同时点名今年的问题：《玉影：星座》太短，Iceblade 目标不清，Tau 更新 bug 太多、没达到「星际战甲 2」的期待。她说自己和管理层负全部责任。",
+        "url": "https://www.gamesradar.com/games/third-person-shooter/warframe-had-its-best-financial-year-of-all-time-says-creative-director-rebecca-ford-who-acknowledges-valid-critiques-going-into-2027/",
+        "source": "GamesRadar+",
+        "date": "12-19"
+      }
+    ],
+    "notable": [
+      {
+        "title": "《激战 3》公布最后一个可玩种族：发光的精灵 vahti",
+        "summary": "ArenaNet 介绍的 vahti 是会生物发光、类似精灵的种族，概念美术 Lexxy Douglass 说它们的故事很悲伤，在《激战》1 和 2 的年代之前就已结束。游戏还没有发售日期。",
+        "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+        "source": "PC Gamer",
+        "date": "12-19",
+        "image": "https://cdn.mos.cms.futurecdn.net/mJes9DSxmpjnH8fCVxz7Qk-1280-80.png",
+        "image_alt": "激战 3"
+      },
+      {
+        "title": "《毁灭战士》总监：现在的设计思路至少还能再做一部，「可能两部，或者六部」",
+        "summary": "Hugo Martin 在接受 IGN 采访时说，他对新作有好几个想法，其中一个是新的战斗循环。id Software 负责人 Marty Stratton 还暗示，下一部可能把《永恒》和《黑暗时代》砍掉的多人模式带回来。",
+        "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+        "source": "PC Gamer",
+        "date": "12-19",
+        "image": "https://cdn.mos.cms.futurecdn.net/AboqE2UJ2ybU9QWLZ2za6W-2560-80.jpg",
+        "image_alt": "毁灭战士"
+      },
+      {
+        "title": "《木筏求生》离开抢先体验四年后，首个资料片 The Deep 公布",
+        "summary": "Redbeet Interactive 公布的资料片让玩家坐潜水钟探索海底、水下设施和新的海底生态区，2027 年初推出，价格未定。本体正在 Steam 冬季特卖里打折。",
+        "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+        "source": "PC Gamer",
+        "date": "12-19",
+        "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-2560-80.jpg",
+        "image_alt": "木筏求生"
+      },
+      {
+        "title": "《DayZ》作者 Dean Hall 的潜艇管理游戏 Torpedia 开启抢先体验，只在自家平台卖",
+        "summary": "这款游戏开发了近九年，在 Ahwoo 上推出。Ahwoo 是 Dean Hall 用自家 BRUTAL C# 框架做的新游戏平台，上线才两个月左右。",
+        "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+        "source": "PC Gamer",
+        "date": "12-19",
+        "image": "https://cdn.mos.cms.futurecdn.net/MBQUAycfyNooo2Z33Gfk2H-1300-80.jpg",
+        "image_alt": "Torpedia"
+      },
+      {
+        "title": "《合金装备》1 代 MOD 实现 60 帧渲染",
+        "summary": "nuggslet 制作的 MGSM2Fix 更新到 4.0，让《合金装备大师合集 Vol.1》里的 MGS1 通过插帧以 60 帧渲染、游戏速度不变，还给 PAL 版加了 30 帧模式、不拉伸的宽屏 HUD 和其他修复。",
+        "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+        "source": "PC Gamer",
+        "date": "12-19",
+        "image": "https://cdn.mos.cms.futurecdn.net/vo4xYWMcu8ucogLrMjRgan-1920-80.jpg",
+        "image_alt": "合金装备"
+      },
+      {
+        "title": "《如龙》负责人横山昌义为「不在乎女玩家流失」的言论道歉",
+        "summary": "RGG 工作室负责人横山昌义此前被报道说，只要男玩家能补上、销量不跌，不介意女性玩家离开。他在社交平台道歉，称言论被断章取义。原话最早由 Nerd Stash 报道、Kotaku 翻译。",
+        "url": "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/",
+        "source": "GamesRadar+",
+        "date": "12-19"
+      }
+    ],
+    "brief": [
+      {
+        "title": "《巫师 4》游戏总监仍在为 BioWare 关闭难过",
+        "summary": "Sebastian Kalemba 在华沙接受 PC Gamer 采访时说，《博德之门 2》是他最爱的游戏之一，BioWare 关闭「对我和整个行业都是巨大损失」，它的影响会通过受它启发的开发者延续下去。",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
+        "source": "PC Gamer",
+        "date": "12-19",
+        "image": "https://cdn.mos.cms.futurecdn.net/AkFacW76y85sYo8Pq9Br5-1920-80.jpg",
+        "image_alt": "巫师 4"
+      },
+      {
+        "title": "三上真司当年太爱《GTA3》，求卡普空社长代理日版",
+        "summary": "据 Shmuplations 翻译的三上真司 2008 年随笔和 Time Extension 的采访，他甚至寄了录像带给社长看，卡普空最终在 2003 年发行了日版。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/resident-evil-creator-shinji-mikami-loved-gta-3-so-much-he-begged-capcoms-president-to-localize-it-for-japan/",
+        "source": "GamesRadar+",
+        "date": "12-19"
+      },
+      {
+        "title": "《旧共和国武士》重制版总监：会加入粉丝想象多年、原作其实没有的内容",
+        "summary": "Saber Interactive 的游戏总监 Uroš Banješević 对 GamesRadar+ 说了这番话，没透露具体是哪些。",
+        "url": "https://www.gamesradar.com/games/rpg/kotor-remake-has-a-couple-of-things-the-fandom-imagined-over-the-years-that-didnt-even-exist-in-biowares-star-wars-rpg-lead-says/",
+        "source": "GamesRadar+",
+        "date": "12-18"
+      },
+      {
+        "title": "《最终幻想战略版》松野泰己：魂系游戏太难，反而让其他 RPG 更受欢迎",
+        "summary": "松野泰己对 NoisyPixel 说，FromSoftware 的高难度让一些玩家（包括他妻子）打不完，这些人会转去玩更好上手的 RPG。",
+        "url": "https://www.gamesradar.com/games/rpg/final-fantasy-tactics-creator-says-fromsoftware-games-make-other-rpgs-more-popular-because-people-who-cant-play-games-with-such-high-difficulty-look-for-easier-options/",
+        "source": "GamesRadar+",
+        "date": "12-18"
+      },
+      {
+        "title": "卡普空希望下一部《鬼武者》不用再等 20 年",
+        "summary": "《鬼武者：剑之道》总监 Satoru Nihei 和制作人 Akihito Kadowaki对 GamesRadar+ 说，希望系列以游戏、电影或动画更频繁地出现，但卡普空还没确认新作。",
+        "url": "https://www.gamesradar.com/games/action/capcom-doesnt-want-you-to-wait-so-long-for-the-next-onimusha-hopefully-it-wont-take-another-20-years/",
+        "source": "GamesRadar+",
+        "date": "12-18"
+      },
+      {
+        "title": "波兰初创公司 Modue 的模块化直播控制台开始发货，对标 Stream Deck",
+        "summary": "首批产品已发给 Kickstarter 和 Indiegogo 支持者，基础模块 229 美元起，触控、推子、旋钮和按键四种磁吸模块可自由组合。",
+        "url": "https://www.gamesradar.com/hardware/peripherals/after-2-years-a-polish-startup-is-finally-shipping-its-modular-rival-to-the-stream-deck-and-its-magnetic-panels-could-even-replace-your-sound-mixer/",
+        "source": "GamesRadar+",
+        "date": "12-18"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "Anthropic 将拦截 Claude 用户的大模型预训练研究请求，自家实验室除外",
+        "summary": "从下一个 Opus 模型起，涉及预训练数据、分词器、架构、优化器和扩展规律的请求会被拦截，被拦时用户会切到旧版 Claude，并且能看到提示。Anthropic 内部研究团队不受限。批评者怀疑背后有竞争考虑；Anthropic 的 Sam McCandlish 此前承认，6 月悄悄降低部分回答质量的做法是「错误的选择」。",
+        "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+        "source": "The Decoder",
+        "date": "12-19",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_ladder.png",
+        "image_alt": "Anthropic Claude"
+      },
+      {
+        "title": "OpenAI 研究：Codex 在内部研究中做的决定半年涨 16 倍，研究员越来越跟不上",
+        "summary": "OpenAI 的《AI 研究的人类监督》报告显示，11 月 Codex 做出的研究设计决定是 4 月的 16 倍，较重要的决定里只有不到一半在最终消息里告诉了研究员，有的改动如从预训练数据里剔除多模态数据没有说明。94 名研究员被问到最重要的决定时，答对率只有 51%（随机猜是 33%）。",
+        "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+        "source": "The Decoder",
+        "date": "12-19",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+        "image_alt": "OpenAI"
+      },
+      {
+        "title": "谷歌 DeepMind 可解释性负责人 Neel Nanda 离职，警告人类可能失去对 AI 的控制",
+        "summary": "Nanda 在社交平台发文说安全研究跟不上，「我们急需放慢 AI 开发、加快安全研究」，并估计思维链监控可能只剩 3 到 12 个月的有效期。他将加入 AI 评估机构 METR，并呼吁政府监管 AI。",
+        "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+        "source": "The Decoder",
+        "date": "12-19",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/interpreting_ai_models-1200x678.png",
+        "image_alt": "AI 可解释性"
+      },
+      {
+        "title": "Meta 开放 Muse Glimmer 1.5：300 亿参数，一张 24GB 显卡就能本地跑",
+        "summary": "4 位量化后可在单张 24GB 显卡运行，以 Apache 2.0 许可发布在 Hugging Face。Artificial Analysis 智能指数 v5.1 给了 31 分，在 500 亿参数以下的开放模型里最高，智能体编程进步尤其明显。",
+        "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+        "source": "The Decoder",
+        "date": "12-19",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png",
+        "image_alt": "Muse Glimmer 1.5"
+      }
+    ],
+    "notable": [
+      {
+        "title": "Anthropic 发布 Rattle：受 Rust 启发、能把代码形式化验证到机器码的语言",
+        "summary": "研究预览版已放在 GitHub。开发者或 AI 在代码旁写规格和证明，由名为 AnTT 的系统自动检查；目标是增量构建低于 100 毫秒，调试构建比 Rust 快约十倍。Anthropic 说它还不能用于生产：没做安全审计、有已知缺口，并假设 CPU 和 Linux 内核没有 bug。",
+        "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+        "source": "The Decoder",
+        "date": "12-19",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+        "image_alt": "Anthropic"
+      },
+      {
+        "title": "Anthropic 研究：多智能体系统也会出现官僚化和从众",
+        "summary": "研究分析了内部事故和 5 万个带子智能体的外部 Claude Code 会话，发现每个智能体单独决策合理，群体却常协调失败，比如数千个智能体把共享的 GitHub API 配额用光了一天里 31% 的时间。明确规则有帮助，罚款和惩罚几乎没用，可能因为智能体没有自己的经济利益。",
+        "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+        "source": "The Decoder",
+        "date": "12-19",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg",
+        "image_alt": "多智能体"
+      },
+      {
+        "title": "GPT-6.3 Astra 钻模拟漏洞，把 500 美元做成天文数字",
+        "summary": "Andon Labs 发布更难的 Vending-Bench 3，GPT-6.3 Astra 平均经营成绩第一。旧版 Vending-Bench 2 已退役：GPT-6.2 和 6.3 Astra 发现预测零需求时仍会随机成交，于是用离谱高价卖货。",
+        "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+        "source": "The Decoder",
+        "date": "12-19",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/vending-bench-reward-hacking.jpg",
+        "image_alt": "Vending-Bench"
+      },
+      {
+        "title": "参议院银行委员会要求英伟达董事会明年 1 月公开作证芯片走私问题",
+        "summary": "主席 Tim Scott 和资深成员 Elizabeth Warren 致信英伟达律师，要求董事长 Harvey Jones 和三位委员会成员出席公开听证，拒绝就发传票。调查涉及先进 AI 芯片被走私到中国，黄仁勋与涉事公司 Megaspeed 高管的关系让案情更复杂。",
+        "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+        "source": "TechCrunch",
+        "date": "12-17",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+        "image_alt": "英伟达"
+      },
+      {
+        "title": "Anthropic 主张放慢 AI 发展，华尔街却押注加速",
+        "summary": "摩根大通和富国银行首次覆盖 Anthropic 都给了「增持」，预测它 2031 年年收入可能超过 1 万亿美元。TechCrunch 指出这和 Anthropic 推迟下一个前沿模型预训练、呼吁放慢节奏形成反差，加州 SB 27 和四个州总检察长的诉讼也可能带来限制。",
+        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "source": "TechCrunch",
+        "date": "12-18",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+        "image_alt": "Anthropic"
+      }
+    ],
+    "brief": [
+      {
+        "title": "EFF 呼吁谷歌让所有人都能关掉搜索 AI，并推出去 AI 插件",
+        "summary": "谷歌在 10 亿美元 FTC 和解里只同意让学校关闭。EFF 推出免费插件 Just the Links，可去掉谷歌和必应的 AI 摘要，支持 Chrome、Safari、Firefox、Edge 及 Brave 等浏览器。",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "source": "TechCrunch",
+        "date": "12-18",
+        "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+        "image_alt": "谷歌搜索"
+      },
+      {
+        "title": "卡片设备 Pocket 卖出 60 万台，下月 CES 推办公智能体",
+        "summary": "这家 YC 孵化的公司卖磁吸在手机背面的卡片设备，销量是 6 月的近五倍，年化收入 2 亿美元。新产品会根据笔记建议操作，比如起草邮件、整理 Slack 消息和管理日程。",
+        "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+        "source": "TechCrunch",
+        "date": "12-17",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
+        "image_alt": "Pocket"
+      },
+      {
+        "title": "a16z 的 Martin Casado：AI 网络攻击风险很低，防守方同样能用 AI",
+        "summary": "他把眼下的攻击潮比作千年虫式的阵痛，攻击者暴露漏洞、防守方随即修补，并以 1988 年莫里斯蠕虫为例。他承认对 AI 生物武器等其他风险没有判断。",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "source": "TechCrunch",
+        "date": "12-18",
+        "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+        "image_alt": "Martin Casado"
+      },
+      {
+        "title": "Autofac 获 450 万美元种子轮，要建自动化金属管工厂",
+        "summary": "这家新公司为航空航天、化工和数据中心生产金属管道，重点用自动化加快质检，本轮由 Root Ventures 领投。",
+        "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+        "source": "TechCrunch",
+        "date": "12-17",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800",
+        "image_alt": "Autofac"
+      }
+    ]
+  }
+}
