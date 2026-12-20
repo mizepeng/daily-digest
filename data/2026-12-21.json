@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-21",
+  "updated": "2026-12-20T23:53:22Z",
+  "games": {
+    "important": [
+      {
+        "title": "《Megabonk》神秘作者原来是 YouTuber DaniDev",
+        "summary": "据 IGN，他在视频《我偷偷做了一款爆款游戏》里公开身份，之前一直用 vedinad 这个化名。他做这款 3D 类《吸血鬼幸存者》游戏，是为了证明自己的游戏火不是靠粉丝，所以没在频道宣传，还用变声器隐藏身份。游戏上线两周就卖出 100 万份。",
+        "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+        "source": "PC Gamer",
+        "date": "12-20",
+        "image": "https://cdn.mos.cms.futurecdn.net/48BpkAiiiMwcokqnQauHvN-1920-80.jpg",
+        "image_alt": "Megabonk"
+      },
+      {
+        "title": "《绝地潜兵 2》终于要修战略配备乱弹和空投舱难操控",
+        "summary": "Arrowhead 在 Steam 公告里说，这两个问题来自防止配备挡住目标的保护机制，地图越来越复杂后变得不可靠。计划让超级驱逐舰重新定位更快更准，配备无法落下时会直接失败、说明原因并重置冷却。改动预计明年 2 月上线，还在测试，具体日期另行公布。",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+        "source": "PC Gamer",
+        "date": "12-20",
+        "image": "https://cdn.mos.cms.futurecdn.net/Ezff6eq7GdhApmB5Dax2Zi-2560-80.jpg",
+        "image_alt": "绝地潜兵 2"
+      },
+      {
+        "title": "Pearl Abyss 的《DokeV》时隔五年再露面，定档 2028 年",
+        "summary": "新预告《2026 开发进度：实机》展示了棒球、保龄球、飞镖和台球等小游戏，确认 2028 年发售，平台未公布。这款开放世界抓怪游戏来自《红色沙漠》开发商。",
+        "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+        "source": "PC Gamer",
+        "date": "12-20",
+        "image": "https://cdn.mos.cms.futurecdn.net/Bz7gG8oyZmS4gMcAf5CTTF-1920-80.jpg",
+        "image_alt": "DokeV"
+      },
+      {
+        "title": "《生化奇兵》之父 Ken Levine：没怎么参与重制版，但很期待",
+        "summary": "他在接受 IGN 采访时说自己「没有实质参与」。这次从零重制由 Certain Affinity 和 Lightkeeper 开发，后者由曾任《生化奇兵：无限》开发执行副总裁的 Rod Fergusson 领导。",
+        "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+        "source": "PC Gamer",
+        "date": "12-20",
+        "image": "https://cdn.mos.cms.futurecdn.net/xE4qHnPRsmChr5v7Hgmd9n-1920-80.jpg",
+        "image_alt": "生化奇兵"
+      },
+      {
+        "title": "《命令与征服：叛逆者 X》团队推出免费续作 Firestorm",
+        "summary": "Totem Arts 做的这款 48 人 FPS 加 RTS 混合游戏以《泰伯利亚之日》为灵感，只能从官网启动器下载，不上 Steam，因为它用了 C&C 授权元素但没有 EA 背书。",
+        "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
+        "source": "PC Gamer",
+        "date": "12-20",
+        "image": "https://cdn.mos.cms.futurecdn.net/UDvzxaYfosU5XZWqWJs2cR-2560-80.png",
+        "image_alt": "Firestorm"
+      }
+    ],
+    "notable": [
+      {
+        "title": "Hooded Horse 高管：小众类型里别家成功也是帮自己",
+        "summary": "CMO Abhishek Chaudhry 和 CCO James Gardiner 在东京电玩展期间对 Automaton 说，不把 Paradox 等发行商当对手，别人的策略游戏火了会给整个类型带来新玩家，也惠及《庄园领主》《风暴之城》等自家游戏。",
+        "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+        "source": "PC Gamer",
+        "date": "12-20",
+        "image": "https://cdn.mos.cms.futurecdn.net/39RV38Swd4km7KFgto3EUE-1277-80.jpg",
+        "image_alt": "庄园领主"
+      },
+      {
+        "title": "《英雄联盟》今年最受欢迎的模式是 ARAM 大乱斗",
+        "summary": "据第三方统计站 YearIn.LoL，ARAM Mayhem 全球对局约 4.97 亿场，远超召唤师峡谷的约 8400 万场和普通 ARAM 的约 4900 万场；只有西欧的单双排略胜一筹。",
+        "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
+        "source": "PC Gamer",
+        "date": "12-20",
+        "image": "https://cdn.mos.cms.futurecdn.net/ygEMii2HYzPDsGsg4s4tG6-1215-80.jpg",
+        "image_alt": "英雄联盟"
+      },
+      {
+        "title": "《逃生》要拍电影，Neon 拿下全球发行权",
+        "summary": "据 Deadline，参与过 Zach Cregger 版《生化危机》电影的 Vertigo Entertainment 制片人 Roy Lee 担任制片，《8 号出口》的发行商 Neon 取得全球版权，开发商 Red Barrels 合作参与。",
+        "url": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
+        "source": "PC Gamer",
+        "date": "12-18",
+        "image": "https://cdn.mos.cms.futurecdn.net/KGJFwuu7PbJazeNxXfWNNn-1920-80.jpg",
+        "image_alt": "逃生"
+      },
+      {
+        "title": "《旧共和国武士》重制版也会借鉴 Obsidian 的二代",
+        "summary": "Saber Interactive 联合总监 Uroš Banješević 说，团队在研究二代改了什么、为什么改，会吸收一些「小东西」，没透露具体内容。",
+        "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/",
+        "source": "GamesRadar+",
+        "date": "12-20"
+      }
+    ],
+    "brief": [
+      {
+        "title": "《巫师 4》总监：新预告里藏着猞猁学派的线索，要看 20 遍才发现",
+        "summary": "Sebastian Kalemba 说，希里大腿上的徽章暗示新的猞猁学派，杰洛特把猞猁徽章交给希里的一幕也有分量。",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+        "source": "PC Gamer",
+        "date": "12-20",
+        "image": "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8-1920-80.jpg",
+        "image_alt": "巫师 4"
+      },
+      {
+        "title": "《巫师 4》总监谈希里与新猎魔人 Zayin 并肩作战的镜头：「背后有个承诺」",
+        "summary": "Zayin 是狮鹫学派猎魔人，由 Travis Fimmel 饰演。Kalemba 没透露细节，只说希里内心的难题终究要自己面对。",
+        "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+        "source": "PC Gamer",
+        "date": "12-20",
+        "image": "https://cdn.mos.cms.futurecdn.net/MyNbd39ZKV5QmnJLteJjwA-1920-80.jpg",
+        "image_alt": "巫师 4"
+      },
+      {
+        "title": "《最终幻想 10》25 周年，北濑佳范回忆当年要做「单机 RPG 的集大成」",
+        "summary": "他在接受 PlayStation 博客采访时说，当时业界普遍认为以后都是网游，团队反而想把单机 RPG 做到极致。",
+        "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-10-devs-aimed-to-create-the-culminations-of-the-single-player-rpg-experience-while-the-industry-believed-everything-is-going-to-be-online-from-here-on-out/",
+        "source": "GamesRadar+",
+        "date": "12-20"
+      },
+      {
+        "title": "《质量效应》男版薛帕德配音 Mark Meer 当初只想演个外星人",
+        "summary": "他在 Reddit 上说，早期试录时配的是一个 Salarian 酒保，本来希望最终能演这个角色，后来 BioWare 让他演了薛帕德。",
+        "url": "https://www.gamesradar.com/games/mass-effect/the-voice-of-mass-effects-male-commander-shepard-wasnt-expecting-the-role-he-just-wanted-to-be-some-alien-i-was-hoping-id-eventually-get-to-play-the-salarian/",
+        "source": "GamesRadar+",
+        "date": "12-18"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "OpenAI 称内部模型给出了 BSD 猜想弱形式的证明",
+        "summary": "BSD 猜想是克雷数学研究所七个千禧年大奖难题之一，60 多年没人解决。OpenAI 在 GitHub 上公开了 Lean 形式化版本和自然语言证明，模型名称没公布。证明尚未经过同行评审，能否经得起独立检验还不清楚。",
+        "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+        "source": "The Decoder",
+        "date": "12-20",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/08/chatgpt_math_classroom.png",
+        "image_alt": "AI 数学"
+      },
+      {
+        "title": "OpenAI：模型 28 小时为陌生芯片写出接近极限的算子",
+        "summary": "OpenAI 说，它的模型与 Etched 合作，为训练数据里没有的 Sohu 芯片写出 Kimi K3 的计算内核，单项性能达到估算上限的 97%。在后续测试里，模型又把专家优化过的 Kimi K3 单芯片输入吞吐提高 14.2%，并让 DeepSeek-V3.1 输出速度提升 27% 到 116%。The Decoder 指出这正是 Anthropic 警告过的 AI 自我优化能力。",
+        "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+        "source": "The Decoder",
+        "date": "12-20",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+        "image_alt": "OpenAI"
+      },
+      {
+        "title": "Meta 将用 Muse 聊天内容给 Instagram 和 Facebook 推个性化广告",
+        "summary": "新功能「兴趣」会从你和 Muse 的对话里总结兴趣和购物偏好，并同步到同一 Meta 账号下的其他资料。功能未来几天在多数地区上线，个性化广告最早 3 月 31 日开始。对有其他资料的新 Muse 用户默认开启，可在设置里断开或关闭。",
+        "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+        "source": "The Decoder",
+        "date": "12-20",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse-2.png",
+        "image_alt": "Meta Muse"
+      },
+      {
+        "title": "Anthropic 限制预训练研究引发反弹：为了安全还是打压对手？",
+        "summary": "Epic CEO Tim Sweeney 和 David Sacks 等人批评这一做法反竞争，一项对 374 条社交帖子的统计显示 291 条反对。Anthropic 表示更希望政府立法，给前沿模型训练设 60 到 90 天等待期，并承认此前悄悄削弱回答质量的做法是错误的。",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "source": "TechCrunch",
+        "date": "12-19",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+        "image_alt": "Anthropic"
+      }
+    ],
+    "notable": [
+      {
+        "title": "纳德拉：AI 让网络安全向攻击方倾斜，AI 实验室应优先帮防守方",
+        "summary": "微软 CEO 在 LinkedIn 发文，认同摩根大通 CEO Jamie Dimon「找 AI 实验室买防御就像向纵火犯买灭火器」的说法。他主张安全团队应提前拿到新模型，实验室按算力成本提供防御工具，政府也要加大打击攻击者。",
+        "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+        "source": "The Decoder",
+        "date": "12-20",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png",
+        "image_alt": "网络安全"
+      },
+      {
+        "title": "斯坦福研究：科技公司越来越多用服务条款阻止独立 AI 测试",
+        "summary": "研究人员审查了 3 万多份现行服务条款和许可文件，发现 1538 份含有可能妨碍独立质量和安全测试、或限制发布结果的条款。2019 到 2026 年，限制测试的产品协议占比上升约 70%，年收入超 10 亿美元的软件公司最常见。",
+        "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+        "source": "The Decoder",
+        "date": "12-20",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg",
+        "image_alt": "服务条款"
+      },
+      {
+        "title": "Anthropic 研究：简单的 Claude 智能体找逻辑漏洞胜过复杂分析工具",
+        "summary": "Anthropic 安全研究员用这种方法在 macOS、Linux 内核、Rust 编译器和 Caliptra 芯片安全模块里找到了此前未知的 bug，其中不全是安全漏洞。",
+        "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+        "source": "The Decoder",
+        "date": "12-20",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png",
+        "image_alt": "网络安全"
+      },
+      {
+        "title": "剑桥和谷歌研究：优化过的单个智能体不输多智能体团队",
+        "summary": "研究人员在 Claude Sonnet 5 和 Gemini 3.8 Flash 上对比，单智能体在所有测试里追平或胜过多智能体系统，成本通常更低（有时约三分之一），速度最多快三倍。",
+        "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+        "source": "The Decoder",
+        "date": "12-20",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent_mess_single_agent.png",
+        "image_alt": "智能体"
+      },
+      {
+        "title": "中国主导的世界人工智能合作组织在上海正式运作",
+        "summary": "12 月 19 日，约 300 名创始成员国代表在上海召开首次全体理事会，通过运作规则，任命陈杰为首任秘书长。中方承诺在 AI 培训、模型开发、语言数据库和开源工具上支持成员国。",
+        "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+        "source": "The Decoder",
+        "date": "12-20",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png",
+        "image_alt": "中国"
+      }
+    ],
+    "brief": [
+      {
+        "title": "剑桥教授 Neil Lawrence：AI 已能做人类几乎所有抽象演绎推理",
+        "summary": "他在一段视频里说这「有点让人受伤」，并认为社会智能更重要，政府应把 AI 用在医疗、教育和社会照护上，而不是纠结科幻式场景。",
+        "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+        "source": "The Decoder",
+        "date": "12-20",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/lawrence_Cambridge-University.png",
+        "image_alt": "Neil Lawrence"
+      },
+      {
+        "title": "印度深科技首轮融资腰斩，创业者转投美国",
+        "summary": "据 Tracxn，2026 年印度深科技首次融资数量下降 53% 至 84 笔，但总融资额创纪录达 31 亿美元。Copperhead 创始人说见了约 30 家印度机构无一投资，正把部分团队和知识产权迁往美国。",
+        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+        "source": "TechCrunch",
+        "date": "12-17",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
+        "image_alt": "印度深科技"
+      },
+      {
+        "title": "美商务部长在参议院力挺黄仁勋",
+        "summary": "Howard Lutnick 在银行委员会听证会上反复表示，不知道黄仁勋有任何危害国家安全的行为，并称预计 Megaspeed 高管等人很快会被起诉，司法部长 Todd Blanche 表示无法证实。",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+        "source": "TechCrunch",
+        "date": "12-17",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679",
+        "image_alt": "听证会"
+      }
+    ]
+  }
+}
