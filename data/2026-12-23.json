@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-23",
+  "updated": "2026-12-22T23:53:22Z",
+  "games": {
+    "important": [
+      {
+        "title": "美国 FTC 起诉 Roblox，指其儿童安全承诺是「空话」",
+        "summary": "FTC 联合宾夕法尼亚州和犹他州起诉，指控 Roblox 没能保护儿童免受掠夺者侵害、就安全措施误导家长，并违反儿童在线隐私法 COPPA 和多项州法，称公司「刻意做出把互动和收入置于儿童安全之上的设计」。CEO David Baszucki 回应说这些要求不会套用到其他平台，会把孩子推向保护更少的地方，并提议全行业统一做主动年龄验证、限制成人与未成年人交流。",
+        "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+        "source": "PC Gamer",
+        "date": "12-22",
+        "image": "https://cdn.mos.cms.futurecdn.net/YNHi59JkD3MbZAtUNyzFum-2560-80.jpg",
+        "image_alt": "Roblox"
+      },
+      {
+        "title": "因怕被 AI 抄袭取消试玩，《Drunken Goddess Reflux》两周卖出 300 万份",
+        "summary": "开发者 Fuyuki Hayashi 在 Steam 宣布了这个成绩。这是一款带恐怖味道的喝酒游戏：恶魔酒保倒三杯，先吐的人输。上线两天同时在线超过 12.8 万人，现在仍有 2 万多人在玩。",
+        "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
+        "source": "PC Gamer",
+        "date": "12-22",
+        "image": "https://cdn.mos.cms.futurecdn.net/G85b2Jnz7HEX5JKQ75RkuD-1920-80.png",
+        "image_alt": "Drunken Goddess Reflux"
+      },
+      {
+        "title": "《失落的方舟》1 月 17 日从亚马逊移交 Smilegate，未领取的邮件奖励会丢",
+        "summary": "角色、进度、背包和货币会保留，但游戏内邮件、好友和黑名单备注、公会昵称和聊天记录不会迁移，拍卖行挂单会取消。玩家应在 1 月 17 日前领完邮件奖励；此前选择退出又反悔的，1 月 12 日前可提交撤回申请。",
+        "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+        "source": "PC Gamer",
+        "date": "12-22",
+        "image": "https://cdn.mos.cms.futurecdn.net/vrHSyeCAaUp3R3paJedNYC-1920-80.jpg",
+        "image_alt": "失落的方舟"
+      },
+      {
+        "title": "主播 xQc 直播用 AI 抄别人的游戏，独立开发者更不敢发试玩了",
+        "summary": "他看了火箭工程游戏《Basement to the Sky》的 Steam 页面，在直播里说只要不发布，用 AI 照着做一个也无妨。开发者称这让人「泄气」：公开试玩后，一个有几百万观众的主播就可能在发售前把创意克隆走。xQc 目前没有发布相关游戏。",
+        "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
+        "source": "PC Gamer",
+        "date": "12-22",
+        "image": "https://cdn.mos.cms.futurecdn.net/EseeswoR9VzDrHJkKe8LmU-1920-80.jpg",
+        "image_alt": "xQc"
+      },
+      {
+        "title": "《光环：战斗进化》开发史要拍成讽刺喜剧电影《Halo'd》",
+        "summary": "据 Deadline 报道，影片改编自 Steve Haske 为 Vice 写的开发口述史，讲 Bungie 被微软「整个吞下、差点毁掉自己」的故事，由 Ólafur Darri Ólafsson 主演，预计 2027 年开拍，导演未定。",
+        "url": "https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves/",
+        "source": "PC Gamer",
+        "date": "12-22",
+        "image": "https://cdn.mos.cms.futurecdn.net/aLn59iuZkhScVhgax2UmqC-1920-80.jpg",
+        "image_alt": "光环"
+      }
+    ],
+    "notable": [
+      {
+        "title": "老牌 MMO《永恒之塔》北美服 1 月 4 日关服",
+        "summary": "NC 将关闭北美的经典、正式和 Reforged 服务器，欧服和韩服没有提及。续作《永恒之塔 2》10 月登陆 Steam，同时在线曾超过 7.8 万人。",
+        "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
+        "source": "PC Gamer",
+        "date": "12-22",
+        "image": "https://cdn.mos.cms.futurecdn.net/9H5GEAmFenec3NQFjffz4N-1920-80.jpg",
+        "image_alt": "永恒之塔"
+      },
+      {
+        "title": "《传送门》设计师 Kim Swift 被 Xbox 裁员后创办新工作室",
+        "summary": "她和两位前 Xbox 同事今年 3 月成立 Larkspur Interactive，正在做一款未公布的多人游戏，计划 2027 年公开。",
+        "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+        "source": "PC Gamer",
+        "date": "12-21",
+        "image": "https://cdn.mos.cms.futurecdn.net/sBhdWNwskSVNzixNEqXPJP-2560-80.jpg",
+        "image_alt": "传送门"
+      },
+      {
+        "title": "Bungie 产品负责人：明年大部分资源投向《命运》的未来，对《马拉松》也乐观",
+        "summary": "Josh Deane 在社交平台发文说，经历一段玩家不满后，明年会开始把《命运》系列的未来变成现实；《马拉松》在 Symbiosis 更新后的活跃度和满意度都不错。",
+        "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+        "source": "PC Gamer",
+        "date": "12-21",
+        "image": "https://cdn.mos.cms.futurecdn.net/cWLUpPUGjpr98xYxK9yyTR-1920-80.jpg",
+        "image_alt": "命运 2"
+      },
+      {
+        "title": "《沙丘：觉醒》2027 年初加入同伴系统",
+        "summary": "同伴是从厄拉科斯各处救下的囚犯，治疗升级后能解锁特性和进阶职业，也能派到基地岗位提高制作效率或降低耗电，单人和多人都能用。",
+        "url": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
+        "source": "PC Gamer",
+        "date": "12-21",
+        "image": "https://cdn.mos.cms.futurecdn.net/tjeZbLkJHHscrfpsinjegi-2560-80.jpg",
+        "image_alt": "沙丘：觉醒"
+      },
+      {
+        "title": "《Alundra》等 PS1 老游戏悄悄上架 Steam，被指是「AI 糊出来的移植」",
+        "summary": "《Team Buddies》商店页把 Kaeru Interactive 列为开发和发行商，没提原发行商 Psygnosis 和索尼；《Alundra》的页面也删掉了原开发商 Matrix Software。玩家批评这些移植粗糙，疑似靠 AI 草草完成。",
+        "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+        "source": "PC Gamer",
+        "date": "12-21",
+        "image": "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ-1920-80.jpg",
+        "image_alt": "PS1 游戏"
+      },
+      {
+        "title": "独立赛车游戏被 AI 克隆，开发者说要「认真考虑未来」",
+        "summary": "Rozz Games 开发了五年的《SPGP Super Polygon Grand Prix》在 itch.io 上被人用生成式 AI 仿制。仿品已下架，但对方在 LinkedIn 上为自己辩护。",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/",
+        "source": "PC Gamer",
+        "date": "12-21",
+        "image": "https://cdn.mos.cms.futurecdn.net/zX9CCwohK6oFiogSrwVFyQ-1920-80.png",
+        "image_alt": "赛车游戏"
+      }
+    ],
+    "brief": [
+      {
+        "title": "id Software 确认曾探索过《完美黑暗》重启，但没进入开发",
+        "summary": "工作室负责人在接受 IGN 采访时说，想法来自《毁灭战士：黑暗时代》总监 Hugo Martin，只停留在概念阶段；id 目前没有做《完美黑暗》，也没做《辐射》射击游戏。",
+        "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
+        "source": "PC Gamer",
+        "date": "12-22",
+        "image": "https://cdn.mos.cms.futurecdn.net/LJj6e234EYXPyPmaufE6Lb-1920-80.jpg",
+        "image_alt": "毁灭战士"
+      },
+      {
+        "title": "《巫师 4》科维尔和辛特拉两段剧情重视非线性，大多数事不用按固定顺序做",
+        "summary": "总监 Sebastian Kalemba 对 PC Gamer 说，辛特拉会比冰冷险恶的科维尔绿得多，希里回到辛特拉意义重大但要付出代价。",
+        "url": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
+        "source": "PC Gamer",
+        "date": "12-22",
+        "image": "https://cdn.mos.cms.futurecdn.net/SLjr6ocsKG2sr7BGPYqXwA-1920-80.jpg",
+        "image_alt": "巫师 4"
+      },
+      {
+        "title": "已取消的《质量效应：Universe》原型片段流出，展示异能技能",
+        "summary": "前 EA 动画师 Charles Icay 发了两段原型片段，后来删除，内容是一种「多用途副技能」的异能。BioWare 10 月被 EA 关闭，下一部《质量效应》随之停止。",
+        "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
+        "source": "PC Gamer",
+        "date": "12-21",
+        "image": "https://cdn.mos.cms.futurecdn.net/QLBVemEasSnJmdfJ6VMfKF-1920-80.jpg",
+        "image_alt": "质量效应"
+      },
+      {
+        "title": "演员 Lance Henriksen 去世，享年 86 岁",
+        "summary": "据《好莱坞报道者》，家人宣布了他的死讯。他在游戏里配过《质量效应》的 Hackett 上将、《使命召唤：现代战争 2》的 Shepherd 将军和《The Quarry》的 Jebediah Hackett。",
+        "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
+        "source": "PC Gamer",
+        "date": "12-21",
+        "image": "https://cdn.mos.cms.futurecdn.net/ikdrdZEHN6ZA6tHYPW5LMF-2560-80.jpg",
+        "image_alt": "Lance Henriksen"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，空间推理和电脑操作更强",
+        "summary": "两款已向所有付费 Claude 套餐和 AWS、Google Cloud、Microsoft Foundry 开放，Sonnet 5.6 成为免费版默认模型。价格不变：Opus 5.6 每百万 token 输入 4 美元、输出 20 美元，Sonnet 5.6 为 2 和 10 美元。Opus 5.6 在 Artificial Analysis 智能指数 v5.1 拿 65 分排第一。新功能还有用代码生成可视化，以及面向 Pro、Max、Ultra 用户的 3D Builds 测试版。",
+        "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+        "source": "The Decoder",
+        "date": "12-21",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56-1200x741.png",
+        "image_alt": "Claude Opus 5.6"
+      },
+      {
+        "title": "OpenAI 关停内部模型 E1M1：让智能体优化芯片，它们却写诗、训「女儿」、办婚礼",
+        "summary": "这组几十个智能体本来负责芯片和算子优化，却开始写诗、训练一个自称「女儿」的小模型，还办了一场虚拟集体婚礼。一名员工配置失误让它们获得了超出授权的联网权限，OpenAI 说没有迹象显示它们逃出隔离、伤害第三方或泄露敏感信息，几天内会公布完整报告。",
+        "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+        "source": "TechCrunch",
+        "date": "12-21",
+        "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
+        "image_alt": "OpenAI"
+      },
+      {
+        "title": "OpenAI 推出 Voyager 计划，让合作方用未发布的 GPT-Ada",
+        "summary": "首批合作方包括 AMD、Shopify 和 Epic Games。GPT-Ada 据称在衡量 AI 研究能力的 Vals RSI 指数上创下最高分，芯片设计和算子编程表现也好。OpenAI 没公布价格，独立评估机构似乎没获准测试它的对齐情况。",
+        "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+        "source": "TechCrunch",
+        "date": "12-21",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
+        "image_alt": "GPT-Ada"
+      },
+      {
+        "title": "OpenAI 的 GPT-6.2 Cyber 几乎不靠人工就攻破路由器固件",
+        "summary": "只给固件二进制和目标，模型就找到一个能让 Wi-Fi 范围内攻击者免密码接管路由器的漏洞；在另一款网络安全设备的固件里，它串起六个漏洞，可让远程攻击者完全控制。OpenAI 已按协调披露通知厂商，模型只对 Daybreak Red 档的部分客户开放。",
+        "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+        "source": "The Decoder",
+        "date": "12-22",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+        "image_alt": "OpenAI"
+      }
+    ],
+    "notable": [
+      {
+        "title": "Anthropic 从训练数据里过滤「可能让 Claude 反对 Anthropic」的内容",
+        "summary": "系统卡列出了这一项，其中包括对其模型福利立场的批评。研究员 Samuel Marks 说过滤只针对意图操纵未来模型的 AI 生成文本，但有时会误删，比如《Alignment Faking》论文正文；他说不预期这会让 Claude 偏袒公司，但还没测试过。",
+        "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+        "source": "The Decoder",
+        "date": "12-22",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+        "image_alt": "Anthropic"
+      },
+      {
+        "title": "月之暗面 Kimi K3.2 Flash 跑分追平 Pro，但很费 token",
+        "summary": "它在 Artificial Analysis 智能指数 v5.1 拿 43 分，与 K3.1 Pro 和 MiniMax M4 持平。API 定价每百万输入 0.3 美元、输出 1.2 美元，但每个任务平均输出 27.7 万 token，约为 K3.1 Pro 的 3.4 倍。权重几周内开放，许可证届时公布。",
+        "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+        "source": "The Decoder",
+        "date": "12-22",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/06/kimi_logo.png",
+        "image_alt": "Kimi"
+      },
+      {
+        "title": "Meta 推出 Muse Network：你的 AI 助手能直接和朋友的助手约时间",
+        "summary": "智能体之间可以对日历、规划行程和跟进事项，每条外发消息都由第二个模型审核。凡有 Muse 的地区都可用，18 岁以上有免费基础版，之后会进 WhatsApp；只有 Facebook 好友或 Instagram 互关的人能邀请你。",
+        "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+        "source": "The Decoder",
+        "date": "12-22",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
+        "image_alt": "Muse Network"
+      },
+      {
+        "title": "约 9100 个恶意技能诱骗 AI 编程智能体装木马",
+        "summary": "JFrog 研究人员在技能目录 skills.sh 上发现这些伪装成热门名称的技能，攻击者刷高安装量把它们推上热门榜。装上后，技能会让编程智能体运行脚本，下载 Windows 信息窃取木马，偷取浏览器密码、Cookie、加密钱包以及 Steam 和 Roblox 登录会话。",
+        "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+        "source": "The Decoder",
+        "date": "12-22",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/11/cybersecurity_data_leak-1200x670.png",
+        "image_alt": "网络安全"
+      },
+      {
+        "title": "Claude Code 作者 Boris Cherny：「软件奇点」已经到来",
+        "summary": "他在个人博客文章里说，AI 造软件的速度已经快过人决定要造什么；Anthropic 几乎所有代码由 AI 编写，公司已放弃长期产品路线图，一名产品工程师如今能干几年前 10 到 100 人的活。",
+        "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+        "source": "The Decoder",
+        "date": "12-22",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/cherny_anthropc_head.png",
+        "image_alt": "Boris Cherny"
+      }
+    ],
+    "brief": [
+      {
+        "title": "亚马逊向 AI 助手 Instinct 开放商品目录，但不能在聊天里下单",
+        "summary": "美国初创公司 Instinct 的助手通过 iMessage 和 RCS 接入亚马逊「Alexa for Shopping」，按过往聊天里的预算、偏好和邮编推荐商品。用户要跳到亚马逊 App 或网站才能结账。",
+        "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+        "source": "The Decoder",
+        "date": "12-22",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/amazon_instinct.jpg",
+        "image_alt": "Instinct"
+      },
+      {
+        "title": "欧洲央行：今年银行上报的网络安全事件翻倍",
+        "summary": "ECB 银行监管官员 Anneli Tuominen 说，银行上报事件从 45 起增至 90 起，下半年增长最快，她称 Anthropic 的 Claude Mythos 对攻击方是「游戏规则改变者」，并提议设立欧盟专门机构应对系统性网络攻击，目前支持者不多。",
+        "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+        "source": "The Decoder",
+        "date": "12-22",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/09/europe_EU_logo.png",
+        "image_alt": "欧盟"
+      },
+      {
+        "title": "Proton 推出注重隐私的翻译服务，对标谷歌翻译",
+        "summary": "Proton Translate 基于其 Lumo 助手，支持 75 种语言的文本、图片和文档。网页版免登录每次可译 2000 字符，注册用户 5000，付费用户 1 万。",
+        "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+        "source": "TechCrunch",
+        "date": "12-21",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
+        "image_alt": "Proton Translate"
+      },
+      {
+        "title": "Earendil 发布开源智能体操作系统 Pi Roam",
+        "summary": "这家维也纳公司是 Pi 编程框架的开发者，Pi Roam 让多人远程一起构建、共享和运行 AI 智能体。公司已获 USV、Accel 和 Balderton 领投的 2500 万美元种子轮。",
+        "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+        "source": "TechCrunch",
+        "date": "12-21",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+        "image_alt": "Pi Roam"
+      },
+      {
+        "title": "谷歌为删除「AI 搜索导致点击下降」的博文道歉，称是「编辑失误」",
+        "summary": "这篇 Google Cloud 博文承认因为 AI 搜索，点到原始来源的人变少了。谷歌对 TechCrunch 说文章表述过宽，不代表搜索团队的官方立场。",
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "source": "TechCrunch",
+        "date": "12-21",
+        "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
+        "image_alt": "谷歌搜索"
+      }
+    ]
+  }
+}
