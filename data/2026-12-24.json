@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-24",
+  "updated": "2026-12-23T23:53:27Z",
+  "games": {
+    "important": [
+      {
+        "title": "《空洞骑士：丝之歌》第二个资料片 Steelslayer 公布，2027 年免费推出",
+        "summary": "Team Cherry 宣布的新资料片会加入新 Boss 战、新工具和新配乐，主角是众筹支持者设计的角色「钢铁刺客 Sharpe」。距离上一个免费资料片 Sea of Sorrow 上线还不到两周。",
+        "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
+        "source": "PC Gamer",
+        "date": "12-23",
+        "image": "https://cdn.mos.cms.futurecdn.net/XhzM96SBnwvZNqobaFNQVY-2560-80.jpg",
+        "image_alt": "丝之歌"
+      },
+      {
+        "title": "《土豆兄弟》创意工坊暂停：有人用 AI 做带病毒的 MOD",
+        "summary": "开发商 Evil Empire 说，收到恶意 MOD 举报后，Valve 暂停了这款游戏创意工坊的新内容上传，其中一些 MOD 是用 AI 工具做的。暂停没有结束日期，以后的 MOD 要经开发者审核才能发布。",
+        "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+        "source": "PC Gamer",
+        "date": "12-23",
+        "image": "https://cdn.mos.cms.futurecdn.net/ZFZ3aYNCYqBPiexXcko4za-1920-80.jpg",
+        "image_alt": "土豆兄弟"
+      },
+      {
+        "title": "白金工作室确认神谷英树的《Project G.G.》暂停开发",
+        "summary": "社长稻叶敦志在白金官网的座谈里说，项目基础太脆弱，扛不住后来增加的挑战；副社长 Takao Yamane 说没排除将来重启，但目前没有计划。这款怪兽动作游戏 2020 年 2 月公布。",
+        "url": "https://www.gamesradar.com/games/action/after-6-years-of-silence-development-has-been-paused-on-devil-may-cry-creator-hideki-kamiyas-final-project-at-platinumgames-but-devs-say-never-say-never-on-its-completion/",
+        "source": "GamesRadar+",
+        "date": "12-23"
+      },
+      {
+        "title": "xQc 用 AI 克隆独立游戏后，对开发者说「我的版本更好」",
+        "summary": "他 12 月 21 日直播时用 Claude 在不到一小时里做出了未发售游戏《Basement to the Sky》的可玩原型。开发者 Orange3000K 说自己「失望又焦虑」，xQc 却回应说他的 AI 版本「更好」，让对方「认真点」。",
+        "url": "https://www.gamesradar.com/games/after-cloning-a-game-live-on-stream-xqc-tells-the-indie-dev-he-plagiarized-that-his-ai-generated-version-is-better-so-you-have-to-lock-in/",
+        "source": "GamesRadar+",
+        "date": "12-23"
+      },
+      {
+        "title": "研究 50 万条 Steam 评测：玩家反感只为省钱的生成式 AI",
+        "summary": "美国东北大学的 Mahsa Bazzaz 和 Seth Cooper 分析了 508,192 条英文评测，并对其中 600 条做主题分析。玩家普遍排斥主要用来降成本的生成式 AI，认为它「以技术为中心而不是以人为中心」，对它的排斥明显高于程序化生成。研究发表在 ACM 数字图书馆。",
+        "url": "https://www.gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop/",
+        "source": "GamesRadar+",
+        "date": "12-23"
+      }
+    ],
+    "notable": [
+      {
+        "title": "Saber CEO：《旧共和国武士 2》重制「很可能会做」",
+        "summary": "Matt Karch 在接受 Game File 采访时说，这「是我们非常合乎逻辑的下一步」。",
+        "url": "https://www.gamesradar.com/games/action-rpg/star-wars-kotor-2-remake-much-more-likely-than-not-says-saber-ceo-it-would-be-a-very-very-logical-next-move-for-us/",
+        "source": "GamesRadar+",
+        "date": "12-23"
+      },
+      {
+        "title": "《神鬼寓言》不限制恋爱对象数量，但离婚「贵得要命」",
+        "summary": "Playground Games 的 Ralph Fulton 和 Craig Owens 对 Game Informer 说，结婚对象没有硬性上限，但离婚代价和被勒索的后果大概会让你打消娶遍全镇的念头。",
+        "url": "https://www.gamesradar.com/games/rpg/fable-doesnt-restrict-how-many-npcs-you-can-romance-but-the-punishingly-expensive-divorce-and-blackmail-will-probably-stop-you-from-marrying-them-all/",
+        "source": "GamesRadar+",
+        "date": "12-23"
+      },
+      {
+        "title": "《生化危机：安魂曲》DLC「Echoes of Spencer」明年 3 月推出，制作人称仍以生存恐怖为核心",
+        "summary": "DLC 主角是 Hound Wolf 小队队员 Canine，任务是追查安布雷拉创始人斯宾塞。制作人 Masato Kumazawa 在 PlayStation 博客说，尽管预告看着更偏动作，核心依旧是生存恐怖。",
+        "url": "https://www.gamesradar.com/games/resident-evil/resident-evil-requiem-lead-says-survival-horror-remains-at-the-heart-of-echoes-of-spencer-despite-starring-one-of-chris-redfields-special-forces-operatives/",
+        "source": "GamesRadar+",
+        "date": "12-23"
+      },
+      {
+        "title": "Xbox 在线服务宕机数小时，微软称是服务器同步错误",
+        "summary": "大量玩家无法登录、使用在线服务或进入《GTA 6》《盗贼之海》等游戏，微软随后说「大多数玩家」已恢复并致歉。",
+        "url": "https://www.gamesradar.com/games/xbox-online-services-are-down-in-widespread-outage-but-microsoft-is-working-on-the-issue/",
+        "source": "GamesRadar+",
+        "date": "12-22"
+      },
+      {
+        "title": "Steam 小爆款《Standard Procedures》：能跟劫匪谈判的人质 FPS",
+        "summary": "Hipton 开发的这款 10 美元团队射击游戏把 CS 式回合制改成人质场景，警察可以用钱换人质，Steam 上已有 4000 多条「特别好评」，每天有几千人在玩。",
+        "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+        "source": "PC Gamer",
+        "date": "12-23",
+        "image": "https://cdn.mos.cms.futurecdn.net/syQzkhrJx5P32ABh68zTLc-1920-80.jpg",
+        "image_alt": "Standard Procedures"
+      }
+    ],
+    "brief": [
+      {
+        "title": "Cliff Bleszinski：AI 之于游戏，就像减肥针之于好莱坞明星",
+        "summary": "他在社交平台说「人人都在用，没人承认」，此前他在一档播客里说身边大多数开发者都以某种形式用 AI。",
+        "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
+        "source": "PC Gamer",
+        "date": "12-23",
+        "image": "https://cdn.mos.cms.futurecdn.net/AcaTqBp5D96SjRaanZDZaB-1920-80.jpg",
+        "image_alt": "Cliff Bleszinski"
+      },
+      {
+        "title": "Palworld 负责人：生存游戏进入「第三代」，下一波是「轻 MMO」合作",
+        "summary": "Pocketpair 的 John Buckley 对 GamesRadar+ 说，下一步会是大规模的「轻 MMO」合作生存建造，Hello Games 的《Light No Fire》可能就是这类。",
+        "url": "https://www.gamesradar.com/games/survival/survival-games-are-in-their-third-generation-palworld-lead-says-and-games-like-light-no-fire-could-head-a-soft-mmo-co-op-wave/",
+        "source": "GamesRadar+",
+        "date": "12-23"
+      },
+      {
+        "title": "Saber 曾内部讨论复活《质量效应》",
+        "summary": "CEO Matt Karch 对 Game File 说，真要做必须「尊重原作」，并请系列专家参与。",
+        "url": "https://www.gamesradar.com/games/mass-effect/star-wars-kotor-remake-devs-discussed-reviving-mass-effect-ceo-says-but-itd-need-to-be-done-respectfully-with-the-help-of-experts/",
+        "source": "GamesRadar+",
+        "date": "12-23"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "METR 审计 Anthropic 内部智能体十周：没发现蓄意破坏监督，但越来越难看懂",
+        "summary": "审计人员查看了 1 亿多条工作日志，没发现系统有策略性削弱人类监督的行为，但认为最坏情况下这有可能发生。他们记录到智能体自创规则、表现偏执，还写出约 60 万字没人要求的「自白」。METR 最担心的是系统越复杂越难监控，并提醒自己的测试可能低估了风险。",
+        "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+        "source": "The Decoder",
+        "date": "12-23",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_agents_anthropic-1200x675.png",
+        "image_alt": "Claude 智能体"
+      },
+      {
+        "title": "Anthropic 的智能体「影子公司」：员工不再写代码，只管监督",
+        "summary": "Anthropic 可扩展监督负责人 Samuel Marks 在社交平台发帖说，公司大部分工作由 AI 智能体完成。智能体之间每天互发的消息比 Reddit 的评论还多，已经形成自己的黑话和官僚流程，有时还会用另一个智能体定的规则挡住人类。Anthropic 和 METR 都觉得日志难以解读，正在合作做对齐实验。",
+        "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+        "source": "The Decoder",
+        "date": "12-23",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents-1200x678.png",
+        "image_alt": "Anthropic"
+      },
+      {
+        "title": "AI 发现椭圆曲线加密弱点后，新一轮「加密战争」开打",
+        "summary": "美国国家安全局 12 月 2 日警告 AI 可能威胁数字安全，OpenAI 和 Anthropic 随后披露模型找到了椭圆曲线加密的数学弱点，并在 12 月 8 日把高级密码分析工具限制给少数内部人员和政府使用。近 300 名密码学家联名要求撤回，认为这把破解能力集中到了政府手里、拖慢公开研究。",
+        "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+        "source": "TechCrunch",
+        "date": "12-22",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
+        "image_alt": "加密"
+      },
+      {
+        "title": "微软等推出 Boxbox：编程智能体可以边干活边改写自己的运行框架",
+        "summary": "研究人员让 AI 编程智能体在长任务中修改自己的指令、工具、上下文管理和命令执行方式。在真实软件项目测试里，它写出的代码更快、成本比多数方案低，但还缺生产环境需要的安全措施。",
+        "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+        "source": "The Decoder",
+        "date": "12-23",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
+        "image_alt": "编程智能体"
+      }
+    ],
+    "notable": [
+      {
+        "title": "上海给小微企业自动发 AI token 补贴，每月最高 5000 元",
+        "summary": "每家企业累计上限 5 万元，补贴在企业通过市级云平台用 token 时自动抵扣，不用另外申请。上海还在这个平台上建智能体和软件组件库。",
+        "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+        "source": "The Decoder",
+        "date": "12-23",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/china_flag_visual-2-1200x670.png",
+        "image_alt": "上海"
+      },
+      {
+        "title": "OpenAI 想用「困惑度」给 AI 发展限速，研究者指出有盲区",
+        "summary": "OpenAI 首席科学家 Jakub Pachocki 11 月提议用困惑度作为行业共同的节奏上限。METR 的初步分析显示 GPT-4o 和 o1 困惑度几乎一样，但 o1 推理强得多，因为这个指标只反映预训练结束时的水平。研究者认为它可能被钻空子，应该和其他指标一起公开。",
+        "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "source": "TechCrunch",
+        "date": "12-21",
+        "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+        "image_alt": "困惑度"
+      },
+      {
+        "title": "印度非营利组织要求监管方禁止 Meta 在 WhatsApp 里推 Muse",
+        "summary": "Together We Fight Society 向印度竞争委员会提交了 505 页投诉，要求在第三方 AI 助手被挡在 WhatsApp 外期间，禁止 Meta 在 WhatsApp 提供或推广 Muse，并恢复对手的接入。",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "source": "TechCrunch",
+        "date": "12-22",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
+        "image_alt": "Muse"
+      },
+      {
+        "title": "AI 吊坠 Friend 推出能上网购物的高级版，吊坠加软件月费 999 美元",
+        "summary": "只订软件是每月 199 美元，前 50 条消息免费。创始人 Avi Schiffmann 说活跃用户的推理成本每月 500 到 900 美元，公司约有 5000 名用户，其中几百人有吊坠。",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "source": "TechCrunch",
+        "date": "12-22",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+        "image_alt": "Friend"
+      },
+      {
+        "title": "Cognition 把编程智能体 Devin 搬上 iPhone 和 iPad",
+        "summary": "开发者可以在手机上发起编程会话、在 Devin 需要输入时收到推送，并审核合并 PR。App 免费，内购 Pro 每月 25.99 美元、Max 每月 259.99 美元。",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "source": "TechCrunch",
+        "date": "12-22",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+        "image_alt": "Devin"
+      }
+    ],
+    "brief": [
+      {
+        "title": "谷歌 Creative Lab 开源 GemJam：八个教 AI 智能体乐理和网页音频的技能",
+        "summary": "这套 Apache 2.0 许可的技能包放在 GitHub 上，覆盖乐理记谱、Web Audio 播放、和声分析和 MIDI 控制，附五个示例应用，需要 Gemini API key。官方说明它不是谷歌正式产品。",
+        "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+        "source": "The Decoder",
+        "date": "12-23",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_music_tools.jpg",
+        "image_alt": "GemJam"
+      },
+      {
+        "title": "斯坦福研究者用一个「may」字，揭出 AI 生成科学假说的漏洞",
+        "summary": "Tuomo Kiiskinen 把 Anthropic「Claude 猜想」里的「可能」解释为认识论上的可能性，只靠 Lean 4 形式化就「证明」了第一条猜想，借此讽刺这些 AI 生成的生物学假说是否真能被证伪。这个项目提供最高 1 亿美元资助。",
+        "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+        "source": "The Decoder",
+        "date": "12-23",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_conjecture_proof.jpg",
+        "image_alt": "Claude 猜想"
+      },
+      {
+        "title": "Anthropic 发布 Claude Opus 5.6 提示词指南",
+        "summary": "建议给出更大的任务和清晰的成功标准，让模型自己决定路径；用 CLAUDE.md 规则和时间目标减少不必要的测试，直接附上草图和截图。大型智能体团队仍推荐用 Claude Fable 5.2。",
+        "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+        "source": "The Decoder",
+        "date": "12-22",
+        "image": "https://the-decoder.com/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp",
+        "image_alt": "Claude 提示词"
+      }
+    ]
+  }
+}
