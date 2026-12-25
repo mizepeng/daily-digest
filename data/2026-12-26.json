@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-26",
+  "updated": "2026-12-25T23:54:53Z",
+  "games": {
+    "important": [
+      {
+        "title": "Epic 圣诞第十款神秘限免是《死亡循环》",
+        "summary": "Epic 游戏商城 12 月 25 日 UTC 16:00 放出 Bethesda 的《死亡循环》，限免只有约 24 小时，领取后永久保留。这是 Epic 年末神秘限免活动第一次送出大厂作品。",
+        "url": "https://gg.deals/freebie/epics-tenth-mystery-freebie-december-25-is-finally-a-game-from-a-major-publisher/",
+        "source": "GG.deals",
+        "date": "12-25",
+        "image": "https://img.gg.deals/99/7b/59b122c5e8ccad4773987d6b5a297dafae6d_1200cr630_Q100.png",
+        "image_alt": "死亡循环"
+      },
+      {
+        "title": "史克威尔艾尼克斯的 AI 测试工具：工程师说「之前辛苦搭的大部分系统都用不上了」",
+        "summary": "AI 与引擎开发部主程 Hiroshi Iwasaki 在 11 月的 CEDEC+KYUSHU 2026 上介绍：大模型先读懂人写的测试说明、自己摸索怎么操作，再把步骤写给更快更便宜的小模型去大规模执行。他认为 AI 仍会犯常识错误，人类测试员不会消失，但工作会转向把经验写成 AI 能用的说明。",
+        "url": "https://automaton-media.com/en/news/square-enixs-new-ai-powered-tools-are-so-good-at-quality-assurance-that-humans-are-already-serving-a-completely-different-role-in-the-process-according-to-engineer/",
+        "source": "Automaton",
+        "date": "12-24",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/ss_ac55429444a04a7f76eaa9586f3d2d25e4e7ca41.1920x1080_1920x1080.jpg",
+        "image_alt": "史克威尔艾尼克斯"
+      },
+      {
+        "title": "卡普空社长：角色设计、玩法这类创意工作不会交给 AI",
+        "summary": "社长 Haruhiro Tsujimoto 接受共同社采访时说，卡普空只把 AI 用在查错这类提效工作上。公司 2 月已向投资者表示不会在游戏里放 AI 生成的素材，目前用 AI 做测试和沟通，包括基于 Gemini 的试玩系统和内部智能体。",
+        "url": "https://automaton-media.com/en/news/capcom-has-no-intention-of-replacing-tasks-that-rely-on-human-creativity-with-ai-president-haruhiro-tsujimoto-says/",
+        "source": "Automaton",
+        "date": "12-24",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/10/20261022-74119-header.jpg",
+        "image_alt": "卡普空"
+      },
+      {
+        "title": "动作 RPG《HARUKA: Beyond the Stars》延期到 2027 年，将开众筹",
+        "summary": "atelier mimina 开发、PLAYISM 发行的这款科幻动作 RPG 原定 2026 年，登陆 PC（Steam）、PS5 和 Switch，支持中文。众筹将在日本 Campfire 平台 2027 年 1 月 22 日到 3 月 7 日进行，目标 100 万日元，所有支持者会进制作名单。",
+        "url": "https://automaton-media.com/en/news/anime-style-sci-fi-action-rpg-haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced-to-fund-final-stretch-of-development/",
+        "source": "Automaton",
+        "date": "12-24",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261224-77326-header.jpg",
+        "image_alt": "HARUKA"
+      }
+    ],
+    "notable": [
+      {
+        "title": "为了做《死亡搁浅》，小岛工作室先做了桌游，还去冰岛考察两周",
+        "summary": "美术总监 Takayuki Uchida 和设计师 Hiroaki Yoshiike 在 CEDEC+KYUSHU 2026 上说，选引擎前团队先用桌游验证社交玩法，美术和关卡设计还去爬了那须山体验恶劣地形。一代考察了冰岛 43 处地点；二代受疫情影响，改用澳大利亚协调员、照片和卫星与激光雷达地形数据。",
+        "url": "https://automaton-media.com/en/news/kojima-productions-built-a-death-stranding-boardgame-spent-two-weeks-exploring-iceland-and-climbed-mountains-to-better-understand-the-experience-when-planning-the-title-developers/",
+        "source": "Automaton",
+        "date": "12-24",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/ds2_sop2024_screenshot018_1920x1080.jpg",
+        "image_alt": "死亡搁浅2"
+      },
+      {
+        "title": "Toby Fox：做完《三角符文》再开新游戏",
+        "summary": "任天堂发布了 ZUN 与 Toby Fox 对谈的最后一部分。ZUN 说自己本想做别的游戏，结果所有项目最后都成了东方系列；Toby Fox 则表示会先把《三角符文》做完。",
+        "url": "https://automaton-media.com/en/news/touhou-project-creator-zun-thought-hed-make-other-games-but-all-of-his-projects-ended-up-being-touhou-he-shares-in-a-discussion-with-toby-fox/",
+        "source": "Automaton",
+        "date": "12-25",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261225-77358-header.jpg",
+        "image_alt": "东方与三角符文"
+      },
+      {
+        "title": "《炽焰天穹》主线最终章 2027 年 3 月推出，五年故事完结",
+        "summary": "Wright Flyer Studios 与 Key 在 12 月 24 日的官方直播中宣布，具体日期未定。为方便玩家补进度，12 月 25 日到 1 月 11 日开放只限主线的官方「作弊模式」，可跳过探索、提升属性。",
+        "url": "https://automaton-media.com/en/news/heaven-burns-reds-final-main-story-chapter-drops-in-march-2027-bringing-its-five-year-narrative-to-a-conclusion/",
+        "source": "Automaton",
+        "date": "12-25",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261225-77391-header.jpg",
+        "image_alt": "炽焰天穹"
+      },
+      {
+        "title": "《幻想水浒传 STAR LEAP》开发者：最看重满足老玩家期待",
+        "summary": "制作人 Shinya Fujimatsu 和总监 Yoshiki Takeyama 接受电击 Online 采访时这样说。这是系列 2012 年后第一部正统新作，已在日本上线手机版，Steam 版在计划中，尚无日期。",
+        "url": "https://automaton-media.com/en/news/suikoden-star-leap-developers-say-meeting-the-expectations-of-series-fans-was-their-biggest-priority-working-on-the-game/",
+        "source": "Automaton",
+        "date": "12-25",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/ss_2a33267eca547a2ced057940946c8a1a7840551c.1920x1080_1920x1080.jpg",
+        "image_alt": "幻想水浒传"
+      },
+      {
+        "title": "CyberConnect2 辟谣：没有在做《电锯人》动作游戏",
+        "summary": "一个自称「讽刺账号」的帖子称该公司在谈一款受《鬼泣 5》启发的《电锯人》游戏，CEO Hiroshi Matsuyama 在社交平台上否认，说公司没有这个授权，也没在开发，同时否认了传闻中的《咒术回战》动作 RPG。",
+        "url": "https://automaton-media.com/en/news/cyberconnect2-is-not-making-a-chainsaw-man-action-game-ceo-hiroshi-matsuyama-debunks-the-viral-rumor/",
+        "source": "Automaton",
+        "date": "12-25",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261225-77351-header.jpg",
+        "image_alt": "CyberConnect2"
+      }
+    ],
+    "brief": [
+      {
+        "title": "粉丝重制的《乐高赛车》加入新赛道，原版开发者也来帮忙",
+        "summary": "开发者 Navigator Sharp 做了免费的网页版重制《Step On It》，后来联系上部分原版开发者，一起加入四条赛道的新赛区、升级的车辆编辑器和一个日本战国主题的对手。",
+        "url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+        "source": "Kotaku",
+        "date": "12-25",
+        "image": "https://kotaku.com/app/uploads/2026/12/legoracers.jpg",
+        "image_alt": "乐高赛车"
+      },
+      {
+        "title": "PC Gamer 2026 年度最佳 PC 手柄：30 美元的 GameSir Nova Lite 2",
+        "summary": "原价 30 美元，打折时 24 美元，却有霍尔摇杆、无线连接和机械十字键，评测者称它是「平价手柄的新标杆」。",
+        "url": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/",
+        "source": "PC Gamer",
+        "date": "12-25",
+        "image": "https://cdn.mos.cms.futurecdn.net/VPMrSuhzLgYJsqYZSQSkFQ-1920-80.png",
+        "image_alt": "GameSir Nova Lite 2"
+      },
+      {
+        "title": "《皇牌空战》系列一小时音乐会录像公开",
+        "summary": "Game Informer 放出「Ace Combat Live Music Fest 2026」的完整录像，前半场是系列老作品，后半场是今年的《皇牌空战 8》。",
+        "url": "https://gameinformer.com/2026/12/24/check-out-this-hour-long-ace-combat-concert-showing-off-one-of-the-years-best",
+        "source": "Game Informer",
+        "date": "12-24",
+        "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/24/b8928af2/ace%20combat%208%20live%20music%20fest.jpg.webp",
+        "image_alt": "皇牌空战8"
+      },
+      {
+        "title": "毛茸茸城市生活模拟《WonderPaws》招募 Steam 封测",
+        "summary": "莉莉丝旗下 Cat Paw Latte 开发、Farlight Games 发行，报名到 1 月 15 日，入选者 1 月 20 日到 27 日在 Steam 上测试，之后也会出手机版。",
+        "url": "https://automaton-media.com/en/news/cute-furry-city-life-sim-wonderpaws-is-accepting-closed-beta-testers-on-steam-room-sharing-with-fluffy-friends-in-an-urban-animal-world/",
+        "source": "Automaton",
+        "date": "12-25",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261225-77344-header.jpg",
+        "image_alt": "WonderPaws"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "Claude 推出「保存的登录信息」测试功能，可替用户登录网站",
+        "summary": "Claude 能保存网站密码并代为登录，选择开启后定时任务里也能用。默认每次登录都要用面容或指纹等通行密钥确认，选「始终允许」则多数情况不再询问。目前向美国的 Pro、Max、Ultra 付费用户逐步开放，覆盖网页、iPhone 和 Mac；安全专家提醒提示词注入风险，Anthropic 也建议不要让定时任务去购物、发消息或打开敏感文件。",
+        "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
+        "source": "The Next Web",
+        "date": "12-25",
+        "image": "https://media.thenextweb.com/2026/12/claude-website-homepage-thinking-partner-screen.jpg",
+        "image_alt": "Claude"
+      },
+      {
+        "title": "Anthropic 开源漏洞扫描器两个月发出 8.5 万份报告，约四分之一已修复",
+        "summary": "OSS Scanner 免费检查报名的开源项目，报告不经人工审核直接发出，已有 594 个项目加入，开发者修了 21,337 个问题。curl 负责人 Daniel Stenberg 说一次收到的 45 份安全报告里只有 5 个是低危漏洞，报告质量高但「太急于把问题叫成漏洞」。",
+        "url": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl",
+        "source": "The Next Web",
+        "date": "12-25",
+        "image": "https://media.thenextweb.com/2026/10/php2shell-dual-monitors-php-code-mac-studio-desk.jpg",
+        "image_alt": "代码"
+      },
+      {
+        "title": "Google DeepMind 新基准：最强的 AI 智能体日常任务也有近三成做不好",
+        "summary": "MultiVerse 在 Gmail、Slack 等 35 个服务的仿真环境里测试 12 个模型，GPT-6 Astra 成功率最高，约 70%。失败的主要原因是智能体缺信息时不去问用户，比如收件箱和日历里都找不到的新会议时间。",
+        "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+        "source": "The Decoder",
+        "date": "12-25",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
+        "image_alt": "智能体基准"
+      },
+      {
+        "title": "特朗普表示会签署 AI 芯片出口管制法案，中国警告反制",
+        "summary": "两党法案 S.6088 收紧向中国出售 AI 芯片和制造设备，Blackwell 等最强芯片不发许可，H200 等旧款在通知国会后仍可申请。中国外交部称法案「倒退」，若成为法律将采取「坚决反制」。",
+        "url": "https://thenextweb.com/news/trump-sign-chip-export-bill-up-to-president-china",
+        "source": "The Next Web",
+        "date": "12-25",
+        "image": "https://media.thenextweb.com/2026/11/trump-waves-air-force-one-stairs-china-visit-2026.jpg",
+        "image_alt": "芯片法案"
+      }
+    ],
+    "notable": [
+      {
+        "title": "卡内基梅隆大学开源 FlashCUA，电脑操控速度约是 OpenAI Skydive 的两倍",
+        "summary": "这套工具让开源视觉语言模型不经专门训练就能实时操作电脑：Qwen4-35B-A3B 在单张 B300 上每步约 100 毫秒，OSWorld-50 完成率 75.8%，Skydive 默认模式为 87.6%。代码以 Apache 2.0 发布，研究者不建议未经训练直接用于生产。",
+        "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+        "source": "The Decoder",
+        "date": "12-25",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
+        "image_alt": "FlashCUA"
+      },
+      {
+        "title": "专门骗过 AI 检测器的「人味化」模型上线，检测方也在升级",
+        "summary": "Slashy Labs 的 Prose 改写后，Pangram 把 30 篇里的 27 篇判为人写；EcoGPT 称自家 EcoHuman-1 全部通过检测，同时推出检测模型 EcoSlop-9B。这些数字都来自小规模自测，没有独立验证。",
+        "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+        "source": "The Decoder",
+        "date": "12-25",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
+        "image_alt": "AI 检测"
+      },
+      {
+        "title": "日本选中 Sakana AI 开发能自我改进的机器人和无人机 AI",
+        "summary": "日本新能源产业技术综合开发机构（NEDO）从五家申请者中选定 Sakana AI，项目预算上限 220 亿日元，Sakana 分到多少未公开。它将做智能体用的语言模型和基于真实数据的世界模型，2026 到 2028 财年在无人机和机械臂上测试。",
+        "url": "https://thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai",
+        "source": "The Next Web",
+        "date": "12-25",
+        "image": "https://media.thenextweb.com/2026/10/ai-text-inside-open-human-head-3d-render.jpg",
+        "image_alt": "Sakana AI"
+      },
+      {
+        "title": "得州议案：AI 是产品不是人，不能结婚、拥有财产或当董事",
+        "summary": "共和党州参议员 Angela Paxton 提交的 SB 594 要求按产品责任法处理 AI，法院不得把过错归给 AI 本身，责任由开发者、部署者或用户承担。议会 2027 年 1 月 12 日开会审议，通过后 9 月 1 日生效。",
+        "url": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
+        "source": "SiliconANGLE",
+        "date": "12-24",
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/texasaibill-800x450.png",
+        "image_alt": "得州议案"
+      }
+    ],
+    "brief": [
+      {
+        "title": "OpenAI 说明 ChatGPT 搜索如何用你的个人数据",
+        "summary": "大致位置、之前的对话、自定义指令、连接的应用和记忆都可能影响搜索结果。想要不个性化的结果，可以开临时聊天并在发第一条消息前选「Unpersonalized」。",
+        "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+        "source": "The Decoder",
+        "date": "12-25",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern-1200x675.png",
+        "image_alt": "ChatGPT"
+      },
+      {
+        "title": "英伟达开源 nano-code2video：用代码生成可编辑的 Blender 3D 场景",
+        "summary": "团队称拉力赛演示用了 515 个智能体跑 33 小时、约 63 亿 token，花费约 4500 美元；新的 nano-skill 让智能体一开始就写更精简的代码，token 成本降了 69%。",
+        "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+        "source": "The Decoder",
+        "date": "12-25",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+        "image_alt": "nano-code2video"
+      },
+      {
+        "title": "研究：AI 智能体还很难看完会议视频就把文件改好",
+        "summary": "阿里巴巴和多所大学的 Omni-CoWork 基准要求智能体看会议、按讨论结果改文件。最好的模型也很少全部完成，人类大多能做到，研究者认为智能体还不够可靠。",
+        "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+        "source": "The Decoder",
+        "date": "12-25",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
+        "image_alt": "Omni-CoWork"
+      },
+      {
+        "title": "莱莎 AI 聊天应用加入短视频功能，角色用语音视频回复你",
+        "summary": "SpiralAI 的《RyzaChat: AI》1.2.3 版推出「Ryza Shorts」：给莱莎发消息，会收到全程配音、带字幕的视频回复，可以像短视频一样刷和分享。应用登陆 iOS 和 Android。",
+        "url": "https://automaton-media.com/en/news/atelier-ryza-ai-chat-app-adds-a-tiktok-like-shorts-feature-that-lets-you-scroll-through-personalized-videos-of-the-titular-alchemist/",
+        "source": "Automaton",
+        "date": "12-24",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261224-77254-header.jpg",
+        "image_alt": "莱莎"
+      }
+    ]
+  }
+}
