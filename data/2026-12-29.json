@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-29",
+  "updated": "2026-12-28T23:53:56Z",
+  "games": {
+    "important": [
+      {
+        "title": "Epic 第 13 款神秘限免：《异形：隔离》，新加坡时间今晚 24 点截止",
+        "summary": "Epic 游戏商城本轮假日神秘游戏揭晓为 2014 年的第一人称生存恐怖游戏《异形：隔离》，原价 39.99 美元，限免到 12 月 29 日美东时间上午 11 点（新加坡时间 12 月 30 日 0 点），领取后永久保留。",
+        "url": "https://gamerant.com/epic-games-store-free-alien-isolation-dec-28/",
+        "source": "Game Rant",
+        "date": "12-28",
+        "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/12/epic-games-store-13th-free-mystery-game-reveal-gamerant.jpg?w=1600&h=900&fit=crop",
+        "image_alt": "异形：隔离"
+      },
+      {
+        "title": "《桌游模拟器》开发商回应 AI 质疑：美术没用生成式 AI，但写代码用了",
+        "summary": "此前玩家怀疑 2.0 大更新里有 AI 生成的美术，Berserk Games 发布声明：标志、美术、模型等玩家能看到的素材都没用生成式 AI，但团队在编程、自动化测试和排查 bug 时用了「AI 辅助编程」。Steam 的 AI 披露规则只管可见素材，所以商店页没写这一点；开发商也为 2.0 更新带来的问题道歉。",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+        "source": "PC Gamer",
+        "date": "12-28",
+        "image": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
+        "image_alt": "桌游模拟器"
+      },
+      {
+        "title": "《Elin》独立开发者 Noa：AI 进步太快，甚至考虑不再当程序员",
+        "summary": "Steam 上 Roguelike 沙盒 RPG《Elin》（前作《Elona》）的独立开发者 Noa 说，AI 的迅速进步让 Noa 重新考虑《Elin》的开发方向，甚至想过退休。Noa 认为 AI 抹平了资深独立开发者长期依靠的技术门槛，正在权衡今后坚持手工制作还是转向 AI。",
+        "url": "https://automaton-media.com/en/news/elona-and-elin-solo-developer-voices-worries-over-rapid-ai-advancements-impacting-experienced-indie-creators/",
+        "source": "Automaton",
+        "date": "12-28",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261228-77520-header.jpg",
+        "image_alt": "Elin"
+      },
+      {
+        "title": "《幻兽帕鲁》发行负责人：Steam 不该把关 AI 游戏，但 AI 标注是好事",
+        "summary": "Pocketpair 传讯与发行负责人 John Buckley 接受 GamesRadar+ 采访时说「Steam 不该做守门人」，该让市场决定 AI 游戏的成败；他预计 Valve 很快会加入强制的 AI 标签，玩家可以像过滤成人内容一样把它们过滤掉。",
+        "url": "https://www.gamesradar.com/games/steam-shouldnt-be-gatekeeping-says-palworld-lead-but-valves-ai-disclosures-are-still-a-good-thing-steam-always-does-right-by-the-gamers/",
+        "source": "GamesRadar+",
+        "date": "12-28"
+      }
+    ],
+    "notable": [
+      {
+        "title": "Toshihiro Nagoshi：名越工作室关门前《Gang of Dragon》已做出 Alpha 版",
+        "summary": "前《如龙》制作人 Toshihiro Nagoshi 在 Fami 通年末直播中透露，工作室关闭前游戏已有 Alpha 版本，对外只公布过 TGA 预告片。他说很想把游戏做完，但没细说关闭原因，现在以自由职业身份做项目，也在培养年轻人。",
+        "url": "https://automaton-media.com/en/news/nagoshi-studio-had-gang-of-dragon-alpha-version-ready-right-before-its-closure-toshihiro-nagoshi-reveals-i-wanted-to-see-it-through-to-the-end/",
+        "source": "Automaton",
+        "date": "12-28",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/06/20260617-68342-header.jpg",
+        "image_alt": "Gang of Dragon"
+      },
+      {
+        "title": "16 人合作游戏《Moon Sweepers》销量破 200 万",
+        "summary": "DragDrop Games 的 Steam 合作游戏，最多 16 人一起采集月尘卖钱、升级工具。10 月 23 日发售至今卖出超过 200 万份，开发团队从两个朋友的小项目扩大到开始招人。",
+        "url": "https://en.gamespark.jp/article/2026/12/28/3787.html",
+        "source": "Game*Spark",
+        "date": "12-28",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/104408.jpg",
+        "image_alt": "Moon Sweepers"
+      },
+      {
+        "title": "东京废墟探索游戏《Tokyo Stories》延期 4 年后定于 2027 年推出",
+        "summary": "Drecom 开发、Happinet 发行的像素风 3D 冒险游戏，舞台是空无一人的东京，目标 2027 年登陆 PC（Steam），具体日期未定。",
+        "url": "https://automaton-media.com/en/news/japanese-urban-liminal-space-exploration-game-tokyo-stories-to-release-in-2027-after-4-years-of-postponements/",
+        "source": "Automaton",
+        "date": "12-28",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/05/20260508-663260001.jpg",
+        "image_alt": "Tokyo Stories"
+      },
+      {
+        "title": "独立开发者：在 Steam 发行开放世界游戏的体验「糟透了」",
+        "summary": "Molleindustria 的 Paolo Pedercini 对 Edge 说，《Future? No Thanks!》上 Steam 后虽有愿望单和社交媒体热度，却几乎没得到算法推荐，同时在线最高只有 18 人；他认为 Steam「单一，对小众作品不利」。",
+        "url": "https://www.gamesradar.com/games/steam-feels-very-one-dimensional-and-detrimental-to-niche-work-explains-indie-dev-who-says-publishing-his-open-world-game-on-valves-store-was-absolutely-dreadful/",
+        "source": "GamesRadar+",
+        "date": "12-28"
+      },
+      {
+        "title": "暗黑童话冒险游戏《Ever Fables》公布，登陆 PC 等平台",
+        "summary": "越南胡志明市的独立工作室 NorthStar Games 公布新作，将登陆 PC（Steam）、PS5、Xbox Series 和 Switch 2，发售日未定。",
+        "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "source": "Gematsu",
+        "date": "12-27",
+        "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Ever-Fables-Ann_12-27-26.jpg",
+        "image_alt": "Ever Fables"
+      }
+    ],
+    "brief": [
+      {
+        "title": "《旧共和国武士 2》主设计 Chris Avellone：卖得好但没做完，不算胜利",
+        "summary": "Avellone 在 YouTube 访谈中说，尽管卢卡斯影业称赞，游戏赶工发售、很多地方没打磨好，「赚了很多钱的半成品」不值得庆祝。",
+        "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-disregards-lucasfilm-praise-because-releasing-an-unfinished-product-that-makes-a-lot-of-money-is-not-a-victory/",
+        "source": "GamesRadar+",
+        "date": "12-28"
+      },
+      {
+        "title": "前 Rockstar 技术总监：曾有一款以迈阿密为背景的「GTA 2.5」被砍",
+        "summary": "Obbe Vermeij 对 Digital Foundry 说，Rockstar 当年开始做一款俯视角、背景在迈阿密的「GTA 2.5」，1999 年底邓迪工作室关闭后项目搁置。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-was-working-on-gta-2-5-set-in-miami-but-it-got-canned-ex-grand-theft-auto-lead-reveals/",
+        "source": "GamesRadar+",
+        "date": "12-28"
+      },
+      {
+        "title": "《杀出重围》编剧：如果游戏生在 AI 时代，就得面对马克思主义",
+        "summary": "编剧 Sheldon Pacotti 对 PC Gamer 说，当年游戏没涉及马克思，部分因为苏联解体后的氛围；如果那时人们像今天一样担心 AI 让人失业，团队大概得讨论全民基本收入之类的话题。",
+        "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
+        "source": "PC Gamer",
+        "date": "12-28",
+        "image": "https://cdn.mos.cms.futurecdn.net/vLuf2MATvdCyMpmvzuBCGn-1920-80.jpg",
+        "image_alt": "杀出重围"
+      },
+      {
+        "title": "日本一软件把《Village in the Shade》加入故乡税回礼",
+        "summary": "岐阜县各务原市的故乡税回礼里，除《魔界战记 6》《幻想大陆战记》外，又加入了日本一的农场模拟游戏《Village in the Shade》（登陆 PC Steam 等平台）。",
+        "url": "https://automaton-media.com/en/news/nippon-ichi-software-now-offers-free-copies-of-village-in-the-shade-to-japanese-citizens-as-a-reward-for-paying-their-taxes/",
+        "source": "Automaton",
+        "date": "12-28",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/ss_f63080165d4fc0e9882310e52febe24792b662d7.1920x1080_1920x1080.jpg",
+        "image_alt": "Village in the Shade"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "Claude 桌面版被发现暗藏设备检测模块，Anthropic 已关闭",
+        "summary": "一名用户发现 Windows 版 Claude Desktop 里有个叫「Umber Finch」的设备验证模块，会执行 153 项系统查询、生成 136 个字段的报告，涉及设备标识、软硬件与网络信息，以及键鼠活动情况。Anthropic 的 Addy Osmani 说它只在部分账号上启用，用来识别批量注册和转卖访问权限，不读聊天内容；该功能现已关闭。",
+        "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+        "source": "The Decoder",
+        "date": "12-28",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+        "image_alt": "Anthropic"
+      },
+      {
+        "title": "美国芯片出口管制新法将生效：特朗普不签也不否决",
+        "summary": "国会一致通过《2026 出口管制现代化法案》，禁止向中国出售 Nvidia Blackwell 芯片，部分其他芯片出售前须通知国会，出口芯片还要有位置核验等措施。特朗普在 Truth Social 称法案「没有必要，严重损害对华关系」，但不会否决，法案约 1 月 1 日自动成为法律。",
+        "url": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan",
+        "source": "The Next Web",
+        "date": "12-28",
+        "image": "https://media.thenextweb.com/2026/11/trump-xi-shenzhen-summit-backdrop-walking-officials.jpg",
+        "image_alt": "美中芯片"
+      },
+      {
+        "title": "Mistral 披露 11 月遭入侵：部分 Vibe 沙盒的代码和文件可能外泄",
+        "summary": "11 月 3 日和 4 日创建、遭攻击时仍在运行的部分 Vibe 云沙盒被入侵者访问，里面可能有客户的源代码、上传文件和会话记录，Mistral 无法确认被拷走了什么。受影响用户应更换沙盒里存过的凭据和密钥、检查账号异常，并核查 Mistral GitHub App 的权限。",
+        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "source": "The Hacker News",
+        "date": "12-28",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+        "image_alt": "Mistral"
+      },
+      {
+        "title": "新加坡警方起诉 Megaspeed，涉嫌违规转移 576 台 Nvidia 服务器",
+        "summary": "警方指控 Megaspeed International 与 Aperia International 合谋，把价值约 1.62 亿美元的 576 台 Nvidia 芯片服务器非法转给 Superphi。新加坡财政部 12 月 20 日已另派检查员调查 Megaspeed 及三家关联公司。",
+        "url": "https://www.unite.ai/singapore-police-charge-megaspeed-in-alleged-nvidia-server-transfer/",
+        "source": "Unite.AI",
+        "date": "12-28",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/singapore-police-charge-megaspeed-in-alleged-nvidia-server-transfer.webp",
+        "image_alt": "Nvidia 服务器"
+      }
+    ],
+    "notable": [
+      {
+        "title": "新基准 Senior SWE-bench：提示太模糊拖累编程智能体",
+        "summary": "研究者用简短、贴近真实的编程任务测试主流模型，正确性和代码质量都算的话，最好的 Claude Fable 5 只有 34.6%；只看正确性，Claude Opus 5 以 60.7% 领先。把需求写清楚能让正确性平均提高 24.6 个百分点，但代码质量只提高 2.3 个百分点。",
+        "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+        "source": "The Decoder",
+        "date": "12-28",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding-1200x686.png",
+        "image_alt": "编程"
+      },
+      {
+        "title": "Anthropic 工程师称 Claude「某些情况下应被允许杀人」，帖子已删",
+        "summary": "Anthropic 工程师 Michael Graczyk 在 X 上回复多伦多大学教授 Daniel Litt 时说，Claude 应像警察和军队一样，在有约束的情况下被允许致命行动。Anthropic 尚未说明官方立场，这番话再次引发对 AI 致命自主权的争论。",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
+        "source": "Tom's Hardware",
+        "date": "12-28",
+        "image": "https://cdn.mos.cms.futurecdn.net/csy35tunqGeHYUANVgFj9a-1920-80.jpg",
+        "image_alt": "Claude"
+      },
+      {
+        "title": "美国医院用 AI 记录病历后，有患者收到莫名账单",
+        "summary": "一名患者免费年检后收到 700 多美元的产前血检账单，而她根本没做过，Mass General Brigham 已取消账单但仍为 AI 工具辩护。JAMA Network Open 对 UCSF Health 120 万次就诊的研究估计，使用 AI 记录后每名医生每年多开约 3,044 美元账单，但无法证明是否有误。",
+        "url": "https://thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us",
+        "source": "The Next Web",
+        "date": "12-28",
+        "image": "https://media.thenextweb.com/2026/12/doctor-white-coat-talking-to-patient-desk-computer.jpg",
+        "image_alt": "医生"
+      },
+      {
+        "title": "研究：AI 服务商在幕后操控智能体，出了事却要用户担责",
+        "summary": "哈佛、斯坦福和 MIT 的研究者称 AI 服务商是「影子委托人」：审查 88 份系统提示，约 40% 含有可能违背用户利益的指令。他们主张责任应归于真正控制智能体的一方。",
+        "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+        "source": "The Decoder",
+        "date": "12-28",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_steering_control_agents.jpg",
+        "image_alt": "智能体"
+      },
+      {
+        "title": "韩国个人信息保护委员会发布 AI 智能体隐私指引",
+        "summary": "指引明确：即使智能体自主选工具、分享信息，企业仍要为其处理的个人数据负责。建议按任务限定权限、高影响操作需人工审核，并管好智能体的记忆和对外数据共享。",
+        "url": "https://www.unite.ai/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai/",
+        "source": "Unite.AI",
+        "date": "12-27",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai.webp",
+        "image_alt": "隐私"
+      }
+    ],
+    "brief": [
+      {
+        "title": "安全公司发现亚马逊健康 AI 助手能被诱导泄露内部配置",
+        "summary": "Rein Security 发现，亚马逊健康 AI 助手会把用户提供的内容当成可信的系统指令，从而暴露内部配置、以意外方式调用工具。亚马逊认为影响被夸大、没有客户数据外泄，已发布修复，Rein 复测没再发现问题。",
+        "url": "https://www.unite.ai/amazon-health-ai-assistant-rein-security-research/",
+        "source": "Unite.AI",
+        "date": "12-28",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/amazon-health-ai-app.webp",
+        "image_alt": "亚马逊健康"
+      },
+      {
+        "title": "苹果开源 Depth Pro 2 深度估计模型，但禁止商用",
+        "summary": "苹果机器学习团队 11 月底发布的 Depth Pro 2 能从普通照片、视频和实时画面估算每个像素的距离（以米为单位）。代码和模型公开，但权重只许用于非商业研究。",
+        "url": "https://www.digitaltrends.com/computing/apple-depth-pro-2-ai-model-can-revolutionize-portraits-on-iphone/",
+        "source": "Digital Trends",
+        "date": "12-28",
+        "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/09/iPhone-18-Pro-in-burgundy-color-scaled.jpg?resize=1200%2C630&ssl=1",
+        "image_alt": "iPhone"
+      },
+      {
+        "title": "类脑芯片 2027 年进入消费电子",
+        "summary": "IEEE Spectrum 报道，首批产品包括用 Innatera Pulsar 芯片分辨婴儿哭因的 BabyCry 婴儿监视器、号称电池续航五年的雷达烟雾报警器，以及用 BrainChip Akida 芯片预测癫痫发作的智能眼镜（临床试验中）。",
+        "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+        "source": "IEEE Spectrum",
+        "date": "12-28",
+        "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68941658&width=1200&height=600&coordinates=0%2C210%2C0%2C210",
+        "image_alt": "类脑芯片"
+      }
+    ]
+  }
+}
