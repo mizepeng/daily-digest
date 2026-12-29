@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-30",
+  "updated": "2026-12-29T23:53:49Z",
+  "games": {
+    "important": [
+      {
+        "title": "Epic 第 14 款神秘限免：《The Survivalists》，新加坡时间今晚 24 点截止",
+        "summary": "Epic 游戏商城本轮假日神秘游戏揭晓为生存合作建造游戏《The Survivalists》，可训练猴子帮忙干活。限免到 12 月 30 日美东时间上午 11 点（新加坡时间 12 月 31 日 0 点），领取后永久保留。",
+        "url": "https://gamerant.com/epic-games-store-free-giveaway-survivalists-december-29/",
+        "source": "Game Rant",
+        "date": "12-29",
+        "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/epic-games-store-free-mystery-game-survivalists.jpg?w=1600&h=900&fit=crop",
+        "image_alt": "The Survivalists"
+      },
+      {
+        "title": "索尼更新 PlayStation 隐私政策：可用用户数据训练 AI，找不到退出选项",
+        "summary": "索尼给 PSN 账号持有人发邮件，称可用个人信息「开发、增强和优化 AI 驱动的工具和功能」，涉及 IP 地址、设备和游戏数据、语音和文字消息、客服通话录音及游戏录像。PC Gamer 没在支持页面、账号设置或隐私政策里找到退出方式；邮件称变更 9 月 29 日已生效。",
+        "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+        "source": "PC Gamer",
+        "date": "12-29",
+        "image": "https://cdn.mos.cms.futurecdn.net/zfDroHSyun2GMVQEHkt7cB-2560-80.jpg",
+        "image_alt": "PlayStation"
+      },
+      {
+        "title": "《阿兰德拉》原开发商否认参与 Steam 上的未授权版本",
+        "summary": "1997 年 PS 动作 RPG《阿兰德拉》的原开发商 Matrix 表示，与以 Kaeru Interactive 名义上架、起初还挂着「Matrix Software」名字的 Steam 版毫无关系，对擅自使用索尼互动娱乐版权素材表示遗憾，并已向 SIE 报告。Kaeru Interactive 12 月 23 日已宣布无限期延期发售。",
+        "url": "https://en.gamespark.jp/article/2026/12/29/3801.html",
+        "source": "Game*Spark",
+        "date": "12-29",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/104738.jpg",
+        "image_alt": "阿兰德拉"
+      },
+      {
+        "title": "Warren Spector：《网络奇兵 3》停滞，「我要负七成责任」",
+        "summary": "《杀出重围》主创、OtherSide Entertainment 负责人 Warren Spector 对 Edge 说，他执着于三部曲收尾的故事、反复推翻设计，加上发行商 Starbreeze 资金不足，导致项目停滞；OtherSide 把项目卖给腾讯后，它至今处于休眠。",
+        "url": "https://www.gamesradar.com/games/action/deus-ex-lead-says-ill-take-70-percent-of-the-blame-for-what-happened-with-system-shock-after-getting-married-to-an-idea-that-he-wouldnt-let-go/",
+        "source": "GamesRadar+",
+        "date": "12-29"
+      }
+    ],
+    "notable": [
+      {
+        "title": "免费工具可临时解锁 RTX 40 显卡被屏蔽的 CUDA 核心",
+        "summary": "开源工具 nv-uefi-unlocker 不刷 VBIOS 就能重新启用 RTX 40 系列被屏蔽的 CUDA 核心，已有 RTX 4050 笔记本、4070、4080、4090 等用户报告成功。改动不写入显卡，完全断电后恢复原状、每次开机需重新执行；没标记为坏的核心也可能不稳定，高负载下可能崩溃。",
+        "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
+        "source": "Tom's Hardware",
+        "date": "12-29",
+        "image": "https://cdn.mos.cms.futurecdn.net/PvpWCpZWGcvPXtMXsvqqR9-2560-80.jpg",
+        "image_alt": "RTX 40 显卡"
+      },
+      {
+        "title": "演员起诉 Rockstar，称《GTA 6》超出合同范围使用其肖像",
+        "summary": "据 TMZ 报道，演员 George Anthony Richardson 在纽约起诉 Rockstar Games 等方，指控违约和不当得利，称角色 Booby Ike 使用他的肖像超出了合同范围。据信他并未出演该角色，Rockstar 暂未回应。",
+        "url": "https://en.gamespark.jp/article/2026/12/29/3800.html",
+        "source": "Game*Spark",
+        "date": "12-29",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/104817.jpg",
+        "image_alt": "GTA 6"
+      },
+      {
+        "title": "中世纪沙盒模拟《The End of History》定于 2027 年 1 月 11 日发售",
+        "summary": "Tatami-beya（Hiroshi Sakakibara）开发、WorldMap 发行，登陆 PC、PS5 和 Xbox Series X|S。现在可以玩约 3 分钟的免费网页试玩，电脑和手机都能直接打开。",
+        "url": "https://en.gamespark.jp/article/2026/12/29/3797.html",
+        "source": "Game*Spark",
+        "date": "12-29",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/104633.jpg",
+        "image_alt": "The End of History"
+      },
+      {
+        "title": "《数码宝贝物语 时空异客》Steam 版史低半价，到 1 月 5 日",
+        "summary": "Steam 版从 8,910 日元降到 4,455 日元，优惠持续到 2027 年 1 月 5 日 3:00（日本时间）。大型 DLC 计划 2027 年推出。",
+        "url": "https://en.gamespark.jp/article/2026/12/29/3804.html",
+        "source": "Game*Spark",
+        "date": "12-29",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/104827.jpg",
+        "image_alt": "数码宝贝物语 时空异客"
+      },
+      {
+        "title": "Yasumi Matsuno：新作《Lost Order》将是长期运营的服务型游戏",
+        "summary": "《最终幻想战略版》导演 Yasumi Matsuno 担任《Lost Order》剧本总监，他对 GamesRadar+ 说游戏计划长期运营、故事分季延续，还开玩笑说「如果点子用完了，我们可能得去杀神」。",
+        "url": "https://www.gamesradar.com/games/rpg/final-fantasy-tactics-lead-jokes-we-might-have-to-kill-god-in-his-next-rpg-if-i-eventually-run-out-of-ideas/",
+        "source": "GamesRadar+",
+        "date": "12-29"
+      }
+    ],
+    "brief": [
+      {
+        "title": "前 PlayStation 掌门 Shawn Layden：《光与影：33 号远征队》证明低预算也能出佳作",
+        "summary": "Layden 在 Kit & Krysta 播客中说，这款游戏展示了「预算较低但创意很高」能做到什么。",
+        "url": "https://www.gamesradar.com/games/rpg/clair-obscur-expedition-33-shows-what-games-can-do-with-a-lower-budget-but-with-high-creativity-says-ex-playstation-boss/",
+        "source": "GamesRadar+",
+        "date": "12-29"
+      },
+      {
+        "title": "初代《GTA》在英国曾花钱请人公开反对自己来炒热度",
+        "summary": "前 Rockstar North 技术总监 Obbe Vermeij 对 Digital Foundry 说，初代销量不佳时，Rockstar 请公关人员公开反对游戏，引发上议院质询，反而给销量「带来不错的提升」。",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/for-gta-1-rockstar-hired-someone-to-campaign-against-the-game-in-the-uk-which-gave-it-a-good-boost-once-the-parliament-started-talking-about-it/",
+        "source": "GamesRadar+",
+        "date": "12-29"
+      },
+      {
+        "title": "《Fate/EXTRA Record》新预告，2027 年 1 月 28 日发售",
+        "summary": "Aniplex 发布新预告，展示试玩版第一回合和付费发型、服装。游戏登陆 PC（Steam）、PS5、Switch 2 等平台，试玩版已上线。",
+        "url": "https://www.gematsu.com/2026/12/fate-extra-record-arenas-trailer",
+        "source": "Gematsu",
+        "date": "12-28",
+        "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fate-Extra-Record-PV_12-28-26.jpg",
+        "image_alt": "Fate/EXTRA Record"
+      },
+      {
+        "title": "hololive 独立游戏厂牌公布《Gigi Murin's World of Whimsy》",
+        "summary": "Holo Indie 公开了这款混乱模拟游戏的 Steam 商店页，众多 hololive 成员登场，计划 2027 年登陆 PC（Steam）。",
+        "url": "https://automaton-media.com/en/news/hololives-indie-label-announces-gigi-murins-world-of-whimsy-a-chaotic-sandbox-colony-simulator-in-which-you-play-god-and-make-vtuber-fans-go-to-war/",
+        "source": "Automaton",
+        "date": "12-28",
+        "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/ss_87afc33966907f8494b4c5f68443b094a0c08ef0.1920x1080_1920x1077.jpg",
+        "image_alt": "Gigi Murin's World of Whimsy"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "谷歌证实：攻击者窃取了两款 Gemini 4 模型的代码",
+        "summary": "攻击者用一名员工被盗的凭据，在 12 月 24 日至 25 日进入一个独立测试环境，复制了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码，随后被切断访问。谷歌称没发现模型被篡改，也没有客户、用户、训练数据或未发布模型数据被访问，但没说模型权重是否被盗；已在配合执法部门调查。",
+        "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+        "source": "The Decoder",
+        "date": "12-29",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+        "image_alt": "Gemini"
+      },
+      {
+        "title": "Anthropic 为暗中收集 Claude 用户设备数据道歉，承诺删除",
+        "summary": "Anthropic 说这个叫「Umber Finch」的反欺诈测试从 12 月 15 日运行到 27 日，影响不到 10% 的免费版、Pro、Max 和 Ultra 账号；iOS 和 Android 应用里也有类似检测，已一并停用。收集的数据除法律要求保留的外都会删除，残留代码会在后续更新中移除。Addy Osmani 表示：「无论出于什么理由，这都不对。」",
+        "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+        "source": "The Decoder",
+        "date": "12-29",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
+        "image_alt": "Claude"
+      },
+      {
+        "title": "美国怀俄明州因 AI 辅助的网络攻击进入紧急状态",
+        "summary": "州长 Mark Gordon 签署行政令：12 月 8 日至 25 日州政府遭四次攻击，最近一次在圣诞节，员工和公众的个人数据被窃，财务系统一度瘫痪、供应商付款延误，州官员称攻击者借助了 AI。国民警卫队已被调来协助，怀俄明是本月第四个宣布网络紧急状态的美国州。",
+        "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard",
+        "source": "The Next Web",
+        "date": "12-29",
+        "image": "https://media.thenextweb.com/2026/12/wyoming-state-capitol-cheyenne-gold-dome-autumn.jpg",
+        "image_alt": "怀俄明州议会大厦"
+      },
+      {
+        "title": "美国众议院 2 月听证会：五家前沿 AI 公司掌门将出席",
+        "summary": "Dario Amodei、Sundar Pichai、Mark Zuckerberg、Sam Altman 和 Elon Musk 已确定 2027 年 2 月 9 日出席众议院能源和商业委员会听证会，由候任主席 Frank Pallone Jr. 宣布。民主党正推动 AI 安全规则，其中一份框架提议前沿模型上线前须经政府审查，目前只是提案。",
+        "url": "https://www.unite.ai/pallone-schedules-house-hearing-with-five-frontier-ai-ceos/",
+        "source": "Unite.AI",
+        "date": "12-29",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/pallone-schedules-house-hearing-with-five-frontier-ai-ceos.webp",
+        "image_alt": "听证会"
+      }
+    ],
+    "notable": [
+      {
+        "title": "匿名作者发布 AI 辅助的朗兰兹纲领部分证明，MIT 数学家正在核查",
+        "summary": "被称为「数学大统一理论」的朗兰兹纲领，有一部分的证明被匿名发布到 GitHub，仓库有 1800 万行代码、近 100GB 数据。MIT 数学家 Andrew Sutherland 正用 AI 独立核查，目前没发现错误，但还没查完。",
+        "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+        "source": "The Decoder",
+        "date": "12-29",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg",
+        "image_alt": "数学"
+      },
+      {
+        "title": "微软测试：去掉「领导」的编程智能体团队更强也更便宜",
+        "summary": "微软研究者测试了 SMAT：智能体团队没有固定领导，发现缺口时可自行招募队友。用 GPT-6.2 Sol 时，这种灵活团队平均通过 73% 的测试，固定团队为 64%，成本还低约 40%。",
+        "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+        "source": "The Decoder",
+        "date": "12-29",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg",
+        "image_alt": "SMAT"
+      },
+      {
+        "title": "OpenAI Codex Cloud 可在浏览器里实时预览 iPhone 和 iPad 应用",
+        "summary": "无需配置 Xcode 就能在电脑或 iPhone 上交互预览，面向有 Codex Cloud 权限的 ChatGPT Plus、Pro 和 Business 用户；不支持 Android 和 Apple Watch 应用，构建、签名和安装仍需一台装 Xcode 的 Mac。",
+        "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+        "source": "The Decoder",
+        "date": "12-29",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
+        "image_alt": "Codex"
+      },
+      {
+        "title": "MiniMax 用 AI 攻击自己的网络后重建安全体系，还想用俄罗斯方块当诱饵",
+        "summary": "上海 MiniMax 在内部模拟 AI 驱动的入侵，攻击多次深入内部系统，公司随后花了两周多改造架构和监控。它打算把经验做成网络安全服务，并提议用俄罗斯方块等诱饵拖住自主攻击程序；TNW 称未能独立核实其结果。",
+        "url": "https://thenextweb.com/news/minimax-cybersecurity-ai-attacks-tests-tetris-honeypot",
+        "source": "The Next Web",
+        "date": "12-29",
+        "image": "https://media.thenextweb.com/2026/10/minimax-open-platform-website-phone-screen.jpg",
+        "image_alt": "MiniMax"
+      },
+      {
+        "title": "2027 年 AI：用起来更便宜，建起来更贵",
+        "summary": "据 TechCrunch 引用的 Ramp 数据，夏季以来 token 用量涨了 89%，但企业在 token 上的总支出持平；一份 11 月报告显示只有 21% 的高管看到 AI 带来收入增长。Theory Ventures 的 Tomasz Tunguz 预测 2027 年 GPU 租用价格会翻倍。",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "source": "TechCrunch",
+        "date": "12-29",
+        "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
+        "image_alt": "数据中心"
+      }
+    ],
+    "brief": [
+      {
+        "title": "AWS 预览版：在 Bedrock 上运行 OpenAI Codex 智能体，不另收费",
+        "summary": "Amazon Bedrock Managed Agents for OpenAI 在部分区域预览，服务本身免费，模型调用和 AWS 资源按标准计费；模型调用和会话数据留在 Bedrock，命令在客户自己的计算资源上执行。",
+        "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
+        "source": "The Next Web",
+        "date": "12-28",
+        "image": "https://media.thenextweb.com/2026/11/aws-office-sign-houston-glass-building.jpg",
+        "image_alt": "AWS"
+      },
+      {
+        "title": "中国《人工智能法》草案首次提请审议",
+        "summary": "81 条的草案 12 月 28 日在全国人大常委会首次审议，把支持发展与全生命周期安全监管、安全责任和国际合作结合起来；「重点人工智能」的范围尚未明确，草案也还没通过。",
+        "url": "https://www.unite.ai/chinas-draft-ai-law-proposes-lifecycle-oversight-and-safety-liability/",
+        "source": "Unite.AI",
+        "date": "12-28",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/chinas-draft-ai-law-proposes-lifecycle-oversight-and-safety-liability.webp",
+        "image_alt": "人工智能法"
+      },
+      {
+        "title": "德国消费者组织就 Muse AI 智能体条款向 Meta 发出警告",
+        "summary": "下萨克森州消费者咨询中心认为 Meta Muse 的多项条款对用户不公平，包括把他人信息的数据保护责任推给用户、收费和内容授权不清，以及网站缺少德国法律要求的运营方信息。这是消费者组织的警告，不是法院判决。",
+        "url": "https://www.unite.ai/german-consumer-group-warns-meta-over-muse-ai-agents-terms/",
+        "source": "Unite.AI",
+        "date": "12-28",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/german-consumer-group-warns-meta-over-muse-ai-agents-terms.webp",
+        "image_alt": "Meta Muse"
+      }
+    ]
+  }
+}
