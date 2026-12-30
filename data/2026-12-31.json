@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-31",
+  "updated": "2026-12-30T23:54:16Z",
+  "games": {
+    "important": [
+      {
+        "title": "Epic 第 15 款神秘限免：《Another Crab's Treasure》，新加坡时间今晚 24 点截止",
+        "summary": "Epic 游戏商城本轮假日神秘游戏揭晓为螃蟹主角的类魂动作游戏《Another Crab's Treasure》，领取截止 12 月 31 日 16:00 UTC（新加坡时间 1 月 1 日 0 点），领取后永久保留。GG.deals 按往年规律推测这可能是最后一款每日限免，之后恢复每周一款，Epic 未确认。",
+        "url": "https://gg.deals/freebie/epics-latest-mystery-freebie-december-30-is-a-real-treasure",
+        "source": "GG.deals",
+        "date": "12-30",
+        "image": "https://img.gg.deals/d7/5d/e94760ff5b1246d7a28b77b4acfd62d8e1aa_1200cr630_Q100.png",
+        "image_alt": "Another Crab's Treasure"
+      },
+      {
+        "title": "《星际争霸 2》自定义地图藏恶意软件，暴雪暂停地图发布",
+        "summary": "玩家打开街机/自定义地图列表时，安全软件报出恶意软件：恶意文件伪装成地图预览图，会自动存到玩家电脑上。暴雪已暂停 Arcade 地图发布、封禁相关账号并删除地图，调查仍在进行。",
+        "url": "https://en.gamespark.jp/article/2026/12/30/3818.html",
+        "source": "Game*Spark",
+        "date": "12-30",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/105237.jpg",
+        "image_alt": "星际争霸 2"
+      },
+      {
+        "title": "俄罗斯把《地铁 2039》开发商 4A Games 列为「不受欢迎组织」",
+        "summary": "俄罗斯总检察院 12 月 17 日把在马耳他注册的 4A Games Limited 列入名单，29 日公布，未说明理由。这意味着在俄罗斯传播该公司材料被禁止、银行须拒绝与其交易，其游戏预计在俄实际被禁。",
+        "url": "https://en.gamespark.jp/article/2026/12/30/3815.html",
+        "source": "Game*Spark",
+        "date": "12-30",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/105184.jpg",
+        "image_alt": "地铁 2039"
+      },
+      {
+        "title": "Steam 公布「2026 年度最佳」：790 日元的躲猫猫游戏挤进白金级新作",
+        "summary": "Valve 的年度榜单里，售价 790 日元的《MECCHA CHAMELEON》和《生化危机 安魂曲》《极限竞速 地平线 6》一起进入白金级新作；按总收入排的白金级畅销榜里还有《深海迷航 2》等（榜单不分先后）。",
+        "url": "https://en.gamespark.jp/article/2026/12/30/3816.html",
+        "source": "Game*Spark",
+        "date": "12-30",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/105192.jpg",
+        "image_alt": "Steam 年度最佳"
+      }
+    ],
+    "notable": [
+      {
+        "title": "《MECCHA CHAMELEON》卖出 2200 万份，开发商在做新竞技游戏",
+        "summary": "Remorion 公布，这款 6 月 10 日登陆 Steam、9 月登陆 Switch 2 的躲猫猫游戏在 2026 财年卖出 2200 万份；团队正开发一款未公布的竞技新作，2027 年还计划登陆新平台。",
+        "url": "https://en.gamespark.jp/article/2026/12/30/3826.html",
+        "source": "Game*Spark",
+        "date": "12-30",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/105418.jpg",
+        "image_alt": "MECCHA CHAMELEON"
+      },
+      {
+        "title": "《辐射 4》光追 Mod 发布，4K 帧数从 69 提升到 125",
+        "summary": "theSchizz92 基于反编译项目做的 Fallout4-RT 把渲染改到 DirectX 12，加入光追阴影、间接光照，以及 DLSS、光线重建、Reflex 和 HDR10。只提供源码，需要自己编译，且要求 PC 版 1.10.163；光追需支持 DXR 1.1 的显卡，DLSS 需 RTX 显卡。",
+        "url": "https://en.gamespark.jp/article/2026/12/30/3819.html",
+        "source": "Game*Spark",
+        "date": "12-30",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/105247.jpg",
+        "image_alt": "辐射 4"
+      },
+      {
+        "title": "《魔兽世界：永恒》打车 Mod 被发现给捐款用户优先派单",
+        "summary": "收金币帮玩家召唤的「Wuber」被 Reddit 用户分析代码后发现，在 Ko-fi 捐过款的司机会获得优先接单。开发者已在 3.0 版移除相关特权，但 PC Gamer 指出其他可疑代码还没处理。",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+        "source": "PC Gamer",
+        "date": "12-31",
+        "image": "https://cdn.mos.cms.futurecdn.net/DRAvip4buV4DMD7biWSmJ6-1920-80.jpg",
+        "image_alt": "魔兽世界"
+      },
+      {
+        "title": "《POSTAL III》再次从 Steam 下架",
+        "summary": "商店页显示游戏已无法购买，开发商 Running With Scissors 称是发行商 Akella 那边的问题，具体原因未公开。",
+        "url": "https://en.gamespark.jp/article/2026/12/30/3821.html",
+        "source": "Game*Spark",
+        "date": "12-30",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/105277.jpg",
+        "image_alt": "POSTAL III"
+      },
+      {
+        "title": "Prime 会员可免费领 GOG 版《建筑模拟 3》，到 2 月 2 日",
+        "summary": "通过 Prime 附带的 Amazon Luna 领取，原价 1,700 日元，活动持续到 2027 年 2 月 2 日，领取后永久拥有。",
+        "url": "https://en.gamespark.jp/article/2026/12/30/3823.html",
+        "source": "Game*Spark",
+        "date": "12-30",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/105339.jpg",
+        "image_alt": "建筑模拟 3"
+      },
+      {
+        "title": "AI 士兵即时战略《Defilade》加入沙暴沙漠地图",
+        "summary": "这款抢先体验中的军事 RTS 12 月 29 日更新了带沙暴和古代石窟的沙漠地图，30 日又调整了 100 多处士兵 AI，单位会逐层清理建筑直到屋顶。",
+        "url": "https://en.gamespark.jp/article/2026/12/30/3820.html",
+        "source": "Game*Spark",
+        "date": "12-30",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/105257.jpg",
+        "image_alt": "Defilade"
+      }
+    ],
+    "brief": [
+      {
+        "title": "粉丝调侃《Pragmata》画册是「AI 生成」，导演玩梗道歉",
+        "summary": "有海外玩家拿仿生人主角 Diana 开玩笑，说画册里那页童稚涂鸦是 AI 画的；导演 Cho Yonghee 回应「抱歉，这是不得已的选择」。",
+        "url": "https://en.gamespark.jp/article/2026/12/30/3827.html",
+        "source": "Game*Spark",
+        "date": "12-30",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/105425.jpg",
+        "image_alt": "Pragmata"
+      },
+      {
+        "title": "《僵尸毁灭工程》负责人：从不介意 Steam 抽成三成",
+        "summary": "The Indie Stone 联合创始人 Andy Hodgetts 对 Edge 说，游戏走红导致服务器成本暴涨时，Valve 让他们用了自己的服务器，所以他从没抱怨过 30% 的分成。",
+        "url": "https://www.gamesradar.com/games/survival/i-think-valve-felt-sorry-for-us-project-zomboid-lead-never-begrudged-steams-30-percent-cut-because-valve-let-it-use-its-servers-after-the-indie-started-to-suffer-from-success/",
+        "source": "GamesRadar+",
+        "date": "12-30"
+      },
+      {
+        "title": "《空洞骑士：丝之歌》配音演员的类魂新作《Winds of Viridia》做成 3D",
+        "summary": "《Hacknet》作者 Matt Trobbiani 对 Edge 说，选 3D 部分是因为觉得比不过 Team Cherry 的 2D。试玩版已在 Steam 和 Switch 2 上线，正式版计划明年初推出。",
+        "url": "https://www.gamesradar.com/games/action/hollow-knight-silksong-actors-new-soulslike-is-3d-partly-because-team-cherry-is-so-good-at-2d-that-i-would-always-be-in-that-shadow/",
+        "source": "GamesRadar+",
+        "date": "12-30"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "Anthropic：Claude Opus 5.6 默认保留对话 30 天，零数据保留协议也不例外",
+        "summary": "此前只适用于 Fable 和 Mythos 的规则扩展到 Opus 5.6：即使企业签了零数据保留协议，提示和回复也默认保存 30 天，用于发现跨多次请求的攻击，如反复越狱、国家级间谍活动和数据勒索。符合条件的客户可申请例外、改用仍豁免的 Opus 5.5，或试用 Enterprise Frontier Safeguards；Anthropic 称数据不用于训练。",
+        "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+        "source": "The Decoder",
+        "date": "12-30",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png",
+        "image_alt": "Claude"
+      },
+      {
+        "title": "韩国批准前沿 AI 计划：明年投 4.645 万亿韩元扶持一家民营主导公司",
+        "summary": "科学技术信息通信部将选出一个财团牵头，民间股份须超过 70%，并在 2030 年前与政府出资对等投入。申请期为 2026 年 12 月 31 日至 2027 年 3 月 30 日，目标 2027 年 7 月成立。",
+        "url": "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/",
+        "source": "Unite.AI",
+        "date": "12-30",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/south-korea-approves-frontier-ai-plan-private-led-company.webp",
+        "image_alt": "韩国 AI"
+      },
+      {
+        "title": "摩尔线程发布旗舰 GPU MTT S6000，提出十万卡集群方案",
+        "summary": "公司称 MTT S6000 的 AI 算力是 MTT S5000 的三倍，同时推出数据中心推理卡 MTT T1000 等产品，并提出可训练十万亿参数模型的十万卡集群设计。这些数字均为公司说法，截至 12 月 29 日新品尚未产生销售收入。",
+        "url": "https://www.unite.ai/moore-threads-details-mtt-s6000-and-100-000-gpu-ai-cluster-design/",
+        "source": "Unite.AI",
+        "date": "12-29",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/moore-threads-details-mtt-s6000-and-100000-gpu-ai-cluster-design.webp",
+        "image_alt": "摩尔线程"
+      },
+      {
+        "title": "阿里发布 Qwen-Image-3.5：上百次编辑后仍能保住细节",
+        "summary": "可最多参考 10 张图、输出透明背景图片，阿里称连续编辑 100 多次细节不走样。已在 QwenCloud 和阿里云百炼 API 上线，国际版 1K 图 0.012 美元、2K 图 0.024 美元，权重未开放。",
+        "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+        "source": "The Decoder",
+        "date": "12-30",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen_dogs_image_35-1200x678.png",
+        "image_alt": "Qwen-Image"
+      }
+    ],
+    "notable": [
+      {
+        "title": "字节跳动推出 SeedWorld 1.0 预览版，可编程生成可交互的 4D 世界",
+        "summary": "模型能搭建带物理和声音的可交互 3D 场景，目前只向受邀企业伙伴开放，公众可排队等待，之后逐步放开。",
+        "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+        "source": "The Decoder",
+        "date": "12-30",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/seedance_table_demo_screenshot-1200x675.png",
+        "image_alt": "SeedWorld"
+      },
+      {
+        "title": "韩国允许公务员挂断 AI 智能体的电话",
+        "summary": "紧急指引规定，AI 智能体反复来电、占线、辱骂工作人员或不表明自己是 AI 时，公务员可以直接挂断，不影响绩效考核。代打电话的 AI 应用 Pickle 12 月初周活约 117 万，是 10 月底的 50 倍左右。",
+        "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+        "source": "The Decoder",
+        "date": "12-30",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/south_korea_flag_logo.png",
+        "image_alt": "韩国"
+      },
+      {
+        "title": "医学期刊 NEJM AI 明年起把 AI 审查纳入同行评审",
+        "summary": "从 2027 年起，每篇稿件的外部审稿人从两人减为一人，AI 辅助的编辑核查成为常规流程，原因是投稿激增、审稿人难找。",
+        "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+        "source": "The Decoder",
+        "date": "12-30",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/stethoskop_medical-1200x678.png",
+        "image_alt": "医学"
+      },
+      {
+        "title": "小鹏何小鹏：人形机器人三四年内利润会超过汽车",
+        "summary": "小鹏的 IRON 人形机器人计划 2027 年 1 月量产，何小鹏称约 75% 的汽车技术可复用到机器人上，公司从 2018 年起就投入机器人研发。",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "source": "TechCrunch",
+        "date": "12-29",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+        "image_alt": "小鹏机器人"
+      },
+      {
+        "title": "1X 开始交付 NEO 家用机器人，首批给员工亲友",
+        "summary": "首批交付给旧金山湾区的少量预订用户，多为团队的亲友。2025 年 10 月开放的抢先版售价 2 万美元，也可选每月 499 美元订阅；开发者版 2027 年交付，普通家庭何时能买到未公布。",
+        "url": "https://www.unite.ai/1x-begins-neo-home-robot-deliveries-to-friends-and-family/",
+        "source": "Unite.AI",
+        "date": "12-29",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/1x-begins-neo-home-robot-deliveries-to-friends-and-family.webp",
+        "image_alt": "NEO 机器人"
+      }
+    ],
+    "brief": [
+      {
+        "title": "Telegram 把端侧语音识别 TinyASR 改为 Apache 2.0 许可",
+        "summary": "库和模型文件从 GPL-3.0 改为 Apache 2.0，开发者可更自由地修改和再分发。项目自测成绩互有胜负：英文测试落后，部分印地语和阿拉伯语测试领先。",
+        "url": "https://www.unite.ai/telegram-relicenses-tinyasr-and-its-models-under-apache-2-0/",
+        "source": "Unite.AI",
+        "date": "12-29",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/telegram-relicenses-tinyasr-and-its-models-under-apache-2-0.webp",
+        "image_alt": "TinyASR"
+      },
+      {
+        "title": "SK 海力士两年内向 ASML 采购 65.3 亿欧元 DUV 光刻机",
+        "summary": "据 12 月 30 日的监管文件，这笔采购独立于此前 69.1 亿欧元的 EUV 订单，设备最晚 2028 年底交付，以应对 AI 存储需求。",
+        "url": "https://www.unite.ai/sk-hynix-plans-two-year-asml-duv-purchase-as-ai-memory-demand-grows/",
+        "source": "Unite.AI",
+        "date": "12-30",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/sk-hynix-plans-two-year-asml-duv-purchase-as-ai-memory-demand-grows.webp",
+        "image_alt": "SK 海力士"
+      },
+      {
+        "title": "晶泰科技 AI 设计的抗癌药 SIGX1094 一期试验出现早期信号",
+        "summary": "一名晚期高级别浆液性卵巢癌患者首次扫描时靶病灶缩小约 20%，血液中可检测的肿瘤 DNA 降到零，但单个病例不能说明缓解率。该药与氟泽雷塞联用的肺癌二/三期试验 10 月已获中国药监局批准。",
+        "url": "https://www.unite.ai/xtalpi-reports-early-ovarian-cancer-signal-for-ai-designed-sigx1094/",
+        "source": "Unite.AI",
+        "date": "12-29",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/xtalpi-reports-early-ovarian-cancer-signal-for-ai-designed-sigx1094.webp",
+        "image_alt": "药物研发"
+      }
+    ]
+  }
+}
