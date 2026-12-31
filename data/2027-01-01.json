@@ -1,0 +1,239 @@
+{
+  "date": "2027-01-01",
+  "updated": "2026-12-31T23:53:45Z",
+  "games": {
+    "important": [
+      {
+        "title": "Epic 一周限免《PAYDAY 3》，新加坡时间 1 月 8 日 0 点截止",
+        "summary": "Epic 游戏商城本轮假日活动最后一款免费游戏是合作抢劫射击《PAYDAY 3》本体，原价 29.99 美元，限免到 2027 年 1 月 7 日美东时间上午 11 点（新加坡时间 1 月 8 日 0 点），领取后永久保留。和之前每天一换不同，这次持续一整周。",
+        "url": "https://www.keengamer.com/articles/news/payday-3-is-free-on-the-epic-games-store-until-january-7/",
+        "source": "KeenGamer",
+        "date": "12-31",
+        "image": "https://images.keengamer.com/wp-content/uploads/2026/12/Payday-3-Free-Epic-Games-2-scaled.jpg",
+        "image_alt": "PAYDAY 3"
+      },
+      {
+        "title": "Warren Spector 工作室被砍的潜行游戏《Thick as Thieves》开源",
+        "summary": "OtherSide Entertainment 把《Thick as Thieves》完整源码放上 GitHub，让玩家能继续玩和改；第三方素材已移除，所以和 Steam 正式版相比会缺一些内容。工作室裁员后的去向仍不明。",
+        "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+        "source": "PC Gamer",
+        "date": "12-31",
+        "image": "https://cdn.mos.cms.futurecdn.net/8BdvTPxYvGd7YKphB5fPDB-1920-80.jpg",
+        "image_alt": "Thick as Thieves"
+      },
+      {
+        "title": "游戏 UI 资料库被抓取几个月，出现同名的 AI 生成山寨站",
+        "summary": "Game UI Database 作者 Edd Coates 说，有人长期抓取他的网站，做了一个同名的 AI 生成资料库，面向用生成式 AI 的开发者。对方 Rishi Prasad 承认约 24% 的图片来自 Coates 的网站并已删除，但坚持保留名字。",
+        "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+        "source": "PC Gamer",
+        "date": "12-31",
+        "image": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1664-80.jpg",
+        "image_alt": "Game UI Database"
+      },
+      {
+        "title": "《绝区零》3.5 版本「In Our Times」1 月 13 日上线",
+        "summary": "新版本加入两名 S 级代理人 Cecilia 和 Hugie Hermond，以及节日活动、免费服装投票等，登陆 PC、PS5、Xbox Series 和手机。",
+        "url": "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027",
+        "source": "Gematsu",
+        "date": "12-30",
+        "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Zenless-Zone-Zero_2026_12-30-26_021.jpg",
+        "image_alt": "绝区零"
+      }
+    ],
+    "notable": [
+      {
+        "title": "《Melty Blood: Twi-Lumina》新角色 Satsuki Yumizuka 登场，4 月 22 日发售",
+        "summary": "Aniplex 和 French-Bread 发布新角色预告和片头动画，游戏 2027 年 4 月 22 日登陆 PC（Steam）、PS5、Switch 2 等平台。",
+        "url": "https://www.gematsu.com/2026/12/melty-blood-twi-lumina-satsuki-yumizuka-battle-trailer-opening-animation",
+        "source": "Gematsu",
+        "date": "12-31",
+        "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Melty-Blood-Yumizuka_12-31-26.jpg",
+        "image_alt": "Melty Blood"
+      },
+      {
+        "title": "《AI LIMIT 无限机兵》第二个 DLC 将延续并收束主线",
+        "summary": "游戏已登陆 PC（Steam、Epic）和 PS5，发行商 CE-Asia 计划 2027 年登陆新平台；第二个 DLC 会把主线故事收尾，另有一个带惊喜内容的免费更新预计 2 月前后公布细节。",
+        "url": "https://en.gamespark.jp/article/2026/12/31/3842.html",
+        "source": "Game*Spark",
+        "date": "12-31",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/105742.jpg",
+        "image_alt": "AI LIMIT"
+      },
+      {
+        "title": "《辐射 4》被发现一段未用结局：再睡一觉，世界就完了",
+        "summary": "12 月 27 日一段 YouTube 视频展示了一个此前没见过的任务，可能是未发布的 Creation Club 内容：主角第二次醒来后避难所已死寂、外面变成沙漠，走出去不久就死了。",
+        "url": "https://en.gamespark.jp/article/2026/12/31/3841.html",
+        "source": "Game*Spark",
+        "date": "12-31",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/105730.jpg",
+        "image_alt": "辐射 4"
+      },
+      {
+        "title": "Tetsuya Nomura：多年前就试过重制《最终幻想 7》，当时几乎是一人项目",
+        "summary": "Nomura 对 Game Informer 说，早年那次重制尝试实际上只有他一个人写剧本，后来粉丝呼声高涨、又有了做过《最终幻想 13》的团队，现在的三部曲才得以启动。",
+        "url": "https://www.gamesradar.com/games/final-fantasy/square-enix-tried-remaking-final-fantasy-7-years-before-the-current-trilogy-came-to-fruition-but-one-of-its-leads-was-effectively-a-1-person-team-i-hoped-i-could-somehow-get-it-moving/",
+        "source": "GamesRadar+",
+        "date": "12-31"
+      },
+      {
+        "title": "意大利工作室谈抢先体验 SRPG《Food Devils》：一个 bug 让地图上全是无脸冒险者",
+        "summary": "Studio Daimon 的美食主题 Roguelike 战棋游戏正在 PC 抢先体验，导演在采访中讲了这个像恐怖游戏的 bug，并表示会根据反馈改进 UI 和前期难度。",
+        "url": "https://en.gamespark.jp/article/2026/12/31/3848.html",
+        "source": "Game*Spark",
+        "date": "12-31",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/105988.png",
+        "image_alt": "Food Devils"
+      }
+    ],
+    "brief": [
+      {
+        "title": "《Queen's Domain》开发者：不做续作，下一款想做《生化危机》风格",
+        "summary": "Freshly Baked Games 联合创始人 Eric Berger 说，团队决定不做续作，而是把作品放在同一个世界观里；下一款可能借鉴《生化危机 4》《生化危机 5》更偏动作的风格。",
+        "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+        "source": "PC Gamer",
+        "date": "12-31",
+        "image": "https://cdn.mos.cms.futurecdn.net/jmCS9j6pR7FX2n63Ys63QF-2560-80.jpg",
+        "image_alt": "Queen's Domain"
+      },
+      {
+        "title": "《幻兽帕鲁》发行负责人：《红色沙漠》是「打了激素的《荒野大镖客 2》」",
+        "summary": "Pocketpair 的 John Buckley 对 GamesRadar+ 说，除了 MMO 之外没有哪个开放世界比得上 Pearl Abyss 的《红色沙漠》，并为它回应批评。",
+        "url": "https://www.gamesradar.com/games/open-world/crimson-deserts-biggest-fan-john-palworld-says-its-like-red-dead-redemption-2-on-steroids-and-the-richest-open-world-not-in-an-mmo/",
+        "source": "GamesRadar+",
+        "date": "12-31"
+      },
+      {
+        "title": "同人机甲动作游戏《Never Die In Vain》放出免费试玩",
+        "summary": "Cigar-Frog Games 制作的《Muv-Luv》同人作品，PC 版 pre-alpha 已在 itch.io 免费提供，与版权方 aNCHOR 无关。",
+        "url": "https://en.gamespark.jp/article/2026/12/31/3845.html",
+        "source": "Game*Spark",
+        "date": "12-31",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/106251.png",
+        "image_alt": "Never Die In Vain"
+      },
+      {
+        "title": "前 PlayStation 掌门 Shawn Layden：主机大战多是「表演」",
+        "summary": "Layden 在 Kit and Krysta 节目中说，索尼、Xbox 和任天堂高管关系「一直很融洽」，公开互怼后常常私下聚会。",
+        "url": "https://www.gamesradar.com/games/ex-playstation-boss-says-public-console-wars-were-just-theater-relationships-between-sony-xbox-and-nintendo-are-always-cordial/",
+        "source": "GamesRadar+",
+        "date": "12-31"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "Anthropic 称挡住了黑客入侵，Dario Amodei：明年 1 月起安全是头号任务",
+        "summary": "继谷歌 Gemini 4 代码被盗后，Amodei 在 X 上说攻击者没能攻破 Anthropic，但也承认运气占了很大成分。公司已把部分顶尖开发者调去做安全，并呼吁全行业加大安全投入，即使会拖慢研发。",
+        "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+        "source": "The Decoder",
+        "date": "12-31",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall.png",
+        "image_alt": "Anthropic"
+      },
+      {
+        "title": "美国五部门点名应优先替换的加密算法，含 P-256 和 Ed25519",
+        "summary": "ODNI、ONCD、NSA、CISA 和 NIST 呼吁企业在迁移抗量子加密时，先替换 DSA、过时的 Diffie-Hellman 组、配对椭圆曲线算法，以及 P-256、Ed25519 等素数域椭圆曲线算法（P-384 和 P-521 除外），但没公布具体漏洞。",
+        "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+        "source": "The Decoder",
+        "date": "12-31",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_wireframe.png",
+        "image_alt": "加密"
+      },
+      {
+        "title": "AI 智能体帮忙挖出潜伏约 26 年的 Linux glibc 提权漏洞",
+        "summary": "安全初创公司 Wakefield 借助 AI 智能体发现，有本地账号的用户可借此漏洞免密码拿到 root。修复自 12 月 8 日起已提供，但 Ubuntu 16.04、18.04、20.04 因过了标准支持期仍列为受影响。",
+        "url": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield",
+        "source": "The Next Web",
+        "date": "12-31",
+        "image": "https://media.thenextweb.com/2026/12/server-racks-network-cables-green-lights-dark.jpg",
+        "image_alt": "服务器"
+      },
+      {
+        "title": "腾讯新年内部信：2027 年所有核心业务都要冲到 AI 前线",
+        "summary": "据南华早报看到的内部信，马化腾、刘炽平等管理层要求打破部门壁垒，各成熟业务要用创业心态重新构想运营方式，而不只是用新技术修修补补。",
+        "url": "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
+        "source": "South China Morning Post",
+        "date": "12-31",
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/31/e4d3aa64-b675-4c11-b720-3846c2ce767a_9c7681ab.jpg?itok=tWefkMaI&v=1798703255",
+        "image_alt": "腾讯"
+      }
+    ],
+    "notable": [
+      {
+        "title": "马斯克：特斯拉已与 Anthropic 签长期使用协议",
+        "summary": "马斯克 12 月 30 日在 X 上宣布此事。此前他因「AI 服务商是否因处理客户数据就获得数据权利」的分歧，短暂暂停了特斯拉和 SpaceX 对 Anthropic 的使用。",
+        "url": "https://www.unite.ai/musk-discloses-teslas-long-term-anthropic-deal-after-data-clash/",
+        "source": "Unite.AI",
+        "date": "12-30",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/tesla-signed-long-term-anthropic-usage-agreement-musk-says.webp",
+        "image_alt": "特斯拉"
+      },
+      {
+        "title": "阿里发布 Qwen-Audio-4：边对话边跑后台任务的全双工语音",
+        "summary": "包括实时对话的 Live、语音转写 ASR 和语音合成 TTS 三款托管模型，已在 QwenCloud 国际版 API 上线，未说明是否开放权重。",
+        "url": "https://www.unite.ai/qwen-audio-4-arrives-with-full-duplex-voice-and-background-tasks/",
+        "source": "Unite.AI",
+        "date": "12-31",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/qwen-audio-4-full-duplex-voice-background-tasks.webp",
+        "image_alt": "Qwen-Audio"
+      },
+      {
+        "title": "AI 文本检测器 Pangram 再被测出问题：改一个词，判定从 100% AI 变成 100% 人写",
+        "summary": "X 用户「alice」把一条帖子里两处「Claude」换成「Chrome」后，Pangram 的结论完全反转；其他单个词或标点的改动也能翻转结果。",
+        "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+        "source": "The Decoder",
+        "date": "12-31",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+        "image_alt": "Pangram"
+      },
+      {
+        "title": "批评者：Claude 提出的生物学猜想把问题想复杂了",
+        "summary": "Anthropic 一亿美元科研项目里的「Claude Conjecture #163」认为细菌酶 YgiC 能单独给蛋白 YgiB 接上一串化学基团，批评者指出它忽略了两种蛋白在细胞里的位置等限制，类比站不住脚。",
+        "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+        "source": "The Decoder",
+        "date": "12-31",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_critics_conjectures.png",
+        "image_alt": "生物学"
+      },
+      {
+        "title": "韩国 2027 年科技规划：推进物理 AI，AI 重点大学从 18 所增至 67 所",
+        "summary": "副总理兼科技部长 Bae Kyung-hoon 在新年致辞中提出要打造国内物理 AI 核心技术、扩大产业现场示范，并支持 100 量子比特级量子计算机等七个项目走向商用。",
+        "url": "https://www.unite.ai/south-korea-plans-physical-ai-push-and-frontier-ai-development/",
+        "source": "Unite.AI",
+        "date": "12-31",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/south-korea-plans-physical-ai-push-and-frontier-ai-development.webp",
+        "image_alt": "韩国"
+      }
+    ],
+    "brief": [
+      {
+        "title": "服务机器人公司普渡完成约 1.5 亿美元融资，估值超 20 亿美元",
+        "summary": "深圳普渡机器人 12 月 30 日公布融资，资金将用于新产品、扩大生产、研发和全球业务，未披露投资方。",
+        "url": "https://www.unite.ai/pudu-robotics-raises-about-150m-at-2b-plus-valuation-to-expand-manufacturing/",
+        "source": "Unite.AI",
+        "date": "12-31",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/pudu-robotics-raises-about-150m-at-2b-valuation-to-expand-manufacturing.webp",
+        "image_alt": "普渡机器人"
+      },
+      {
+        "title": "NAVER 把 AI 助手 Bird 接入商家工具 SmartPlace",
+        "summary": "商家可以用聊天更新店铺信息、发优惠券、起草评论回复、发布节假日营业时间；查询销售额目前只支持接入了 POS 的餐厅。",
+        "url": "https://www.unite.ai/naver-integrates-bird-ai-agent-with-smartplace-store-tools/",
+        "source": "Unite.AI",
+        "date": "12-31",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/naver-integrates-bird-ai-agent-with-smartplace-store-tools.webp",
+        "image_alt": "NAVER"
+      },
+      {
+        "title": "腾讯云开源智能体沙盒 Cube Sandbox 预告 1.0：工作区可跨步骤保留",
+        "summary": "Cube Sandbox 用隔离的 microVM 运行 AI 智能体的代码和工具调用，Apache 2.0 开源；1.0 将加入持久化工作区和集群管理，目前仍是预览，GitHub 上的正式版是 v0.9。",
+        "url": "https://www.unite.ai/cube-sandbox-1-0-plans-to-preserve-ai-agent-workspaces-between-steps/",
+        "source": "Unite.AI",
+        "date": "12-31",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/tencent-cloud-previews-cube-sandbox-1-0-with-persistent-workspaces.webp",
+        "image_alt": "Cube Sandbox"
+      }
+    ]
+  }
+}
