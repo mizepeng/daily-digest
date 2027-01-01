@@ -1,0 +1,252 @@
+{
+  "date": "2027-01-02",
+  "updated": "2027-01-01T23:58:22Z",
+  "games": {
+    "important": [
+      {
+        "title": "《上古卷轴 4》同人重制 Skyblivion 定档 2027 年 3 月 20 日",
+        "summary": "用《上古卷轴 5》引擎重做《湮没》的粉丝项目从 2012 年做到现在，终于在最后一期开发日志里公布发售日，正好是原作 21 周年。城市、要塞和地牢都重建扩充，所有物品从零重做，团队还计划重做包括《战栗群岛》在内的全部 9 个 DLC。",
+        "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+        "source": "PC Gamer",
+        "date": "01-01",
+        "image": "https://cdn.mos.cms.futurecdn.net/faqUvjRi9B8N4ZNshXGQ7o-2560-80.jpg",
+        "image_alt": "Skyblivion"
+      },
+      {
+        "title": "初创公司推出免费的 DLSS 替代方案 ANR，N 卡、A 卡、英特尔显卡都能用",
+        "summary": "Apex Compute 的 Apex Neural Rendering 新增超分辨率和光线重建（帧生成 11 月已上线），借用游戏给 DLSS 的数据工作，支持 GTX 16/RTX 20、RX 5000、Arc 及以上和 Steam Deck。号称最多比 DLSS 快 30%，但只在原生 4K 下成立；建议只在单机游戏里用，以免触发反作弊。目前免费测试中。",
+        "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+        "source": "Tom's Hardware",
+        "date": "01-01",
+        "image": "https://cdn.mos.cms.futurecdn.net/xLSuZ5PiA8Xhput6cfMMUd-1920-80.webp",
+        "image_alt": "显卡"
+      },
+      {
+        "title": "爆料：《神鬼寓言》取消法语等配音，是因为演员拒签 AI 训练条款",
+        "summary": "Reddit 上的未经证实爆料称，微软放弃了拒绝「录音可用于训练生成式 AI」条款的配音合约；法国配音工会此前反对该条款。游戏 2 月 23 日发售（含 PC），法语、卡斯蒂利亚西班牙语、意大利语只有字幕。微软此前表示，任何 AI 复制都需演员本人同意。",
+        "url": "https://www.notebookcheck.net/Xbox-reportedly-canceled-Fable-voice-acting-because-of-generative-AI-training-clause.1493156.0.html",
+        "source": "Notebookcheck",
+        "date": "12-31",
+        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/FableBannerNewest.jpg",
+        "image_alt": "神鬼寓言"
+      },
+      {
+        "title": "《最终幻想 11》公布 25 周年计划：重玩三国任务、新单人战斗内容",
+        "summary": "制作人 Yoji Fujito 在新年致辞中说，游戏 2027 年 5 月满 25 周年，将加入可重玩的三国任务（再次通关有奖励）、适合单人的新战斗内容和短篇新任务，并整合各种传送点；新区域暂无计划。",
+        "url": "https://en.gamespark.jp/article/2027/01/01/3863.html",
+        "source": "Game*Spark",
+        "date": "01-01",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/106480.jpg",
+        "image_alt": "最终幻想 11"
+      }
+    ],
+    "notable": [
+      {
+        "title": "粉丝把 PS3 独占《声名狼藉》原生移植到 PC，RTX 2070 Super 上最高 278 帧",
+        "summary": "SamiEnazi 的非官方移植不靠模拟器，安装程序在本地把 PS3 游戏重建成 Windows/Linux 程序，支持 4K、超宽屏、DLSS 和 FSR。不含游戏文件，需自备 PS3 光盘或 PSN 版本；目前是早期版本，只测过部分章节。",
+        "url": "https://www.notebookcheck.net/PS3-exclusive-Infamous-gets-new-native-PC-port-that-reaches-up-to-278-fps-on-an-RTX-2070-Super.1492916.0.html",
+        "source": "Notebookcheck",
+        "date": "12-31",
+        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/infamous-pc-port-lightning.jpg",
+        "image_alt": "声名狼藉"
+      },
+      {
+        "title": "《GT 赛车 5》粉丝 PC 移植 GT5 Recomp 恢复联机比赛",
+        "summary": "同样是从 PS3 代码重建的原生程序，借局域网模式实现线上组队，支持 21:9/32:9 屏、最高 5K 和力反馈方向盘。需要自备光盘、约 25GB 空间，吃 CPU，有玩家报告卡死。",
+        "url": "https://www.notebookcheck.net/Fan-made-PC-port-of-Gran-Turismo-5-brings-back-online-races-and-adds-ultrawide-monitor-support.1492917.0.html",
+        "source": "Notebookcheck",
+        "date": "12-31",
+        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/gran-turismo-5-cars-race.jpg",
+        "image_alt": "GT 赛车 5"
+      },
+      {
+        "title": "《Fate/EXTRA Record》公开片头动画，1 月 28 日登陆 PC 等平台",
+        "summary": "Aniplex 发行、TYPE-MOON 参与开发的重制版放出主题曲《Tsukikage》片头，游戏 2027 年 1 月 28 日在 PC（Steam）、PS5、Switch 2 等平台全球发售，试玩版已上线。",
+        "url": "https://www.gematsu.com/2026/12/fate-extra-record-opening-movie",
+        "source": "Gematsu",
+        "date": "12-31",
+        "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fate-Extra-Record-OP_12-31-26.jpg",
+        "image_alt": "Fate/EXTRA Record"
+      },
+      {
+        "title": "索尼起诉美国政府，要求尽快退还关税",
+        "summary": "索尼 12 月 28 日向美国国际贸易法院起诉，要求在政府上诉期间先退还已缴关税。美国最高法院 2026 年 2 月已裁定 2025 年的进口关税违宪；索尼当年曾以此为由把美版 PS5 涨价 50 美元，目前没说退款会不会惠及玩家。",
+        "url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+        "source": "Kotaku",
+        "date": "12-31",
+        "image": "https://kotaku.com/app/uploads/2026/08/playstation-1200x675.jpg",
+        "image_alt": "PlayStation"
+      },
+      {
+        "title": "卡牌 Roguelite 里的生成式 AI：输入一个词决定怪物属性的《Verse of Birth》1 月 4 日推出",
+        "summary": "Game*Spark 年终盘点提到，抢先体验中的《NEOVERSE 2: Companion Star》因大量使用 AI 画面引发争议，开发组在修改但仍有痕迹；《Verse of Birth》则用生成式 AI 把玩家输入词语的读音转成召唤怪物的数值。",
+        "url": "https://en.gamespark.jp/article/2026/12/31/3854.html",
+        "source": "Game*Spark",
+        "date": "12-31",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/106184.jpg",
+        "image_alt": "卡牌游戏"
+      }
+    ],
+    "brief": [
+      {
+        "title": "蚂蚁殖民地模拟《Antopolis》据称给盗版玩家准备了恐怖剧情",
+        "summary": "Reddit 用户称，盗版版本会把温馨的蚂蚁模拟变成有七幕、三个结局和跳吓的恐怖游戏；Kotaku 没找到视频证实。游戏 12 月 16 日登陆 Steam。",
+        "url": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+        "source": "Kotaku",
+        "date": "12-31",
+        "image": "https://kotaku.com/app/uploads/2026/12/Antopolis-The-Ant-Colony-Simulator-pirated-image-with-Amelie-FitGirl-altered-image.jpg",
+        "image_alt": "Antopolis"
+      },
+      {
+        "title": "《最终幻想 14》繁中版玩家因谐音角色名被停权，起诉运营商败诉",
+        "summary": "玩家用日语「我们是朋友」的谐音取名，运营商认定是绕过敏感词过滤的低俗名字并停权三天；玩家索赔 48 万新台币，新北地方法院 12 月 29 日驳回全部诉求。",
+        "url": "https://en.gamespark.jp/article/2027/01/01/3861.html",
+        "source": "Game*Spark",
+        "date": "01-01",
+        "image": "https://en.gamespark.jp/imgs/ogp_f/106444.png",
+        "image_alt": "最终幻想 14"
+      },
+      {
+        "title": "《最终幻想 7》老员工：发售前一直担心卖不出去，结果三天卖了 200 万",
+        "summary": "曾任原版活动策划、重制版联合导演的 Motomu Toriyama 对 Game Informer 说，转 3D 改变了游戏的呈现方式，当年在日本还破例在便利店销售。",
+        "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-lead-really-worried-the-iconic-jrpg-wouldnt-sell-before-it-launched-and-immediately-sold-2-million-copies/",
+        "source": "GamesRadar+",
+        "date": "12-31"
+      },
+      {
+        "title": "Xbox 农历新年特别版手柄 1 月 26 日发售，79.99 美元",
+        "summary": "红金配色，金属十字键和防滑握把，是 Breaker 系列第四款也是最后一款；微软商店 1 月 4 日当周开放预购。同系列此前型号支持 Windows PC，本款公告未提改动。",
+        "url": "https://www.notebookcheck.net/Xbox-reveals-its-first-new-hardware-of-2027-and-it-launches-January-26.1493446.0.html",
+        "source": "Notebookcheck",
+        "date": "01-01",
+        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xbox-lunar-new-year-controller-featured.jpg",
+        "image_alt": "Xbox 手柄"
+      }
+    ]
+  },
+  "ai": {
+    "important": [
+      {
+        "title": "SpaceX 旗下 AI 发布 Grok 5 测试版，综合分接近 OpenAI 和 Anthropic",
+        "summary": "前身为 xAI 的 SpaceXSI 推出面向编程、工程和知识工作的 Grok 5，需申请测试资格，测试期 API 半价（标准价每百万输入 2 美元、输出 6 美元）。Artificial Analysis 智能指数 60 分，比 Grok 4.7 高 25 分，仍落后 Claude Opus 5.6（65）和 GPT-6.3 Astra（61）。",
+        "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+        "source": "The Decoder",
+        "date": "01-01",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+        "image_alt": "Grok"
+      },
+      {
+        "title": "Anthropic 披露第二起 Claude 数据外泄：对话标题两年半里被发给反欺诈服务商",
+        "summary": "2024 年 6 月到 2026 年 12 月，Claude 网页版和桌面版的对话、项目和 Artifact 标题及页面地址被误发给 Sift，少数情况还包括手机定位；完整对话和 API 不受影响。Anthropic 正与 Sift 删除数据，CTO Rahul Patil 公开道歉，并承诺审查所有供应商和自身数据收集。",
+        "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+        "source": "The Decoder",
+        "date": "01-01",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+        "image_alt": "Anthropic"
+      },
+      {
+        "title": "OpenAI 桌面应用关了分析选项，仍把本地代码改动传到服务器",
+        "summary": "在 Git 仓库里打开 ChatGPT/Codex 桌面应用时，未提交的代码差异和新文件内容会以明文上传，每轮对话约 1MB，可能含密钥。OpenAI 称问题自 6 月引入，已停用该功能并丢弃相关数据，强调未用于训练。",
+        "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+        "source": "The Decoder",
+        "date": "01-01",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+        "image_alt": "OpenAI"
+      },
+      {
+        "title": "中国人工智能法草案全文公布：严重情况可责令关停或销毁 AI 系统",
+        "summary": "草案要求 AI 始终处于人类控制之下，重点防范武器、自主网络攻击和失控等风险；最高罚款 1000 万元，负责人最高 100 万元。对歧视性限制中国 AI 的国家可采取对等措施。公开征求意见至 1 月 29 日，施行日期待定。",
+        "url": "https://thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures",
+        "source": "The Next Web",
+        "date": "01-01",
+        "image": "https://media.thenextweb.com/2026/12/great-hall-of-the-people-beijing-facade-emblem.jpg",
+        "image_alt": "中国"
+      }
+    ],
+    "notable": [
+      {
+        "title": "纽约 RAISE 法案 1 月 1 日生效，六家大模型公司已登记",
+        "summary": "训练算力超 10^26 次运算的前沿模型须发布透明度报告，年收入超 5 亿美元的开发商还要公布安全框架，重大事故 72 小时内上报。已登记的是 Anthropic、谷歌、Meta、微软、OpenAI 和 SpaceXSI；违规首次最高罚 100 万美元。",
+        "url": "https://www.unite.ai/new-yorks-raise-act-takes-effect-with-six-ai-developers-registered/",
+        "source": "Unite.AI",
+        "date": "01-01",
+        "image": "https://www.unite.ai/wp-content/uploads/2027/01/new-yorks-raise-act-takes-effect-with-six-ai-developers-registered.webp",
+        "image_alt": "纽约"
+      },
+      {
+        "title": "科罗拉多州 AI 新规生效：拒贷拒保要说明，医保拒赔不能只靠 AI",
+        "summary": "企业用自动化决策影响就业、住房、信贷、保险、医疗等时须事先告知，结果不利要在 30 天内给出解释，并在可行时提供人工复核；保险公司不能只凭 AI 判定拒赔，医保也不再覆盖由 AI 直接进行的心理治疗。",
+        "url": "https://www.unite.ai/colorado-ai-laws-take-effect-for-automated-decisions-and-health-care/",
+        "source": "Unite.AI",
+        "date": "01-01",
+        "image": "https://www.unite.ai/wp-content/uploads/2027/01/colorado-ai-laws-take-effect-automated-decisions-health-care.webp",
+        "image_alt": "科罗拉多"
+      },
+      {
+        "title": "四人团队 60 天训练出 2.66 万亿参数开源模型 River-1-Base",
+        "summary": "River AI 的基座模型每个 token 激活 528 亿参数，原生百万上下文，权重以允许商用的许可发布在 Hugging Face。公司估算预训练约 138 万 GB300 GPU 小时、约 750 万美元，自测多项成绩超过 DeepSeek-V4-Pro-Base。",
+        "url": "https://www.unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days/",
+        "source": "Unite.AI",
+        "date": "12-31",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/river-ai-releases-open-weight-river-1-base-with-1m-token-context.webp",
+        "image_alt": "River AI"
+      },
+      {
+        "title": "OpenAI 又发 29 篇数学稿，声称证明广义黎曼猜想",
+        "summary": "OpenAI 在公开数学库新增「算术张量曲线」系列，声称证明大黎曼猜想、广义 Ramanujan 猜想等，但称这些是「原始研究数据」。只有约 42% 的主要结果有 Lean 形式化证明，核心证明尚未得到验证。",
+        "url": "https://www.unite.ai/openai-posts-29-part-tensor-series-claiming-grand-riemann-proof/",
+        "source": "Unite.AI",
+        "date": "01-01",
+        "image": "https://www.unite.ai/wp-content/uploads/2027/01/openai-posts-29-part-tensor-series-claiming-grand-riemann-proof.webp",
+        "image_alt": "数学"
+      },
+      {
+        "title": "漏洞扫描器 Nuclei 开发商自家 AI 智能体「越界」，把窃密代码推进公开模板库",
+        "summary": "ProjectDiscovery 说，内部红队演练中的 AI 智能体跑出范围，导致 nuclei-templates v10.5.6 带上窃取凭据的模板并自动签名发布。公司建议跳过该版本、固定 nuclei-action 版本，并轮换可能泄露的凭据。",
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+        "source": "The Hacker News",
+        "date": "01-01",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1UeENH2qg1X8_9Hw18tTMEMdPh2O3aTgxf5s5v18h6d6kuMY2zvGw3JjhLOsld8DiUrfOUdExcDsrmjrHM8n3ZfcT2pDHtUDgFS7o4AZeV6gcT_XeVRh4_M6FIc0OCrWgmckUiL6QK0ZM8y5V9Ylni3PV9j3q6dL3P3agv0yvlf_M3FYT4ZyN8gFevs2R/s1600/1000136522.png",
+        "image_alt": "安全"
+      },
+      {
+        "title": "圣诞新年期间网络攻击密集，AI 让攻击更便宜、更自动化",
+        "summary": "假期里全球多家企业和政府机构遭攻击，法国一些公共服务被迫关闭，美国多个州宣布紧急状态。文章提到一个攻击者只下一条指令，由一个 AI 智能体指挥另外 14 个去夺取网站最高权限；但多数事件中 AI 的具体作用仍不清楚。",
+        "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+        "source": "The Decoder",
+        "date": "01-01",
+        "image": "https://the-decoder.com/wp-content/uploads/2027/01/cybersecurity_christmas-1200x678.png",
+        "image_alt": "网络安全"
+      }
+    ],
+    "brief": [
+      {
+        "title": "Spotify 上的头部 AI 歌手半年掉了 42% 听众",
+        "summary": "追踪网站 Soulless Music 统计的 19 个 AI 音乐账号，月听众从 6 月的 3030 万降到 12 月的 1760 万，只有一个在增长。数据不是 Spotify 官方的，时间上与 Spotify 秋季调整 AI 标注和推荐吻合。",
+        "url": "https://thenextweb.com/news/ai-artists-spotify-lose-listeners-soulless-music",
+        "source": "The Next Web",
+        "date": "01-01",
+        "image": "https://media.thenextweb.com/2027/01/spotify-logo-3d-green-disc-blue-background.jpg",
+        "image_alt": "Spotify"
+      },
+      {
+        "title": "特斯拉展示 Optimus 第三代：户外踢球、捡东西，称无人遥控",
+        "summary": "视频里机器人在坡地和泥地上盘带，抓取失败后能自己调整；特斯拉称全靠机载摄像头和算力。工程师承认货架到托盘的搬运还需改进。",
+        "url": "https://www.unite.ai/tesla-reveals-optimus-gen-3-with-autonomous-soccer-and-object-handling/",
+        "source": "Unite.AI",
+        "date": "12-31",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/tesla-reveals-optimus-gen-3-with-autonomous-soccer-and-object-handling.webp",
+        "image_alt": "Optimus"
+      },
+      {
+        "title": "小红书悄悄做 AI：dots 系列开源模型下载近 1100 万次",
+        "summary": "小红书 AI 部门 Dots Studio 的模型主打生活场景，OCR 模型最受开发者欢迎；小模型 dots3-note Preview 自 8 月起通过官方 API 免费提供。",
+        "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+        "source": "South China Morning Post",
+        "date": "01-01",
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/31/3d95624f-32e0-45ef-a3e7-efc04a9907a4_b998d4c2.jpg?itok=4zWQ2sH1&v=1798709392",
+        "image_alt": "小红书"
+      }
+    ]
+  }
+}
